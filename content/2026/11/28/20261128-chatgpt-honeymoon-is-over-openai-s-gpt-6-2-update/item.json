@@ -1,0 +1,31 @@
+{
+  "id": "20261128-chatgpt-honeymoon-is-over-openai-s-gpt-6-2-update",
+  "title": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster - Clarin.com",
+  "summary": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster&nbsp;&nbsp;Clarin.com",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-11-28T11:25:07+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-28T23:06:30.405904+00:00",
+  "updated_at": "2026-11-28T23:06:30.406117+00:00",
+  "history": [
+    {
+      "at": "2026-11-28T23:06:30.405907+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

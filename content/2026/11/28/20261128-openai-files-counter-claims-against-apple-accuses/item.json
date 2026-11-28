@@ -1,0 +1,31 @@
+{
+  "id": "20261128-openai-files-counter-claims-against-apple-accuses",
+  "title": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring su - The Times of India",
+  "summary": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring su&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUW02V0wzWTMzQXBORnllVGdMWTZfeU83WFpGLURPNXV0RzBNUGl5a2xBZUpqSzJvanc0TDc0dGRWTlI4cHdodS1JT1lQRi03Y0VJcGN4SHdaSERqQXVfbFJCTW5MRWxTanpNLWJrTi1YMlUwWU9HT1JZZy1TNTRUSHh3aXRjN0lqUFBNTU16aUVxeVpTUGNMNF90ZTJHZXNBaHJaODNWQ1ZNV0xhT00tMmVWcm96dFlub0xUMEt2TUJsOXRKVEZzVUtoZDNwUDE2UHNQNHMyRGJaR0dTMTNJNkM3RXBZZzZqT3NNZnJpaWhFTGhrZGpoTkpJNFFCREdlMTNaMkgtcEZfb2MyLWY0TTZPV0hLdzdTZWs1REVRRGw5UFYtUDBRMTFrZVREXzhxNEpxVHB5Tm04SGFuWk5CVmxUYnTSAcoCQVVfeXFMTkl4YXhsMDNQUGEzYzJVQmJuS2RnNnpYbGNBSWpXeXRpbk1OZmpyb3pQVk9NQVNvelI0bEtxdVpsNDZUUjZ1Um9FVmVwSDRMX1pyZmNkZEZrazZCR2N6Zkh4VDFRR2FZMGhiVVBVY3JPWGRZRHRNb3RoWThSWGFlTWlYbWxoalVmRXRaeFQtWUotaGxtQXlrb2RpczVzZUtCOTZXbDZJZDFLN3gwcFNMZEVKNjgzM1J4WllXNDk2VzU1MFNUR0NRU2xZOF9MLWJURThkdEl3SFZSOG9Ham5jT3UtdXhqRkxFTDhUbWFWMlFMNlctMktfdGFyYmd2c1Y0NnFHMEpEcnBQQUVLemtCbEU3Z09BczFnYlFsWG5JNEprUWZ3YXRrMlBSelpMWV9Xalp0ZXBMU3o1a3ZfS1ZSOW8yS3llS3Y1Qi13?oc=5",
+      "name": "Google News — Tech",
+      "date": "2026-11-28T21:49:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-28T23:06:30.394000+00:00",
+  "updated_at": "2026-11-28T23:06:30.394234+00:00",
+  "history": [
+    {
+      "at": "2026-11-28T23:06:30.394003+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

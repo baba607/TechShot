@@ -1,0 +1,31 @@
+{
+  "id": "20261128-openai-countersues-apple-accuses-iphone-maker-of-s",
+  "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets - The Indian Express",
+  "summary": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNTRuNEdJekVZUk9IV1hTbXpRT3lFcE51MlFTeGE0NWZaWXlQZEJvOFBPQ1NmQjBBX0lackZZR1dRR2xINXpIaGZHenF4Z3dpZWRFNlNicmRFRmd5OERHZGRXZzFTdzA5Z01ZSUFTdnN4aWRLcDktaG41cF9URkI4NzRYZktMNTl4UUJ6Nmw2SnZJcU1VTWZGQjdGbjJPeUtRbkpRSXB6bGUwbjRuVnd6Z05RVF9hVkdvSnJabW5vSGRveW840gHLAUFVX3lxTFA0N05pcWpWZmJZdW5SZ3NxaG5yWHdtSE9ZZUFlelhZM2JEZmVYb0h6ZUlEejlpNnBvOFhOOW1FUHU0aGNCX1pXajg2VTF3ektxbUJSa25EUGFXdF8ta1cwdVBveTNZUzZuRmFtUFBhQU9obEU1OXNKTk1GT0tqcXlUS2tTVXlPZml0c0U2WkxCSEduX25fN1o4dkJra2cwdGhIeHd2Q2NfSmhUeVROZm9yQUg2NlpCM2hRMHZSUHAwanMtQ0RiSU0tZ1BZ?oc=5",
+      "name": "Google News — Tech",
+      "date": "2026-11-28T05:42:05+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-28T23:06:30.391328+00:00",
+  "updated_at": "2026-11-28T23:06:30.391764+00:00",
+  "history": [
+    {
+      "at": "2026-11-28T23:06:30.391332+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

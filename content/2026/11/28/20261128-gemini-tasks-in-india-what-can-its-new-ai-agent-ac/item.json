@@ -1,0 +1,31 @@
+{
+  "id": "20261128-gemini-tasks-in-india-what-can-its-new-ai-agent-ac",
+  "title": "Gemini Tasks in India: What Can its New AI Agent Actually Do? - Analytics Insight",
+  "summary": "Gemini Tasks in India: What Can its New AI Agent Actually Do?&nbsp;&nbsp;Analytics Insight",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVN6d2N0ZGlTOWc3YWJaYzVOcVFOR0RkeHdUTGhsTnlCNUxqOGFYWHlpYWNUMmRaYnFPZ1E1Mno1dmI5Q1RwSFFoMkJIWmZjdVFKVlF0dWRIM1Y4Mi1ISWhlOEdpR2NCM3dsZE9lbjV5RncyMlhtS0lOMXBxWExwZThoRnV5TU5FVHZYOG9DMFlmSjNac1MxUHo5eUxGZktWOGxSaTJPNWFnWUgxbVZsNGJMN0lkVmfSAcQBQVVfeXFMTlB1b3JoX0I2WnBXSTZjYk1kZE9Bd0ZHWTlpM3VvUDFuTjc2blRTU0R3TUl5RWdYdlhJNHdVRjIxWXhDM1g2YUlJWEl6eTN4SS1XcHp1bXUyQ1lQS3VZRHoxOHdMeXBUcVZKcThsTExlWU9WZS1PLVd5MG5BNHFZSXE5UkRSOGYxdVRNaE9nZGx0SVNzTUJQX0R5eDZXUFM2bjVsQm9HNTRTYk1rUmxhQTBTb1BaWDlCVjVtVmk4MDhQblloVg?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-11-28T17:45:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-28T23:06:30.399096+00:00",
+  "updated_at": "2026-11-28T23:06:30.399309+00:00",
+  "history": [
+    {
+      "at": "2026-11-28T23:06:30.399099+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

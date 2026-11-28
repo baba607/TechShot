@@ -1,0 +1,31 @@
+{
+  "id": "20261128-new-google-ad-takes-a-dig-at-chatgpt-chatty-chetan",
+  "title": "New Google ad takes a dig at ChatGPT—Chatty Chetan vs Gemini Jai - ThePrint",
+  "summary": "New Google ad takes a dig at ChatGPT—Chatty Chetan vs Gemini Jai&nbsp;&nbsp;ThePrint",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWFhWHRBbG5zbDVjYzlrWC1RV09TTUZRZDNtTWNvUjZINFRGaDNlaElpbldzcVEyNWVjSUotTXNyVS1WR1BsRnpmcGlaVU9VTFV1ZkhXVnRYbGdtRUEtRkRPNzA3YmYwSkFuZ0dPSFhWREh1ZG5BX196RUJ6akFXVlltdXVoUdIBiwFBVV95cUxPaG00TVpKeGNDd01sc01XcHczU3Z1UlVOdUJtbllNQWdacFJjRXZ5UkhabERaVEM4ODNSRThOcDZjSkFzdTN6UXN3MFo3Skd1ZUs3RzZxbWhRdUV2ZElhdV9UUlJXTjdqRWstNjFYRjgwZnFPam5JVDRTMzkzY09QQVVRRVB5bE8teGxz?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-11-28T08:25:14+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-28T23:06:30.396711+00:00",
+  "updated_at": "2026-11-28T23:06:30.396945+00:00",
+  "history": [
+    {
+      "at": "2026-11-28T23:06:30.396714+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
