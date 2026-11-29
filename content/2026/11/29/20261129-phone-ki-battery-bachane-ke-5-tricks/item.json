@@ -15,9 +15,9 @@
       "date": "2026-11-16"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-11-29T00:30:15.988737+00:00",
-  "updated_at": "2026-11-29T05:47:14.667113+00:00",
+  "updated_at": "2026-11-29T09:22:09.274265+00:00",
   "history": [
     {
       "at": "2026-11-29T00:30:15.988745+00:00",
@@ -144,7 +144,32 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Approved for 2 PM slot with fully fixed voice."
+    },
+    {
+      "at": "2026-11-29T09:22:09.274259+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18137119211506585",
+      "detail": "Published Reel, media id 18137119211506585"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1102776366093919",
+      "detail": "Published Facebook Reel, video id 1102776366093919"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "tdowrvXrSIE",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/tdowrvXrSIE"
+    }
+  }
 }
