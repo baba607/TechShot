@@ -392,13 +392,13 @@ class TestPronFix(unittest.TestCase):
             "इन्तजार खत्म! जी टी ए सिक्स आ गया")
         self.assertEqual(
             pron_fix.fix_pronunciation("19 नवंबर को पीएस5 और एक्सबॉक्स"),
-            "19 नवंबर को पी एस पाँच और एक्स बोक्स")
+            "उन्नीस नवंबर को पी एस पाँच और एक्स बोक्स")
         self.assertEqual(
             pron_fix.fix_pronunciation("एक्सबॉक्स सीरीज़ एक्स/एस पर"),
             "एक्स बोक्स सीरीज एक्स एस पर")
         self.assertEqual(
             pron_fix.fix_pronunciation("रिव्यूज़ में धमाका — मेटाक्रिटिक 99"),
-            "रिव्यूज में धमाका — मेटा क्रिटिक 99")
+            "रिव्यूज में धमाका — मेटा क्रिटिक निन्यानवे")
         self.assertEqual(
             pron_fix.fix_pronunciation("वाइस सिटी में लूसिया और जेसन"),
             "वाइस सिटी में लुसिया और जेसन")
@@ -417,12 +417,26 @@ class TestPronFix(unittest.TestCase):
         self.assertEqual(pron_fix.fix_pronunciation("एक्स/एस"), "एक्स एस")
 
     def test_clean_hindi_untouched(self):
+        # Clean Hindi words are untouched — but digits are now converted
+        # to words by design (2026-11-29: Kokoro reads digits one by one).
         text = "13 साल का इंतजार था — दो बार डिले हुआ।"
-        self.assertEqual(pron_fix.fix_pronunciation(text), text)
+        self.assertEqual(pron_fix.fix_pronunciation(text),
+                         "तेरह साल का इंतजार था — दो बार डिले हुआ।")
         self.assertEqual(pron_fix.fix_pronunciation(""), "")
         self.assertEqual(
             pron_fix.fix_pronunciation("इंडिया में प्राइस 5999 रुपये"),
-            "इंडिया में प्राइस 5999 रुपये")
+            "इंडिया में प्राइस पाँच हजार नौ सौ निन्यानवे रुपये")
+
+    def test_numbers_to_hindi_words(self):
+        # The 29 Nov laptop reel: "₹50,000" came out as
+        # "पचास शून्य शून्य शून्य शून्य".
+        self.assertEqual(pron_fix.num_to_hindi(50000), "पचास हजार")
+        self.assertEqual(pron_fix.num_to_hindi(46990),
+                         "छियालीस हजार नौ सौ नब्बे")
+        self.assertEqual(pron_fix.num_to_hindi(2026), "दो हजार छब्बीस")
+        self.assertEqual(
+            pron_fix.fix_pronunciation("बजट ₹50,000 है, 1.38 किलो"),
+            "बजट पचास हजार है, एक दशमलव तीन आठ किलो")
 
 
 class TestTrim(unittest.TestCase):
