@@ -15,9 +15,9 @@
       "date": "2026-11-28"
     }
   ],
-  "status": "PUBLISHED",
+  "status": "SCRIPT_READY",
   "created_at": "2026-11-29T00:30:15.987239+00:00",
-  "updated_at": "2026-11-29T04:31:17.682500+00:00",
+  "updated_at": "2026-11-29T06:22:55.990841+00:00",
   "history": [
     {
       "at": "2026-11-29T00:30:15.987259+00:00",
@@ -62,30 +62,29 @@
       "note": "Human approved after watching."
     },
     {
-      "at": "2026-11-29T04:31:17.682493+00:00",
+      "at": "2026-11-29T06:22:55.980996+00:00",
       "from": "APPROVED",
-      "to": "PUBLISHED",
-      "note": "Published to: instagram, facebook, youtube"
+      "to": "FAILED",
+      "note": "Rebuild with fixed voice (numbers/brands/trim/split) — Ajay is deleting the live defective Short, repost needed."
+    },
+    {
+      "at": "2026-11-29T06:22:55.984217+00:00",
+      "from": "FAILED",
+      "to": "DISCOVERED",
+      "note": "Reset for voice-fix rebuild."
+    },
+    {
+      "at": "2026-11-29T06:22:55.989232+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Re-verified for rebuild (sources unchanged)."
+    },
+    {
+      "at": "2026-11-29T06:22:55.990829+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Ready to rebuild with fixed voice."
     }
   ],
-  "publish": {
-    "instagram": {
-      "ok": true,
-      "platform": "instagram",
-      "media_id": "18406282708206310",
-      "detail": "Published Reel, media id 18406282708206310"
-    },
-    "facebook": {
-      "ok": true,
-      "platform": "facebook",
-      "media_id": "4662549140695558",
-      "detail": "Published Facebook Reel, video id 4662549140695558"
-    },
-    "youtube": {
-      "ok": true,
-      "platform": "youtube",
-      "video_id": "JzojHwpIr1w",
-      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/JzojHwpIr1w"
-    }
-  }
+  "publish": {}
 }
