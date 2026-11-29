@@ -1,0 +1,31 @@
+{
+  "id": "20261129-google-launches-gemini-powered-ad-solutions-for-in",
+  "title": "Google launches Gemini-powered ad solutions for Indian businesses - MarkHub24",
+  "summary": "Google launches Gemini-powered ad solutions for Indian businesses&nbsp;&nbsp;MarkHub24",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGVQQWwxeHZBYkJlVHFUN1FiRHJJR3BUNmV2VUoxTVBScklQVzA1V3VVUTRwWTZuRUFVYWVkZDh4clAtaVRWeTFrNjZQbURQRDExbmJTc3FmSU8wby0yRWN2RDJIWTJQWWZxY1M0UVVJQ0N0OThiLVJNVDBZeWEyQlJ0T0F2ckg5RTFwNEVvdmtmcUhvQkNFWU9veVc?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-11-29T09:50:24+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-29T23:10:10.943445+00:00",
+  "updated_at": "2026-11-29T23:10:10.943755+00:00",
+  "history": [
+    {
+      "at": "2026-11-29T23:10:10.943449+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
