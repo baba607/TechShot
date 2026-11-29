@@ -15,9 +15,9 @@
       "date": "2026-11-27"
     }
   ],
-  "status": "SCRIPT_READY",
+  "status": "APPROVED",
   "created_at": "2026-11-29T00:30:15.989617+00:00",
-  "updated_at": "2026-11-29T05:28:47.654346+00:00",
+  "updated_at": "2026-11-29T05:59:15.333173+00:00",
   "history": [
     {
       "at": "2026-11-29T00:30:15.989625+00:00",
@@ -84,6 +84,24 @@
       "from": "VERIFIED",
       "to": "SCRIPT_READY",
       "note": "Ready to rebuild with fixed voice."
+    },
+    {
+      "at": "2026-11-29T05:59:15.331153+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel #54 SUCCESS, 36.79s, quality PASS (av_sync 36.77/36.79, no black frames)."
+    },
+    {
+      "at": "2026-11-29T05:59:15.332322+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Audio verified: transcript shows numbers as words (do hazaar chhabbis, das/chaar/nau/chaudah/teen December, ek GB, chaudah million), game names correct (Petit Planet, Dispatch, Silver Palace, Cut the Rope, RPG), scene alignment correct (hook S1, items 1-2 S2, items 3-4 S3, item 5 S4, CTA only S5), first speech 0.26s, no dead-air gaps."
+    },
+    {
+      "at": "2026-11-29T05:59:15.333163+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Approved for 7 PM slot with fully fixed voice."
     }
   ],
   "publish": {}
