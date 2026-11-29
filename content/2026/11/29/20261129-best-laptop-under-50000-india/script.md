@@ -16,10 +16,10 @@ Best laptop under 50000 India
 "₹50,000 ke budget me best laptop kaunsa hai? Paanch picks — teesra 15 ghante chalega!"
 
 ## VOICEOVER SCRIPT (Roman Hindi)
-"₹50,000 ke budget me best laptop kaunsa hai? Pehla, Lenovo ThinkBook 16 — ₹47,000, Ryzen 5, 16GB RAM. Dusra, Acer Aspire 3 — ₹41,000, halka, students ke liye best. Teesra, Acer Aspire 14 AI — ₹44,000, 15 ghante ki battery! Chautha, HP 15 — ₹47,000, badi screen, 512GB SSD. Paanchva, ASUS Vivobook Go 14 — ₹50,000, sirf 1.38 kilo. Khareedne se pehle live price check karo. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!"
+"₹50,000 budget me best laptop kaunsa hai? Pehla, Lenovo ThinkBook 16 — ₹47,000, Ryzen 5, 16GB RAM. Dusra, Acer Aspire 3 — ₹41,000, students ke liye best. Teesra, Acer Aspire 14 AI — ₹44,000, 15 ghante ki battery! Chautha, HP 15 — ₹47,000, 512GB SSD. Paanchva, Vivobook Go 14 — ₹50,000, sirf 1.38 kilo. Live price check karo. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!"
 
 ## VOICEOVER SCRIPT (Devanagari)
-"₹50,000 बजट में बेस्ट लैपटॉप कौनसा है? पहला, Lenovo ThinkBook 16 — ₹47,000, Ryzen 5, 16GB RAM। दूसरा, Acer Aspire 3 — ₹41,000, हल्का, स्टूडेंट्स के लिए बेस्ट। तीसरा, Acer Aspire 14 AI — ₹44,000, 15 घंटे की बैटरी! चौथा, HP 15 — ₹47,000, बड़ी स्क्रीन, 512GB SSD। पाँचवाँ, ASUS Vivobook Go 14 — ₹50,000, सिर्फ़ 1.38 किलो। खरीदने से पहले लाइव प्राइस चेक करो। ऐसी ही Tech Updates के लिए Tech Shot को फॉलो करो!"
+"₹50,000 बजट में बेस्ट लैपटॉप कौनसा है? पहला, Lenovo ThinkBook 16 — ₹47,000, Ryzen 5, 16GB RAM। दूसरा, Acer Aspire 3 — ₹41,000, स्टूडेंट्स के लिए बेस्ट। तीसरा, Acer Aspire 14 AI — ₹44,000, 15 घंटे की बैटरी! चौथा, HP 15 — ₹47,000, 512GB SSD। पाँचवाँ, Vivobook Go 14 — ₹50,000, सिर्फ़ 1.38 किलो। लाइव प्राइस चेक करो। ऐसी ही Tech Updates के लिए Tech Shot को फॉलो करो!"
 
 ## SCENE BREAKDOWN (images + FFmpeg zoom/pan — har scene 1 image)
 | Scene | Time | Visual (image prompt) | On-screen text |
