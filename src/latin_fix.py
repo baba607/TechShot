@@ -49,6 +49,7 @@ LATIN_TO_DEVANAGARI = {
     # Connectivity / specs
     "WIFI": "वाईफाई", "BLUETOOTH": "ब्लूटूथ", "5G": "5जी", "4G": "4जी",
     "3G": "3जी", "GB": "जीबी", "MB": "एमबी", "KB": "केबी", "TB": "टीबी",
+    "KG": "किलो", "KM": "किलोमीटर", "MP": "मेगापिक्सल", "MAH": "एमएएच",
     "RAM": "रैम", "HD": "एचडी", "4K": "4के", "8K": "8के", "FPS": "एफपीएस",
     "LED": "एलईडी", "OLED": "ओएलईडी", "AMOLED": "एमोलेड",
     "SNAPDRAGON": "स्नैपड्रैगन", "MEDIATEK": "मीडियाटेक",
@@ -70,6 +71,26 @@ LATIN_TO_DEVANAGARI = {
     "PRO": "प्रो", "PLUS": "प्लस", "ULTRA": "अल्ट्रा", "MAX": "मैक्स",
     "NOTIFICATION": "नोटिफिकेशन", "SETTINGS": "सेटिंग्स",
     "VICE": "वाइस", "CITY": "सिटी", "LUCIA": "लूसिया", "JASON": "जेसन",
+    # Laptops / PC brands (2026-11-29: "ThinkBook" came out "थिंक्बूक",
+    # "HP" as "ह्प", "Acer" as "अकेर" — the generic transliterator
+    # mangles these, so they need dictionary entries).
+    "LENOVO": "लेनोवो", "THINKBOOK": "थिंकबुक", "THINKPAD": "थिंकपैड",
+    "IDEAPAD": "आइडियापैड", "YOGA": "योगा", "ACER": "एसर",
+    "ASPIRE": "एस्पायर", "PREDATOR": "प्रेडेटर", "NITRO": "नाइट्रो",
+    "SWIFT": "स्विफ्ट", "ASUS": "असूस", "VIVOBOOK": "विवोबुक",
+    "ZENBOOK": "जेनबुक", "ROG": "आर ओ जी", "TUF": "टफ", "HP": "एच पी",
+    "DELL": "डेल", "MSI": "एम एस आई", "LG": "एल जी",
+    "RYZEN": "राइजन", "GEFORCE": "जीफोर्स", "RTX": "आर टी एक्स",
+    "GTX": "जी टी एक्स", "SSD": "एस एस डी", "HDD": "एच डी डी",
+    "UPDATES": "अपडेट्स", "MACBOOK": "मैकबुक", "IPAD": "आईपैड",
+    "AIRPODS": "एयरपॉड्स", "GALAXY": "गैलेक्सी", "PIXEL": "पिक्सल",
+    "CHROMEBOOK": "क्रोमबुक", "SURFACE": "सरफेस",
+    # Phones / brands
+    "REDMI": "रेडमी", "REALME": "रियलमी", "MOTOROLA": "मोटोरोला",
+    "MOTO": "मोटो", "ONEPLUS": "वनप्लस", "VIVO": "वीवो", "OPPO": "ओप्पो",
+    "XIAOMI": "शाओमी", "POCO": "पोको", "NOTHING": "नथिंग",
+    "CMF": "सी एम एफ", "INFINIX": "इन्फिनिक्स", "TECNO": "टेक्नो",
+    "IQOO": "आईकू", "HONOR": "होनर", "SONY": "सोनी",
 }
 
 # --- Generic transliteration fallback ---------------------------------------
@@ -181,6 +202,15 @@ def fix_latin_words(text):
         hit = LATIN_TO_DEVANAGARI.get(word.upper())
         if hit:
             return hit
+        # Digits glued to a unit ("16GB", "512GB"): keep the digits and
+        # convert the unit ("16जीबी") — pron_fix turns the digits into
+        # words later ("सोलह जीबी"). Without this, "GB" transliterates
+        # to the garbled "ग्ब".
+        m = re.match(r"^([0-9,]+)([A-Za-z].*)$", word)
+        if m:
+            unit_hit = LATIN_TO_DEVANAGARI.get(m.group(2).upper())
+            if unit_hit:
+                return m.group(1) + unit_hit
         return transliterate_word(word)
 
     return _LATIN_WORD.sub(_replace, text)
