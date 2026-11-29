@@ -122,9 +122,18 @@ def synthesize(text_devanagari, out_wav, gender="male", engine=None):
 
 
 def split_devanagari_chunks(text):
-    """Split Devanagari voiceover into sentence chunks (on । and .)."""
+    """Split Devanagari voiceover into sentence chunks (on । . ? !).
+
+    ? and ! must split too (2026-11-29): the hook ends in "?" and the
+    CTA lead-in in "!", so without them the hook fuses with the first
+    item ("...कौनसा है? पहला, Lenovo...") into ONE chunk. That shifted
+    every later sentence one scene late — on the 29 Nov laptop reel the
+    Lenovo picture showed while the voice was already on Acer, i.e. the
+    "voice peeche hai" the user reported. Splitting on all four
+    terminators keeps one sentence (or item) per scene slot.
+    """
     import re
-    parts = [p.strip() for p in re.split(r"(?<=[।.])\s+", text.strip()) if p.strip()]
+    parts = [p.strip() for p in re.split(r"(?<=[।.?!])\s+", text.strip()) if p.strip()]
     return parts or ([text.strip()] if text.strip() else [])
 
 
@@ -165,6 +174,16 @@ def synthesize_chunks(script, work_dir, engine=None):
             size = 1 if scene_i < n else 0
         per_scene[scene_i] = script_chunks[idx:idx + size]
         idx += size
+    # Last scene = CTA only (2026-11-29): with 7-8 sentences over 5 scenes
+    # the last scene otherwise got 2 chunks, so on the 29 Nov laptop reel
+    # the whole prices sentence (29.7-38s) played over the "TECH SHOT —
+    # FOLLOW KARO" end card while the CTA only started at 40.2s — the
+    # "voice aage-peeche" the user reported. Move every non-final chunk
+    # out of the last scene into the previous one; order and the CTA-last
+    # invariant are unchanged, only the end card goes out clean.
+    if len(per_scene) > 1:
+        while len(per_scene[-1]) > 1:
+            per_scene[-2].append(per_scene[-1].pop(0))
     for scene_idx, scene in enumerate(scenes or [{}]):
         own = split_devanagari_chunks(scene.get("voiceover_devanagari", ""))
         scene_chunks = own if own else per_scene[scene_idx]
