@@ -51,6 +51,13 @@ LATIN_TO_DEVANAGARI = {
     "3G": "3जी", "GB": "जीबी", "MB": "एमबी", "KB": "केबी", "TB": "टीबी",
     "KG": "किलो", "KM": "किलोमीटर", "MP": "मेगापिक्सल", "MAH": "एमएएच",
     "HZ": "हर्ट्ज़", "ADAPTIVE": "अडैप्टिव", "MODE": "मोड",
+    # December-apps reel names (29 Nov: "Petit Planet" came out
+    # "पेतित प्लनेत", "Dispatch" as "दिस्पत्च", "Silver Palace" as
+    # "सिल्वेर पलके" — generic transliteration mangles these).
+    "AIR": "एयर", "PETIT": "पेटिट", "PLANET": "प्लैनेट",
+    "HOYOVERSE": "होयोवर्स", "DISPATCH": "डिस्पैच", "SILVER": "सिल्वर",
+    "PALACE": "पैलेस", "CUT": "कट", "ROPE": "रोप",
+    "REMASTERED": "रीमास्टर्ड", "THE": "द", "RPG": "आर पी जी",
     "RAM": "रैम", "HD": "एचडी", "4K": "4के", "8K": "8के", "FPS": "एफपीएस",
     "LED": "एलईडी", "OLED": "ओएलईडी", "AMOLED": "एमोलेड",
     "SNAPDRAGON": "स्नैपड्रैगन", "MEDIATEK": "मीडियाटेक",
