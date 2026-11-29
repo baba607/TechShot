@@ -1,0 +1,42 @@
+{
+  "id": "20261129-december-2026-me-aane-wale-naye-apps",
+  "title": "December 2026 me aane wale naye apps",
+  "summary": "December 2026 me aane wale naye apps/games: BGMI Air (10 Dec), Petit Planet (4 Dec), Dispatch (9 Dec), Silver Palace (14 Dec), Cut the Rope Remastered (3 Dec).",
+  "score": 9.0,
+  "sources": [
+    {
+      "url": "https://www.gadgets360.com/games/news/bgmi-air-open-beta-download-india-december-10-launch-12379350/amp",
+      "name": "Gadgets 360 — BGMI Air Open Beta Now Available in India Ahead of December 10 Launch",
+      "date": "2026-11-26"
+    },
+    {
+      "url": "https://mobilegaminghub.com/upcoming-mobile-games-december-2026/",
+      "name": "MobileGamingHub — Upcoming Mobile Games December 2026: iOS & Android Dates",
+      "date": "2026-11-27"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-11-29T00:30:15.989617+00:00",
+  "updated_at": "2026-11-29T00:31:27.146361+00:00",
+  "history": [
+    {
+      "at": "2026-11-29T00:30:15.989625+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-11-29T00:30:15.990055+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (evergreen fallback — scan verified nothing)."
+    },
+    {
+      "at": "2026-11-29T00:31:27.146336+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Evergreen script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
