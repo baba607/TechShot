@@ -86,7 +86,11 @@ KOKORO_SPEED = float(os.environ.get("TECHSHOT_KOKORO_SPEED", "1.0"))
 EDGE_TTS_VOICE = os.environ.get("TECHSHOT_EDGE_TTS_VOICE", "hi-IN-MadhurNeural")
 # Silence trim (stdlib, wave module): at most this much silence is kept at
 # the ends of each voice chunk, and long internal pauses shrink toward it.
-TRIM_MAX_SILENCE = float(os.environ.get("TECHSHOT_TRIM_MAX_SILENCE", "0.35"))
+# 0.15 (29 Nov 2026): the 0.35 cap left up to ~0.9s of music-only dead air
+# at every scene cut (kept trailing + TAIL + GAP_BEFORE + kept leading),
+# which the user hears as the voice lagging behind the picture. The first
+# word of the 29 Nov laptop reel started at ~0.47s for the same reason.
+TRIM_MAX_SILENCE = float(os.environ.get("TECHSHOT_TRIM_MAX_SILENCE", "0.15"))
 PIPER_MODEL = os.environ.get(
     "TECHSHOT_PIPER_MODEL",
     os.path.expanduser("~/workspace/tech-shot/voices/hi_IN-pratham-medium.onnx"),
