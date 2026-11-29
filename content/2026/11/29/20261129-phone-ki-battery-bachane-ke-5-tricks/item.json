@@ -17,7 +17,7 @@
   ],
   "status": "SCRIPT_READY",
   "created_at": "2026-11-29T00:30:15.988737+00:00",
-  "updated_at": "2026-11-29T05:14:49.524181+00:00",
+  "updated_at": "2026-11-29T05:31:47.778966+00:00",
   "history": [
     {
       "at": "2026-11-29T00:30:15.988745+00:00",
@@ -84,6 +84,48 @@
       "from": "VERIFIED",
       "to": "SCRIPT_READY",
       "note": "Ready to rebuild with fixed voice."
+    },
+    {
+      "at": "2026-11-29T05:29:34.392136+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel #52 SUCCESS, 34.20s, quality PASS (av_sync 34.17/34.20, no black frames)."
+    },
+    {
+      "at": "2026-11-29T05:29:34.395639+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Audio verified: Whisper transcript shows numbers as words (pandraha/assi/tees), scene order 1-5 correct, first speech 0.26s, no dead-air gaps."
+    },
+    {
+      "at": "2026-11-29T05:29:34.396381+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Approved for 2 PM slot with fixed voice."
+    },
+    {
+      "at": "2026-11-29T05:31:47.776237+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Rebuild #2: add voice.py sentence-split fix (?/! + CTA-only last scene) — build #52 fixed numbers but hook fused with item 1."
+    },
+    {
+      "at": "2026-11-29T05:31:47.777296+00:00",
+      "from": "FAILED",
+      "to": "DISCOVERED",
+      "note": "Reset for voice-fix rebuild #2."
+    },
+    {
+      "at": "2026-11-29T05:31:47.778088+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Re-verified for rebuild #2."
+    },
+    {
+      "at": "2026-11-29T05:31:47.778954+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Ready to rebuild with full voice fix."
     }
   ],
   "publish": {}
