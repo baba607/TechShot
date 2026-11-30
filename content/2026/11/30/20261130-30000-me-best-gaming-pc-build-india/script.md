@@ -16,10 +16,10 @@ Prepared: 2026-11-30 06:15 IST · Status: SCRIPT READY — build + direct publis
 "Tees hazaar me gaming PC? Chhe parts — bina graphics card ke bhi games chalenge!"
 
 ## VOICEOVER SCRIPT (Roman Hindi)
-"Tees hazaar ke budget me gaming PC kaise banayein? Pehla, Ryzen 5 5600GT processor — isme graphics inbuilt hai, alag card ki zaroorat nahi. Dusra, A520M motherboard — paanch hazaar ke aas-paas. Teesra, aath GB RAM — yaad rakhna, RAM ke daam badh gaye hain, baad me solah GB kar lena. Chautha, paanch sau baarah GB SSD — tez boot, tez loading. Paanchva, chaar sau pachas watt ki power supply aur cabinet. Total lagbhag tees hazaar — monitor alag se lena padega. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!"
+"Tees hazaar ke budget me gaming PC kaise banayein? Pehla, Ryzen 5 5600GT — isme graphics inbuilt hai, alag card nahi chahiye. Dusra, A520M motherboard — paanch hazaar ke aas-paas. Teesra, aath GB RAM — RAM ke daam badh gaye hain, baad me upgrade kar lena. Chautha, paanch sau baarah GB SSD — tez boot, tez loading. Paanchva, chaar sau pachas watt ki power supply aur cabinet. Total lagbhag tees hazaar — monitor alag. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!"
 
 ## VOICEOVER SCRIPT (Devanagari)
-"तीस हज़ार के बजट में गेमिंग पीसी कैसे बनाएँ? पहला, राइज़ेन 5 5600जीटी प्रोसेसर — इसमें ग्राफ़िक्स इनबिल्ट है, अलग कार्ड की ज़रूरत नहीं। दूसरा, ए520एम मदरबोर्ड — पाँच हज़ार के आस-पास। तीसरा, आठ जीबी रैम — याद रखना, रैम के दाम बढ़ गए हैं, बाद में सोलह जीबी कर लेना। चौथा, पाँच सौ बारह जीबी एसएसडी — तेज़ बूट, तेज़ लोडिंग। पाँचवाँ, चार सौ पचास वाट की पावर सप्लाई और कैबिनेट। टोटल लगभग तीस हज़ार — मॉनिटर अलग से लेना पड़ेगा। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!"
+"तीस हज़ार के बजट में गेमिंग पीसी कैसे बनाएँ? पहला, राइज़ेन 5 5600जीटी — इसमें ग्राफ़िक्स इनबिल्ट है, अलग कार्ड नहीं चाहिए। दूसरा, ए520एम मदरबोर्ड — पाँच हज़ार के आस-पास। तीसरा, आठ जीबी रैम — रैम के दाम बढ़ गए हैं, बाद में अपग्रेड कर लेना। चौथा, पाँच सौ बारह जीबी एसएसडी — तेज़ बूट, तेज़ लोडिंग। पाँचवाँ, चार सौ पचास वाट की पावर सप्लाई और कैबिनेट। टोटल लगभग तीस हज़ार — मॉनिटर अलग। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!"
 
 ## SCENE BREAKDOWN (images + FFmpeg zoom/pan — har scene 1 image)
 | Scene | Time | Visual (image prompt) | On-screen text |
