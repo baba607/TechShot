@@ -1,0 +1,31 @@
+{
+  "id": "20261130-chatgpt-maker-openai-has-moved-to-the-delhi-high-c",
+  "title": "ChatGPT maker OpenAI has moved to the Delhi High Court to challenge a finding that could expose AI companies to copyright lawsuits from Indian publishers over AI training, according to a Reuters report. In a filing dated November 21, OpenAI challenged pa - Instagram",
+  "summary": "ChatGPT maker OpenAI has moved to the Delhi High Court to challenge a finding that could expose AI companies to copyright lawsuits from Indian publishers over AI training, according to a Reuters report. In a filing dated November 21, OpenAI challenged pa&nbsp;&nbsp;Instagram",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tN3hrbzZZUlBfNGoyYTBIWWhBNXZiRlRQaEdrUE45RlNNUTh1WWJMcWxNSU5VdDBtNGp5dmNDYjg1bFVUbE1sZEU4ZFRYX084eEE?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-11-30T11:49:50+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-30T23:28:59.244418+00:00",
+  "updated_at": "2026-11-30T23:28:59.244684+00:00",
+  "history": [
+    {
+      "at": "2026-11-30T23:28:59.244422+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

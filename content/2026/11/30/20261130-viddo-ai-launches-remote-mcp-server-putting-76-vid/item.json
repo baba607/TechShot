@@ -1,0 +1,31 @@
+{
+  "id": "20261130-viddo-ai-launches-remote-mcp-server-putting-76-vid",
+  "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini - markets.businessinsider.com",
+  "summary": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini&nbsp;&nbsp;markets.businessinsider.com",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQVlhX3lWOWdYQmJHWF85SWVXa2h3QndSeExnWlE1cGZyZ19iNnIxSk1ENGc2Z0xrNHhrdWxyczBUb011N0JrYWlMZG9rNjhoSWVEa19hdE92VFIwLVVJUi1YaHdzLWdZQ1J5LUZhVVlpQ3ZiTGZFOTUzeDctVWxaUzRPMUZUSlI0YUZFcVU4cEZEMExfOTZIaFFNUEI4N29mbG1xNG5adE1scjZTUEtEaVBNWXVZZVJMRl93cWkwWkwwektSdnUzaU5OYjRMM3IxazRlemR2U2dJcnJlZURxSkliVzhjU01wclNzeE1mMENOTGxqQjVvV09YSjhVb3p3UWZHQQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-11-30T08:03:03+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-30T23:28:59.215607+00:00",
+  "updated_at": "2026-11-30T23:28:59.216055+00:00",
+  "history": [
+    {
+      "at": "2026-11-30T23:28:59.215611+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

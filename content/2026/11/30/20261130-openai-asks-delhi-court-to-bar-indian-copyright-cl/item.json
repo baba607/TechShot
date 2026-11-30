@@ -1,0 +1,31 @@
+{
+  "id": "20261130-openai-asks-delhi-court-to-bar-indian-copyright-cl",
+  "title": "OpenAI Asks Delhi Court to Bar Indian Copyright Claims Over Offshore AI Training - BigGo Finance",
+  "summary": "OpenAI Asks Delhi Court to Bar Indian Copyright Claims Over Offshore AI Training&nbsp;&nbsp;BigGo Finance",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMSGtGSkFyUkdkS2J6dFl5WWZCcFRWQnJFZGtLR0p1akRzQ1RKRm9RclBONi1hQU9MV0hHakZ0bjRRMmZkUndWbURaZ3JLUGVmZ0l3UEpJNTRyNGlFSVJzQ2FSbWdGVXppQWFZQ0ZONTdWY3NyU3c?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-11-30T10:25:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-30T23:28:59.229947+00:00",
+  "updated_at": "2026-11-30T23:28:59.230223+00:00",
+  "history": [
+    {
+      "at": "2026-11-30T23:28:59.229950+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

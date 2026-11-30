@@ -1,0 +1,31 @@
+{
+  "id": "20261130-chatgpt-android-app-tests-hands-free-calls-sms-and",
+  "title": "ChatGPT Android app tests hands-free calls, SMS and screen-reading tools - Adgully",
+  "summary": "ChatGPT Android app tests hands-free calls, SMS and screen-reading tools&nbsp;&nbsp;Adgully",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVdwYjlsdGpTelA0cTNBQkxLSldTaFBXc05YWWVnZzNtM0lZU2cyOEZpU3NDMGx2TWl3RmdwMzdQbndyV1FKcmg5NUdnZ1pBc1VyNEQwRFNwVFI1RVJUanJ4Sng5UFR5QkxsekluSmczZlE2RG85QjRRcDFEcE96Y0stTS1jQjNrQlIwM2hWR05aT0FxaDRQQUlaNl9sMFVUY01VNlNXQzFTQQ?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-11-30T05:35:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-11-30T23:28:59.239559+00:00",
+  "updated_at": "2026-11-30T23:28:59.239822+00:00",
+  "history": [
+    {
+      "at": "2026-11-30T23:28:59.239562+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
