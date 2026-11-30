@@ -16,10 +16,10 @@ Sabse sasta 5G phone under 10000 India
 "Das hazaar se kam me 5G phone? Paanch best picks — pehla sirf aath hazaar ka!"
 
 ## VOICEOVER SCRIPT (Roman Hindi)
-"Das hazaar ke budget me best 5G phone kaunsa hai? Pehla, Redmi A4 5G — sabse sasta, badi screen, badi battery. Dusra, Poco C75 5G — pachas megapixel camera, students ke liye best. Teesra, Samsung Galaxy M06 5G — chaar saal ke Android updates, lambi life. Chautha, Redmi 14C 5G — badi screen, tez chip. Paanchva, iQOO Z10 Lite 5G — chhe hazaar mAh ki battery, sabse badi. Prices aath hazaar se das hazaar ke beech hain, live price check karo. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!"
+"Das hazaar ke budget me best 5G phone kaunsa hai? Pehla, Redmi A4 5G — sabse sasta, badi battery. Dusra, Poco C75 5G — pachas megapixel camera. Teesra, Samsung Galaxy M06 5G — chaar saal ke Android updates. Chautha, Redmi 14C 5G — badi screen, tez chip. Paanchva, iQOO Z10 Lite 5G — chhe hazaar mAh ki battery. Prices aath hazaar se das hazaar ke beech hain, live price check karo. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!"
 
 ## VOICEOVER SCRIPT (Devanagari)
-"दस हज़ार के बजट में बेस्ट 5जी फोन कौनसा है? पहला, रेडमी ए4 5जी — सबसे सस्ता, बड़ी स्क्रीन, बड़ी बैटरी। दूसरा, पोको सी75 5जी — पचास मेगापिक्सल कैमरा, स्टूडेंट्स के लिए बेस्ट। तीसरा, सैमसंग गैलेक्सी एम06 5जी — चार साल के एंड्रॉयड अपडेट्स, लंबी लाइफ़। चौथा, रेडमी 14सी 5जी — बड़ी स्क्रीन, तेज़ चिप। पाँचवाँ, आईकू जेड टेन लाइट 5जी — छह हज़ार mAh की बैटरी, सबसे बड़ी। क़ीमतें आठ हज़ार से दस हज़ार के बीच हैं, लाइव प्राइस चेक करो। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!"
+"दस हज़ार के बजट में बेस्ट 5जी फोन कौनसा है? पहला, रेडमी ए4 5जी — सबसे सस्ता, बड़ी बैटरी। दूसरा, पोको सी75 5जी — पचास मेगापिक्सल कैमरा। तीसरा, सैमसंग गैलेक्सी एम06 5जी — चार साल के एंड्रॉयड अपडेट्स। चौथा, रेडमी 14सी 5जी — बड़ी स्क्रीन, तेज़ चिप। पाँचवाँ, आईकू जेड टेन लाइट 5जी — छह हज़ार mAh की बैटरी। क़ीमतें आठ हज़ार से दस हज़ार के बीच हैं, लाइव प्राइस चेक करो। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!"
 
 ## SCENE BREAKDOWN (images + FFmpeg zoom/pan — har scene 1 image)
 | Scene | Time | Visual (image prompt) | On-screen text |
