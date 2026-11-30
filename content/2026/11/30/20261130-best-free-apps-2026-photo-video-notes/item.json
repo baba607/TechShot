@@ -1,0 +1,42 @@
+{
+  "id": "20261130-best-free-apps-2026-photo-video-notes",
+  "title": "Best Free Apps 2026 Photo Video Notes",
+  "summary": "5 best free apps for Android in 2026: Snapseed (photo edit), VN (video edit — CapCut banned in India), Google Gemini (AI assistant), Notion (notes), Canva (design).",
+  "score": 9.0,
+  "sources": [
+    {
+      "url": "https://techno360.in/10-best-free-ai-apps-for-android-in-2026-you-should-download-right-now/",
+      "name": "Techno360 — 10 Best Free AI Apps for Android in 2026 (Aug 2026; CapCut banned in India)",
+      "date": "2026-08-01"
+    },
+    {
+      "url": "https://geekchamp.com/which-lightweight-android-apps-can-replace-ai-editors-summarizers-and-assistants/",
+      "name": "Geekchamp — Best Lightweight Android Apps for Offline Editing and AI (checked Nov 2026)",
+      "date": "2026-11-01"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-11-30T00:35:28.412195+00:00",
+  "updated_at": "2026-11-30T00:37:06.385313+00:00",
+  "history": [
+    {
+      "at": "2026-11-30T00:35:28.412203+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-11-30T00:37:06.384913+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (evergreen fallback — scan verified nothing)."
+    },
+    {
+      "at": "2026-11-30T00:37:06.385306+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Evergreen script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
