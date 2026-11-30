@@ -15,9 +15,9 @@
       "date": "2026-11-12"
     }
   ],
-  "status": "SCRIPT_READY",
+  "status": "APPROVED",
   "created_at": "2026-11-30T00:35:28.411839+00:00",
-  "updated_at": "2026-11-30T00:37:06.383972+00:00",
+  "updated_at": "2026-11-30T01:31:04.279287+00:00",
   "history": [
     {
       "at": "2026-11-30T00:35:28.411850+00:00",
@@ -36,6 +36,24 @@
       "from": "VERIFIED",
       "to": "SCRIPT_READY",
       "note": "Evergreen script written — ready to build."
+    },
+    {
+      "at": "2026-11-30T01:31:03.720164+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel #60 SUCCESS, 38.37s, quality PASS (CI), on release reel-20261130-30000-me-best-gaming-pc-build-india."
+    },
+    {
+      "at": "2026-11-30T01:31:03.720906+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Audio verified: transcript shows narration in order (Ryzen 5600GT, A520M, 8GB RAM, 512GB SSD, PSU+cabinet), CTA last, numbers as words, brands correct, first speech 0.00s, last speech ends 37.92s, no silence >=0.5s; frames checked: title card NOV 2026, scene 3 board+RAM aligned, end card not black."
+    },
+    {
+      "at": "2026-11-30T01:31:04.279261+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Human approved after watching."
     }
   ],
   "publish": {}
