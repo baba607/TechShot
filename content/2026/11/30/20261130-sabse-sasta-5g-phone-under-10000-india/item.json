@@ -1,0 +1,42 @@
+{
+  "id": "20261130-sabse-sasta-5g-phone-under-10000-india",
+  "title": "Sabse Sasta 5G Phone Under 10000 India",
+  "summary": "Top 5 cheapest 5G phones under Rs 10,000 in India (Nov 2026): Redmi A4 5G, POCO C75 5G, Samsung Galaxy M06 5G, Redmi 14C 5G, iQOO Z10 Lite 5G.",
+  "score": 9.0,
+  "sources": [
+    {
+      "url": "https://www.smartprix.com/mobiles/price-below_10000/with-5g/exclude_upcoming-stock",
+      "name": "Smartprix — 5G Mobile Phones Under Rs 10,000 (updated 25 Nov 2026)",
+      "date": "2026-11-25"
+    },
+    {
+      "url": "https://www.analyticsinsight.net/phones/best-budget-smartphones-under-rs-10000-to-buy",
+      "name": "Analytics Insight — Which Smartphone Under Rs. 10,000 Should You Buy? (Flipkart prices 16 Nov 2026)",
+      "date": "2026-11-16"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-11-30T00:35:28.410871+00:00",
+  "updated_at": "2026-11-30T00:37:06.382344+00:00",
+  "history": [
+    {
+      "at": "2026-11-30T00:35:28.410906+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-11-30T00:37:06.381598+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (evergreen fallback — scan verified nothing)."
+    },
+    {
+      "at": "2026-11-30T00:37:06.382335+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Evergreen script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
