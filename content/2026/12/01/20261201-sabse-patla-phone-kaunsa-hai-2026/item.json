@@ -1,1 +1,66 @@
-{"created_at":"2026-12-01T00:40:00.000000+00:00","history":[{"at":"2026-12-01T00:40:00.000000+00:00","from":null,"note":"Evergreen idea — morning prep 1 Dec 2026 (scan verified nothing).","to":"DISCOVERED"},{"at":"2026-12-01T00:40:00.000000+00:00","from":"DISCOVERED","note":"Verified against 2 sources (evergreen fallback — scan verified nothing).","to":"VERIFIED"},{"at":"2026-12-01T00:40:00.000000+00:00","from":"VERIFIED","note":"Evergreen script written — ready to build.","to":"SCRIPT_READY"}],"id":"20261201-sabse-patla-phone-kaunsa-hai-2026","publish":{},"score":9.0,"sources":[{"date":"2026-11-01","name":"91mobiles — Slimmest Phones in India with Price on November 2026","url":"https://www.91mobiles.com/list-of-phones/slimmest-phones?filters=fl_is_base_product=y;rngFl_mob_thickness=0.1-7.5;rngFl_product_status.price.wap=40000-60000.01"},{"date":"2026-11-11","name":"Cashify — The Top 20 Slimmest Phones In India!","url":"https://www.cashify.in/top-slimmest-phones-in-india-features-all-details"}],"status":"SCRIPT_READY","summary":"2026 ke sabse patle phones: iPhone Air 5.6 mm, TECNO Spark Slim 5.75 mm, Galaxy S25 Edge 5.8 mm, Tecno Pova Slim 5.95 mm with 5160mAh battery, Motorola Edge 70 5.99 mm — thickness, battery aur price comparison.","title":"Sabse Patla Phone Kaunsa Hai 2026","updated_at":"2026-12-01T00:40:00.000000+00:00","verification":{"reasons":["Thickness and prices verified against 91mobiles Nov 2026 list and Cashify Top 20 list."],"verdict":"VERIFIED"}}
+{
+  "created_at": "2026-12-01T00:40:00.000000+00:00",
+  "history": [
+    {
+      "at": "2026-12-01T00:40:00.000000+00:00",
+      "from": null,
+      "note": "Evergreen idea — morning prep 1 Dec 2026 (scan verified nothing).",
+      "to": "DISCOVERED"
+    },
+    {
+      "at": "2026-12-01T00:40:00.000000+00:00",
+      "from": "DISCOVERED",
+      "note": "Verified against 2 sources (evergreen fallback — scan verified nothing).",
+      "to": "VERIFIED"
+    },
+    {
+      "at": "2026-12-01T00:40:00.000000+00:00",
+      "from": "VERIFIED",
+      "note": "Evergreen script written — ready to build.",
+      "to": "SCRIPT_READY"
+    },
+    {
+      "at": "2026-12-01T01:29:00.331476+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel #61 SUCCESS, 36.30s, quality PASS (CI), on release reel-20261201-sabse-patla-phone-kaunsa-hai-2026."
+    },
+    {
+      "at": "2026-12-01T01:29:00.343676+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Audio verified: transcript shows narration in order (iPhone Air, S25 Edge, Tecno Pova Slim, battery warning), CTA last, numbers as words, first speech 0.00s, last speech ends 36.48s, no silence >=0.5s; frames checked: title card SABSE PATLA PHONE 2026, end card not black."
+    },
+    {
+      "at": "2026-12-01T01:29:00.697482+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Human approved after watching."
+    }
+  ],
+  "id": "20261201-sabse-patla-phone-kaunsa-hai-2026",
+  "publish": {},
+  "score": 9.0,
+  "sources": [
+    {
+      "date": "2026-11-01",
+      "name": "91mobiles — Slimmest Phones in India with Price on November 2026",
+      "url": "https://www.91mobiles.com/list-of-phones/slimmest-phones?filters=fl_is_base_product=y;rngFl_mob_thickness=0.1-7.5;rngFl_product_status.price.wap=40000-60000.01"
+    },
+    {
+      "date": "2026-11-11",
+      "name": "Cashify — The Top 20 Slimmest Phones In India!",
+      "url": "https://www.cashify.in/top-slimmest-phones-in-india-features-all-details"
+    }
+  ],
+  "status": "APPROVED",
+  "summary": "2026 ke sabse patle phones: iPhone Air 5.6 mm, TECNO Spark Slim 5.75 mm, Galaxy S25 Edge 5.8 mm, Tecno Pova Slim 5.95 mm with 5160mAh battery, Motorola Edge 70 5.99 mm — thickness, battery aur price comparison.",
+  "title": "Sabse Patla Phone Kaunsa Hai 2026",
+  "updated_at": "2026-12-01T01:29:00.697514+00:00",
+  "verification": {
+    "reasons": [
+      "Thickness and prices verified against 91mobiles Nov 2026 list and Cashify Top 20 list."
+    ],
+    "verdict": "VERIFIED"
+  }
+}
