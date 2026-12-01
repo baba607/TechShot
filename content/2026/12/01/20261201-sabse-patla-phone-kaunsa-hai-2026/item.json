@@ -36,10 +36,35 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Human approved after watching."
+    },
+    {
+      "at": "2026-12-01T11:01:38.641736+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
   "id": "20261201-sabse-patla-phone-kaunsa-hai-2026",
-  "publish": {},
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18107089169644298",
+      "detail": "Published Reel, media id 18107089169644298"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1491235376437511",
+      "detail": "Published Facebook Reel, video id 1491235376437511"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "rcmH4sD1GqY",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/rcmH4sD1GqY"
+    }
+  },
   "score": 9.0,
   "sources": [
     {
@@ -53,10 +78,10 @@
       "url": "https://www.cashify.in/top-slimmest-phones-in-india-features-all-details"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "summary": "2026 ke sabse patle phones: iPhone Air 5.6 mm, TECNO Spark Slim 5.75 mm, Galaxy S25 Edge 5.8 mm, Tecno Pova Slim 5.95 mm with 5160mAh battery, Motorola Edge 70 5.99 mm — thickness, battery aur price comparison.",
   "title": "Sabse Patla Phone Kaunsa Hai 2026",
-  "updated_at": "2026-12-01T01:29:00.697514+00:00",
+  "updated_at": "2026-12-01T11:01:38.641744+00:00",
   "verification": {
     "reasons": [
       "Thickness and prices verified against 91mobiles Nov 2026 list and Cashify Top 20 list."
