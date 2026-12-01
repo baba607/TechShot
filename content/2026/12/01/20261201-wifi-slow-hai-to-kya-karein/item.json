@@ -36,10 +36,35 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Human approved after watching."
+    },
+    {
+      "at": "2026-12-01T15:42:10.775780+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
   "id": "20261201-wifi-slow-hai-to-kya-karein",
-  "publish": {},
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18135193060770127",
+      "detail": "Published Reel, media id 18135193060770127"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1110915061326829",
+      "detail": "Published Facebook Reel, video id 1110915061326829"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "yZ1QCMsJiP0",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/yZ1QCMsJiP0"
+    }
+  },
   "score": 9.0,
   "sources": [
     {
@@ -53,10 +78,10 @@
       "url": "https://www.infobits.in/how-to-boost-wi-fi-speed/"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "summary": "Wi-Fi slow hai to 5 free fixes: router restart 30 second, router uncha aur beech me rakho, paas ke devices 5GHz par, channel 1/6/11, firmware update — mesh sirf door wale kamron ke liye.",
   "title": "Wi-Fi Slow Hai To Kya Karein",
-  "updated_at": "2026-12-01T01:29:01.110388+00:00",
+  "updated_at": "2026-12-01T15:42:10.775787+00:00",
   "verification": {
     "reasons": [
       "Fixes verified against TechLein and Infobits 2026 guides."
