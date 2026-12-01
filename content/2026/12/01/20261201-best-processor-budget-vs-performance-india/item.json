@@ -36,10 +36,35 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Human approved after watching."
+    },
+    {
+      "at": "2026-12-01T05:40:06.800985+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
   "id": "20261201-best-processor-budget-vs-performance-india",
-  "publish": {},
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18660872614063925",
+      "detail": "Published Reel, media id 18660872614063925"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1653371842954936",
+      "detail": "Published Facebook Reel, video id 1653371842954936"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "UwIICPRVPYA",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/UwIICPRVPYA"
+    }
+  },
   "score": 9.0,
   "sources": [
     {
@@ -53,10 +78,10 @@
       "url": "https://TechWeu.com/best-processors-under-15000-india"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "summary": "PC ke liye best processor budget vs performance: Ryzen 5 5500 ~Rs 10,949 budget, Ryzen 5 7600X Rs 17,699 best value, Ryzen 5 9600X Rs 25,299 newest, Ryzen 7 7800X3D Rs 48,999 gaming king — board/RAM/cooler cost extra.",
   "title": "Best Processor Budget vs Performance India",
-  "updated_at": "2026-12-01T01:29:00.886250+00:00",
+  "updated_at": "2026-12-01T05:40:06.800992+00:00",
   "verification": {
     "reasons": [
       "Prices verified against GamingNation Nov 2026 list and TechWeu 30 Nov 2026 list."
