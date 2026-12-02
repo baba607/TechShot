@@ -1,1 +1,66 @@
-{"created_at": "2026-12-02T00:40:00.000000+00:00", "history": [{"at": "2026-12-02T00:40:00.000000+00:00", "from": null, "note": "Evergreen idea — morning prep 2 Dec 2026 (scan verified nothing).", "to": "DISCOVERED"}, {"at": "2026-12-02T00:40:00.000000+00:00", "from": "DISCOVERED", "note": "Verified against 2 sources (evergreen fallback — scan verified nothing).", "to": "VERIFIED"}, {"at": "2026-12-02T00:40:00.000000+00:00", "from": "VERIFIED", "note": "Evergreen script written — ready to build.", "to": "SCRIPT_READY"}], "id": "20261202-best-laptop-under-50000-india", "publish": {}, "score": 9.0, "sources": [{"date": "2026-12-01", "name": "Sync8 — Best Laptops Between Rs 35,000 and Rs 50,000 in India (December 2026)", "url": "https://sync8.in/blogs/best-laptops-35000-to-50000"}, {"date": "2026-12-01", "name": "TechBytes — Best Laptop Under Rs 50,000 in India 2026: Live Prices", "url": "https://techbytes.app/posts/best-laptop-under-50000-india/"}], "status": "SCRIPT_READY", "summary": "Pachaas hazaar ke andar best laptops: Lenovo V15 Rs 48,790 Ryzen 3 8GB/512GB best overall, Acer Aspire Lite Rs 46,790 best value, Acer Aspire One Rs 42,990 Ryzen 5 best processor, HP 15s Rs 45,890, Acer One Pro Rs 42,900 cheapest.", "title": "Best Laptop Under 50000 India", "updated_at": "2026-12-02T00:40:00.000000+00:00", "verification": {"verdict": "VERIFIED", "reasons": ["Prices and specs verified against Sync8 1 Dec 2026 list and TechBytes December 2026 live prices list."]}}
+{
+  "created_at": "2026-12-02T00:40:00.000000+00:00",
+  "history": [
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": null,
+      "note": "Evergreen idea — morning prep 2 Dec 2026 (scan verified nothing).",
+      "to": "DISCOVERED"
+    },
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": "DISCOVERED",
+      "note": "Verified against 2 sources (evergreen fallback — scan verified nothing).",
+      "to": "VERIFIED"
+    },
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": "VERIFIED",
+      "note": "Evergreen script written — ready to build.",
+      "to": "SCRIPT_READY"
+    },
+    {
+      "at": "2026-12-02T12:13:14.185419+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel #65 success; release final_video.mp4 verified."
+    },
+    {
+      "at": "2026-12-02T12:13:14.185923+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Audio checked: order hook, items, tip, CTA last; no long silence."
+    },
+    {
+      "at": "2026-12-02T12:13:14.186417+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Approved by Muse per Ajay standing rule: build and post directly."
+    }
+  ],
+  "id": "20261202-best-laptop-under-50000-india",
+  "publish": {},
+  "score": 9.0,
+  "sources": [
+    {
+      "date": "2026-12-01",
+      "name": "Sync8 — Best Laptops Between Rs 35,000 and Rs 50,000 in India (December 2026)",
+      "url": "https://sync8.in/blogs/best-laptops-35000-to-50000"
+    },
+    {
+      "date": "2026-12-01",
+      "name": "TechBytes — Best Laptop Under Rs 50,000 in India 2026: Live Prices",
+      "url": "https://techbytes.app/posts/best-laptop-under-50000-india/"
+    }
+  ],
+  "status": "APPROVED",
+  "summary": "Pachaas hazaar ke andar best laptops: Lenovo V15 Rs 48,790 Ryzen 3 8GB/512GB best overall, Acer Aspire Lite Rs 46,790 best value, Acer Aspire One Rs 42,990 Ryzen 5 best processor, HP 15s Rs 45,890, Acer One Pro Rs 42,900 cheapest.",
+  "title": "Best Laptop Under 50000 India",
+  "updated_at": "2026-12-02T12:13:14.186423+00:00",
+  "verification": {
+    "verdict": "VERIFIED",
+    "reasons": [
+      "Prices and specs verified against Sync8 1 Dec 2026 list and TechBytes December 2026 live prices list."
+    ]
+  }
+}
