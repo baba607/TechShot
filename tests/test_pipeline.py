@@ -25,7 +25,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
 import config  # noqa: E402
-from src import captions, library, news, quality, script as script_mod, verify  # noqa: E402
+from src import captions, library, news, quality, script as script_mod, seo, verify  # noqa: E402
 from src import latin_fix, pron_fix, trim, voice as voice_mod  # noqa: E402
 from src import video as video_mod  # noqa: E402
 from src.publish import facebook, instagram, youtube  # noqa: E402
@@ -194,20 +194,291 @@ class TestScript(unittest.TestCase):
             self.assertTrue(s["sources"], name)
 
 
-class TestCaptions(unittest.TestCase):
-    def test_instagram_has_brand_tags(self):
-        cap = captions.instagram_caption(good_script())
-        self.assertIn("#TechShot", cap)
-
-    def test_youtube_title_max_100(self):
+class TestDynamicSeo(unittest.TestCase):
+    def camera_script(self):
         s = good_script()
-        s["caption_youtube_title"] = "X" * 150
-        self.assertLessEqual(len(captions.youtube_title(s)), 100)
+        s.update({
+            "title": "Best Camera Phone Under 25000 India",
+            "hook": "Camera ke liye best phone kaunsa hai?",
+            "voiceover": (
+                "Best camera phone under 25000 India me Nothing Phone 3a "
+                "telephoto lens ke saath hai. Poco X7 Pro Sony OIS camera "
+                "deta hai. CMF Phone 2 Pro triple camera ke saath hai. "
+                "Lens dekho, megapixel nahi. Aisi hi Tech Updates ke liye "
+                "Tech Shot ko follow karo!"
+            ),
+            "scenes": [
+                {"text": "BEST CAMERA PHONE", "visual": "phones", "time": "0-3s"},
+                {"text": "NOTHING PHONE 3A", "visual": "phone", "time": "3-10s"},
+                {"text": "POCO X7 PRO", "visual": "phone", "time": "10-20s"},
+                {"text": "CMF PHONE 2 PRO", "visual": "phone", "time": "20-28s"},
+                {"text": "TECH SHOT", "visual": "logo", "time": "28-35s"},
+            ],
+            "caption_instagram": "Old caption #TechShot #TechNewsHindi",
+            "caption_youtube_title": "Best Camera Phone Under 25000 India",
+            "caption_youtube_description": (
+                "Best camera phone under 25000 India me Nothing Phone 3a, "
+                "Poco X7 Pro aur CMF Phone 2 Pro camera ke liye strong hain."
+            ),
+            "hashtags": ["#TechShot", "#TechNewsHindi", "#AINews",
+                         "#NothingPhone3a"],
+        })
+        item = {
+            "title": "Best Camera Phone Under 25000 India",
+            "summary": (
+                "Nothing Phone 3a telephoto, Poco X7 Pro Sony OIS, "
+                "CMF Phone 2 Pro triple camera."
+            ),
+            "sources": [{"name": "Example", "url": "https://example.com"}],
+        }
+        return s, item
 
-    def test_youtube_tags_max_15(self):
-        s = good_script()
-        s["hashtags"] = [f"#Tag{i}" for i in range(20)]
-        self.assertLessEqual(len(captions.youtube_tags(s)), 15)
+    def laptop_script(self):
+        s, _item = self.camera_script()
+        s.update({
+            "title": "Best Laptop Under 50000 India",
+            "hook": "Pachaas hazaar ke andar best laptop kaunsa hai?",
+            "voiceover": (
+                "Best laptop under 50000 India me Lenovo V15 Ryzen 3, "
+                "8GB RAM aur SSD ke saath hai. Acer Aspire Lite value "
+                "option hai. Acer Aspire One Ryzen 5 processor deta hai. "
+                "RAM kam mat lena. Aisi hi Tech Updates ke liye Tech Shot "
+                "ko follow karo!"
+            ),
+            "scenes": [
+                {"text": "BEST LAPTOP", "visual": "laptops", "time": "0-3s"},
+                {"text": "LENOVO V15", "visual": "laptop", "time": "3-10s"},
+                {"text": "ACER ASPIRE LITE", "visual": "laptop", "time": "10-20s"},
+                {"text": "ACER ASPIRE ONE", "visual": "laptop", "time": "20-28s"},
+                {"text": "TECH SHOT", "visual": "logo", "time": "28-35s"},
+            ],
+            "caption_instagram": "",
+            "caption_youtube_title": "",
+            "caption_youtube_description": "",
+            "hashtags": ["#TechShot", "#TechNewsHindi", "#AINews"],
+        })
+        item = {
+            "title": "Best Laptop Under 50000 India",
+            "summary": "Lenovo V15, Acer Aspire Lite, Acer Aspire One laptops.",
+            "sources": [{"name": "Example", "url": "https://example.com"}],
+        }
+        return s, item
+
+    def test_metadata_is_content_derived_and_platform_specific(self):
+        script, item = self.camera_script()
+        metadata = seo.generate_metadata(script, item=item)
+        self.assertEqual(metadata["validation_problems"], [])
+        self.assertEqual(
+            metadata["main_keyword"], "Best Camera Phone Under 25000 India"
+        )
+        self.assertTrue(metadata["youtube"]["title"].startswith(
+            metadata["main_keyword"]
+        ))
+        self.assertTrue(metadata["youtube"]["description"].startswith(
+            metadata["main_keyword"]
+        ))
+        self.assertTrue(metadata["instagram"]["caption"].startswith(
+            metadata["main_keyword"]
+        ))
+        self.assertTrue(metadata["facebook"]["description"].startswith(
+            metadata["main_keyword"]
+        ))
+        self.assertNotEqual(
+            metadata["instagram"]["caption"],
+            metadata["facebook"]["description"],
+        )
+        self.assertNotEqual(
+            metadata["youtube"]["description"],
+            metadata["instagram"]["caption"],
+        )
+        all_hashtags = (
+            metadata["youtube"]["hashtags"]
+            + metadata["instagram"]["hashtags"]
+            + metadata["facebook"]["hashtags"]
+        )
+        for fixed in ("#TechShot", "#TechNewsHindi", "#AINews"):
+            self.assertNotIn(fixed, all_hashtags)
+        self.assertTrue(any("NothingPhone3a" in tag for tag in all_hashtags))
+        self.assertLessEqual(len(metadata["youtube"]["title"]), 100)
+        self.assertLessEqual(len(metadata["youtube"]["tags"]), 15)
+
+    def test_different_videos_get_different_hashtags_and_tags(self):
+        camera_script, camera_item = self.camera_script()
+        laptop_script, laptop_item = self.laptop_script()
+        camera = seo.generate_metadata(camera_script, item=camera_item)
+        laptop = seo.generate_metadata(laptop_script, item=laptop_item)
+        self.assertNotEqual(
+            set(camera["instagram"]["hashtags"]),
+            set(laptop["instagram"]["hashtags"]),
+        )
+        self.assertNotEqual(
+            set(camera["youtube"]["tags"]), set(laptop["youtube"]["tags"])
+        )
+        self.assertTrue(any("LenovoV15" in tag
+                            for tag in laptop["instagram"]["hashtags"]))
+
+    def test_ai_failure_uses_content_fallback_not_fixed_tags(self):
+        script, item = self.camera_script()
+
+        def failing_provider(*_args):
+            raise RuntimeError("provider down")
+
+        metadata = seo.generate_metadata(
+            script, item=item, ai_provider=failing_provider
+        )
+        self.assertEqual(
+            metadata["generation_source"],
+            "content_fallback_after_ai_failure",
+        )
+        self.assertEqual(metadata["validation_problems"], [])
+        self.assertNotIn("#TechShot", metadata["instagram"]["hashtags"])
+        self.assertTrue(any("pocox7pro" in tag.lower()
+                            for tag in metadata["instagram"]["hashtags"]))
+
+    def test_unrelated_ai_metadata_is_rejected_to_fallback(self):
+        script, item = self.camera_script()
+
+        def unrelated_provider(*_args):
+            return {
+                "_provider": "gemini",
+                "main_keyword": "Cricket World Cup Final",
+                "related_keywords": ["cricket stadium"],
+                "search_terms": ["cricket final tickets"],
+                "youtube": {
+                    "title": "Cricket World Cup Final",
+                    "description": "Cricket World Cup Final match.",
+                    "tags": ["cricket"],
+                    "hashtags": ["#Cricket"],
+                },
+                "instagram": {
+                    "caption": "Cricket World Cup Final",
+                    "hashtags": ["#Cricket"],
+                },
+                "facebook": {
+                    "description": "Cricket World Cup Final",
+                    "hashtags": ["#Cricket"],
+                },
+            }
+
+        metadata = seo.generate_metadata(
+            script, item=item, ai_provider=unrelated_provider
+        )
+        self.assertEqual(
+            metadata["generation_source"],
+            "content_fallback_after_ai_failure",
+        )
+        self.assertIn("Camera Phone", metadata["main_keyword"])
+
+    def test_valid_ai_metadata_is_used_after_validation(self):
+        script, item = self.camera_script()
+
+        def ai_provider(analysis, *_args):
+            main = analysis["main_keyword"]
+            return {
+                "_provider": "groq",
+                "main_keyword": main,
+                "related_keywords": ["Nothing Phone 3a", "Poco X7 Pro"],
+                "search_terms": [main.lower(), "nothing phone 3a price"],
+                "youtube": {
+                    "title": f"{main} | Nothing Phone 3a vs Poco X7 Pro",
+                    "description": (
+                        f"{main}: Nothing Phone 3a telephoto aur Poco X7 Pro "
+                        "Sony OIS camera comparison."
+                    ),
+                    "tags": [main.lower(), "nothing phone 3a", "poco x7 pro"],
+                    "hashtags": ["#NothingPhone3a", "#PocoX7Pro"],
+                },
+                "instagram": {
+                    "caption": (
+                        f"{main}\nNothing Phone 3a ya Poco X7 Pro — "
+                        "camera ke liye kaunsa better hai?"
+                    ),
+                    "hashtags": ["#NothingPhone3a", "#PocoX7Pro",
+                                 "#TelephotoLens"],
+                },
+                "facebook": {
+                    "description": (
+                        f"{main} — telephoto lens aur Sony OIS camera "
+                        "options par detail hai."
+                    ),
+                    "hashtags": ["#NothingPhone3a", "#SonyOIS"],
+                },
+            }
+
+        metadata = seo.generate_metadata(
+            script, item=item, ai_provider=ai_provider
+        )
+        self.assertEqual(
+            metadata["generation_source"], "groq_ai+content_validation"
+        )
+        self.assertEqual(metadata["validation_problems"], [])
+        self.assertIn("vs Poco X7 Pro", metadata["youtube"]["title"])
+
+    def test_configured_ai_provider_gemini_then_groq_fallback(self):
+        script, item = self.camera_script()
+        analysis = seo.analyze_content(script, item=item)
+        calls = []
+
+        def fake_post(url, payload, headers, timeout):
+            calls.append((url, payload, headers, timeout))
+            if "generativelanguage.googleapis.com" in url:
+                raise seo.SeoAiError("gemini down")
+            return {
+                "choices": [{
+                    "message": {
+                        "content": json.dumps({
+                            "main_keyword": analysis["main_keyword"],
+                            "related_keywords": ["Nothing Phone 3a"],
+                            "search_terms": [analysis["main_keyword"].lower()],
+                            "youtube": {
+                                "title": analysis["main_keyword"],
+                                "description": analysis["main_keyword"],
+                                "tags": [analysis["main_keyword"].lower()],
+                                "hashtags": ["#NothingPhone3a"],
+                            },
+                            "instagram": {
+                                "caption": analysis["main_keyword"],
+                                "hashtags": ["#NothingPhone3a"],
+                            },
+                            "facebook": {
+                                "description": analysis["main_keyword"],
+                                "hashtags": ["#NothingPhone3a"],
+                            },
+                        })
+                    }
+                }]
+            }
+
+        provider = seo.configured_ai_provider(
+            provider="auto",
+            gemini_api_key="test-gemini-key",
+            groq_api_key="test-groq-key",
+        )
+        with mock.patch.object(seo, "_post_json", side_effect=fake_post):
+            candidate = provider(analysis, script, item, None)
+        self.assertEqual(candidate["_provider"], "groq")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[0][2]["x-goog-api-key"], "test-gemini-key")
+        self.assertEqual(
+            calls[1][2]["Authorization"], "Bearer test-groq-key"
+        )
+        self.assertIn("Nothing Phone 3a", json.dumps(calls[0][1]))
+
+    def test_caption_helpers_use_dynamic_metadata(self):
+        script, item = self.camera_script()
+        self.assertNotIn(
+            "#TechShot", captions.instagram_caption(script, item=item)
+        )
+        self.assertLessEqual(
+            len(captions.youtube_title(script, item=item)), 100
+        )
+        self.assertLessEqual(
+            len(captions.youtube_tags(script, item=item)), 15
+        )
+        self.assertNotEqual(
+            captions.instagram_caption(script, item=item),
+            captions.facebook_description(script, item=item),
+        )
 
 
 class TestVoice(unittest.TestCase):
