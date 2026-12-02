@@ -1,0 +1,31 @@
+{
+  "id": "20261202-i-ditched-gemini-s-desktop-app-for-its-open-source",
+  "title": "I ditched Gemini's desktop app for its open source rival that does the same job for free - Android Police",
+  "summary": "I ditched Gemini's desktop app for its open source rival that does the same job for free&nbsp;&nbsp;Android Police",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlFhYXJ1YWczM2llT2FMV1FpV0dhZXctd0Nqak5aa3pGUm9PZzB3WUFfak45QXotbUZIZ193ajM1a05zejRCTlpJTHZwYnllNlBIbUtGSDJiR0d1bVlFelBhSkw5S3dqQTFyWmwyNFVBaWJKT08tWUJOWS1EdDNEX2prckpiQzVBblU2QnVXWXdBejJET2NQSDJVaURTeDNmZjl0UkI1Z0dBWk15Z0RMbkRB?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-01T16:00:10+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-02T00:00:38.537061+00:00",
+  "updated_at": "2026-12-02T00:00:38.537384+00:00",
+  "history": [
+    {
+      "at": "2026-12-02T00:00:38.537066+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

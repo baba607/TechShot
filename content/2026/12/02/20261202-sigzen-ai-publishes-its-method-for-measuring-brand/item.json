@@ -1,0 +1,31 @@
+{
+  "id": "20261202-sigzen-ai-publishes-its-method-for-measuring-brand",
+  "title": "Sigzen AI Publishes Its Method for Measuring Brand Visibility in ChatGPT, Gemini, Microsoft Copilot and Google AI - AiThority",
+  "summary": "Sigzen AI Publishes Its Method for Measuring Brand Visibility in ChatGPT, Gemini, Microsoft Copilot and Google AI&nbsp;&nbsp;AiThority",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQkNRaVRLNjBmVUxUWkh2bzR6c2NhTDVCZHZ0Q2ZjUDA0UEpNblZuV2NQdTRUMUx5Z0JPWlg1b1I5eHdGazdDQWhoWnFUeGRHQkRYQmJXaEhBZ0s2T05MZmgydmZibXdtVHJTWWFISUxWSU9WbElRMjlLSGhRWlJKdEgwVjNQeTRVSjZ4RWt0a2V2azVvQ0lVM0I2TzUyRkh4WjF0TGN2em1LbnpvdWJOVlRoY3Y1UEtwNXA1Q3VPQVZWdkc3UnBacE0yMVhVR2lsd1VsN1F1UGJ5Z2c2WDI3UjBrNkVlQQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-01T10:26:43+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-02T00:00:38.542051+00:00",
+  "updated_at": "2026-12-02T00:00:38.542358+00:00",
+  "history": [
+    {
+      "at": "2026-12-02T00:00:38.542056+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

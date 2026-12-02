@@ -1,0 +1,31 @@
+{
+  "id": "20261202-apple-claims-openai-stole-at-least-481-trade-secre",
+  "title": "Apple claims OpenAI stole at least 481 trade secrets in talent raid, ChatGPT replies with 'Hotel Californ - The Times of India",
+  "summary": "Apple claims OpenAI stole at least 481 trade secrets in talent raid, ChatGPT replies with 'Hotel Californ&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQNHROUkNlZGwzX3ZudTM3TXRBVTN0OTU1NE95MTV3SFA4bE5oUWJCZG9kWVE1VElWQzBObUtMT3Y2N3dMV24zb1lrN0RtZjNaWHp4bTBLTVJBYUs1cERoZjBiVjBhYU1Yejk4VE4xNHE1dXpiLWRyNVRIYjVQLWtfcXhGTVEwWFJaMktFS2RGZjhYVEw5YjJBRTE3ME5ndmJFV0twWFQ4NjM3cXZlZjlNUEFHbVJzZFNOa1JFWGNkSUVhZDZVUTh3alhrSGJFRjR4Z1R3b0NUQ04wMlNXOTFiRTU1SjVId01TeVRsRU45YkQzZ0FzN19ya1Vjc25QWGtuU1hmSTlRclhKUmFyZERneXp3R01EaFluSWNlbmd2OVjSAaYCQVVfeXFMUGpqcEZuV1hoVTBWd2xYaGp1bFVwOGhXNmRTRzh3SGRLVmhNSTlfWEF3MFZiX3hRaVdVTWVtSVNQb0RreDdqNEVxSXBkMWZXdUp0aUZmYkxMdWE2MlN0OFlJS2w0MUJEN3MzRVF0c3hzczMtZmpDcjhSNlk1eVdYTl9EcC1yc21HWm1kVG5TVHI1TlJheG1pSmhGRFNMZk1DeVF2cmlncUhRQUU3REMwaWV6UHFsOFhETWtNdGJmYlhROTR5SExLWVJtY2UwVTFMMEdUeW5tc0l5cEM3YmJFVFZvOVlzLUdvcDNzMUtfNW5kd2IxdkVWS3l0azN4LXBYNFpZdWhYSXpYOEhUU3dwVzRQel9fcnE5THI3d0wzeHU4ekFXUkxn?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-01T05:47:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-02T00:00:38.552529+00:00",
+  "updated_at": "2026-12-02T00:00:38.552837+00:00",
+  "history": [
+    {
+      "at": "2026-12-02T00:00:38.552533+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
