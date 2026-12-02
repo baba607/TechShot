@@ -36,10 +36,35 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Approved by Muse per Ajay standing rule: build and post directly."
+    },
+    {
+      "at": "2026-12-02T15:43:45.548453+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
   "id": "20261202-best-camera-phone-under-25000-india",
-  "publish": {},
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18130037155844363",
+      "detail": "Published Reel, media id 18130037155844363"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "29615143054761847",
+      "detail": "Published Facebook Reel, video id 29615143054761847"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "eVRmXMs3zFA",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/eVRmXMs3zFA"
+    }
+  },
   "score": 9.0,
   "sources": [
     {
@@ -53,14 +78,184 @@
       "url": "https://www.gadgets360.com/mobiles/best-camera-phones"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "summary": "Pachees hazaar ke andar best camera phones: Nothing Phone (3a) Rs 24,999 50MP 2x telephoto portrait best, POCO X7 Pro Rs 23,999 Sony OIS 4K 60fps, CMF Phone 2 Pro Rs 20,999 triple camera, Moto Edge 60 Stylus Rs 20,999, Samsung A35/M36 ~Rs 21,999-24,999.",
   "title": "Best Camera Phone Under 25000 India",
-  "updated_at": "2026-12-02T12:13:14.184748+00:00",
+  "updated_at": "2026-12-02T15:43:45.548459+00:00",
   "verification": {
     "verdict": "VERIFIED",
     "reasons": [
       "Prices and camera specs verified against Technosports 1 Dec 2026 list and Gadgets360 December 2026 list."
     ]
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Best Camera Phone Under 25000 India",
+      "related_keywords": [
+        "POCO X7 Pro",
+        "Sony OIS",
+        "CMF Phone 2 Pro",
+        "Moto Edge 60 Stylus",
+        "Nothing Phone 3a",
+        "2x telephoto portrait",
+        "Samsung A35 M36",
+        "OIS 4K 60fps",
+        "Telephoto lens",
+        "triple camera",
+        "megapixel telephoto",
+        "Sony sensor"
+      ],
+      "search_terms": [
+        "best camera phone under 25000 india",
+        "best camera phone under 25000 india price",
+        "poco x7 pro price",
+        "sony ois price",
+        "cmf phone 2 pro price",
+        "moto edge 60 stylus price",
+        "nothing phone 3a price",
+        "2x telephoto portrait price",
+        "poco x7 pro",
+        "sony ois",
+        "cmf phone 2 pro",
+        "moto edge 60 stylus"
+      ],
+      "entities": [
+        "POCO X7 Pro",
+        "Sony OIS",
+        "CMF Phone 2 Pro",
+        "Moto Edge 60 Stylus",
+        "Nothing Phone 3a",
+        "2x telephoto portrait",
+        "Samsung A35 M36"
+      ],
+      "key_points": [
+        "Pehla naam Nothing Phone 3a — chaubis hazaar nau sau ninyanve rupaye, pachaas megapixel telephoto lens ke saath portrait ke liye best",
+        "Dusra, Poco X7 Pro — teis hazaar nau sau ninyanve rupaye, Sony sensor aur chaar K video ke saath",
+        "Teesra, CMF Phone 2 Pro — bees hazaar nau sau ninyanve rupaye me triple camera"
+      ],
+      "content_terms": [
+        "phone",
+        "camera",
+        "under",
+        "25000",
+        "telephoto",
+        "pro",
+        "lens",
+        "24999",
+        "20999",
+        "nothing",
+        "3a",
+        "portrait",
+        "poco",
+        "x7",
+        "sony",
+        "cmf",
+        "triple",
+        "50mp",
+        "2x",
+        "23999",
+        "ois",
+        "4k",
+        "60fps",
+        "moto",
+        "edge",
+        "60",
+        "stylu",
+        "samsung",
+        "a35",
+        "m36",
+        "21999",
+        "megapixel",
+        "sensor"
+      ],
+      "sources": [
+        "Technosports",
+        "Gadgets360"
+      ]
+    },
+    "main_keyword": "Best Camera Phone Under 25000 India",
+    "related_keywords": [
+      "POCO X7 Pro",
+      "Sony OIS",
+      "CMF Phone 2 Pro",
+      "Moto Edge 60 Stylus",
+      "Nothing Phone 3a",
+      "2x telephoto portrait",
+      "Samsung A35 M36",
+      "OIS 4K 60fps",
+      "Telephoto lens",
+      "triple camera",
+      "megapixel telephoto",
+      "Sony sensor"
+    ],
+    "search_terms": [
+      "best camera phone under 25000 india",
+      "best camera phone under 25000 india price",
+      "poco x7 pro price",
+      "sony ois price",
+      "cmf phone 2 pro price",
+      "moto edge 60 stylus price",
+      "nothing phone 3a price",
+      "2x telephoto portrait price",
+      "poco x7 pro",
+      "sony ois",
+      "cmf phone 2 pro",
+      "moto edge 60 stylus"
+    ],
+    "youtube": {
+      "title": "Best Camera Phone Under 25000 India 2026 | Nothing Phone 3a, Poco X7 Pro, CMF Phone 2 Pro",
+      "description": "Best Camera Phone Under 25000 India: Pachees hazaar ke andar best camera phones: (1) Nothing Phone (3a), ₹24,999, 50MP 2x telephoto; (2) POCO X7 Pro, ₹23,999, 50MP Sony OIS, 4K 60fps; (3) CMF Phone 2 Pro, ₹20,999, triple camera; (4) Motorola Edge 60 Stylus, ₹20,999, 50MP Sony LYTIA OIS; (5) Samsung Galaxy A35 / M36 5G, lagbhag ₹21,999–24,999. Prices aur camera specs Technosports aur Gadgets360 ki December 2026 lists se verified hain. Megapixel hi sab kuch nahi hai — sensor size aur OIS bhi matter karte hain. Khareedne se pehle live listing check karo.\nIs video me POCO X7 Pro, Sony OIS, CMF Phone 2 Pro, Moto Edge 60 Stylus, Nothing Phone 3a par detail hai.\nTopics: best camera phone under 25000 india, best camera phone under 25000 india price, poco x7 pro price, sony ois price, cmf phone 2 pro price, moto edge 60 stylus price.\nSources: Technosports, Gadgets360.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#BestCameraPhoneUnder25000India #NothingPhone3a #SonyOIS #MotoEdge60Stylus",
+      "tags": [
+        "best camera phone under 25000 india",
+        "poco x7 pro",
+        "sony ois",
+        "cmf phone 2 pro",
+        "moto edge 60 stylus",
+        "nothing phone 3a",
+        "2x telephoto portrait",
+        "samsung a35 m36",
+        "ois 4k 60fps",
+        "telephoto lens",
+        "triple camera",
+        "megapixel telephoto",
+        "sony sensor",
+        "best camera phone under 25000 india price",
+        "poco x7 pro price"
+      ],
+      "hashtags": [
+        "#BestCameraPhoneUnder25000India",
+        "#NothingPhone3a",
+        "#SonyOIS",
+        "#MotoEdge60Stylus"
+      ]
+    },
+    "instagram": {
+      "caption": "Best Camera Phone Under 25000 India\n\nCamera ke liye pachees hazaar ke andar best phone kaunsa hai? Telephoto lens bhi milega!\n\n• Pehla naam Nothing Phone 3a — chaubis hazaar nau sau ninyanve rupaye, pachaas megapixel telephoto lens ke saath portrait ke liye best\n\n• Dusra, Poco X7 Pro — teis hazaar nau sau ninyanve rupaye, Sony sensor aur chaar K video ke saath\n\n• Teesra, CMF Phone 2 Pro — bees hazaar nau sau ninyanve rupaye me triple camera\n\nAapka pick kaunsa hai? Comment me batao.\n\n#BestCameraPhoneUnder25000India #NothingPhone3a #PocoX7Pro #SonyOIS #CMFPhone2Pro #MotoEdge60Stylus #2xTelephotoPortrait #OIS4k60fps #TelephotoLens #TripleCamera",
+      "hashtags": [
+        "#BestCameraPhoneUnder25000India",
+        "#NothingPhone3a",
+        "#PocoX7Pro",
+        "#SonyOIS",
+        "#CMFPhone2Pro",
+        "#MotoEdge60Stylus",
+        "#2xTelephotoPortrait",
+        "#OIS4k60fps",
+        "#TelephotoLens",
+        "#TripleCamera"
+      ]
+    },
+    "facebook": {
+      "description": "Best Camera Phone Under 25000 India — Pachees hazaar ke andar best camera phones: (1) Nothing Phone (3a), ₹24,999, 50MP 2x telephoto; (2) POCO X7 Pro, ₹23,999, 50MP Sony OIS, 4K 60fps; (3) CMF Phone 2 Pro, ₹20,999, triple camera; (4) Motorola Edge 60 Stylus, ₹20,999, 50MP Sony LYTIA OIS; (5) Samsung Galaxy A35 / M36 5G, lagbhag ₹21,999–24,999. Prices aur camera specs Technosports aur Gadgets360 ki December 2026 lists se verified hain. Megapixel hi sab kuch nahi hai — sensor size aur OIS bhi matter karte hain. Khareedne se pehle live listing check karo.\n\nDusra, Poco X7 Pro — teis hazaar nau sau ninyanve rupaye, Sony sensor aur chaar K video ke saath Teesra, CMF Phone 2 Pro — bees hazaar nau sau ninyanve rupaye me triple camera\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#BestCameraPhoneUnder25000India #PocoX7Pro #CMFPhone2Pro #NothingPhone3a #SonyOIS",
+      "hashtags": [
+        "#BestCameraPhoneUnder25000India",
+        "#PocoX7Pro",
+        "#CMFPhone2Pro",
+        "#NothingPhone3a",
+        "#SonyOIS"
+      ]
+    },
+    "generation_source": "script_ai_candidate+content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-02T15:41:58.962581+00:00"
   }
 }
