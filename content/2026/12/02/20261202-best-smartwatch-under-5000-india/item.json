@@ -1,1 +1,66 @@
-{"created_at": "2026-12-02T00:40:00.000000+00:00", "history": [{"at": "2026-12-02T00:40:00.000000+00:00", "from": null, "note": "Evergreen idea — morning prep 2 Dec 2026 (scan verified nothing).", "to": "DISCOVERED"}, {"at": "2026-12-02T00:40:00.000000+00:00", "from": "DISCOVERED", "note": "Verified against 2 sources (evergreen fallback — scan verified nothing).", "to": "VERIFIED"}, {"at": "2026-12-02T00:40:00.000000+00:00", "from": "VERIFIED", "note": "Evergreen script written — ready to build.", "to": "SCRIPT_READY"}], "id": "20261202-best-smartwatch-under-5000-india", "publish": {}, "score": 9.0, "sources": [{"date": "2026-12-01", "name": "WatchPriceIndia — Best Smartwatch Under 5000 (2026)", "url": "https://watchpriceindia.com/smartwatches/best-smartwatch-under-5000-in-india/amp/"}, {"date": "2026-10-15", "name": "Bajaj Finserv — Best Smartwatches Under Rs. 5,000 on EMIs: Top 10 Picks", "url": "https://www.bajajfinserv.in/best-smartwatch-under-5000-on-emi"}], "status": "SCRIPT_READY", "summary": "Paanch hazaar ke andar best smartwatches: Samsung Galaxy Fit3 Rs 3,899 AMOLED 13 din battery best overall, Amazfit POP 3R Rs 4,099 Bluetooth calling, REDMI Watch 5 Active Rs 4,999 140+ sports modes, realme Watch S2 Rs 3,299, CMF Watch Pro Rs 3,999.", "title": "Best Smartwatch Under 5000 India", "updated_at": "2026-12-02T00:40:00.000000+00:00", "verification": {"verdict": "VERIFIED", "reasons": ["Prices and battery specs verified against WatchPriceIndia 1 Dec 2026 list and Bajaj Finserv under-5000 list."]}}
+{
+  "created_at": "2026-12-02T00:40:00.000000+00:00",
+  "history": [
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": null,
+      "note": "Evergreen idea — morning prep 2 Dec 2026 (scan verified nothing).",
+      "to": "DISCOVERED"
+    },
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": "DISCOVERED",
+      "note": "Verified against 2 sources (evergreen fallback — scan verified nothing).",
+      "to": "VERIFIED"
+    },
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": "VERIFIED",
+      "note": "Evergreen script written — ready to build.",
+      "to": "SCRIPT_READY"
+    },
+    {
+      "at": "2026-12-02T12:13:14.189165+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel #66 success; release final_video.mp4 verified."
+    },
+    {
+      "at": "2026-12-02T12:13:14.189998+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Audio checked: order hook, items, tip, CTA last; no long silence."
+    },
+    {
+      "at": "2026-12-02T12:13:14.190533+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Approved by Muse per Ajay standing rule: build and post directly."
+    }
+  ],
+  "id": "20261202-best-smartwatch-under-5000-india",
+  "publish": {},
+  "score": 9.0,
+  "sources": [
+    {
+      "date": "2026-12-01",
+      "name": "WatchPriceIndia — Best Smartwatch Under 5000 (2026)",
+      "url": "https://watchpriceindia.com/smartwatches/best-smartwatch-under-5000-in-india/amp/"
+    },
+    {
+      "date": "2026-10-15",
+      "name": "Bajaj Finserv — Best Smartwatches Under Rs. 5,000 on EMIs: Top 10 Picks",
+      "url": "https://www.bajajfinserv.in/best-smartwatch-under-5000-on-emi"
+    }
+  ],
+  "status": "APPROVED",
+  "summary": "Paanch hazaar ke andar best smartwatches: Samsung Galaxy Fit3 Rs 3,899 AMOLED 13 din battery best overall, Amazfit POP 3R Rs 4,099 Bluetooth calling, REDMI Watch 5 Active Rs 4,999 140+ sports modes, realme Watch S2 Rs 3,299, CMF Watch Pro Rs 3,999.",
+  "title": "Best Smartwatch Under 5000 India",
+  "updated_at": "2026-12-02T12:13:14.190540+00:00",
+  "verification": {
+    "verdict": "VERIFIED",
+    "reasons": [
+      "Prices and battery specs verified against WatchPriceIndia 1 Dec 2026 list and Bajaj Finserv under-5000 list."
+    ]
+  }
+}
