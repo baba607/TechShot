@@ -52,6 +52,11 @@ jobs:
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      # Optional dynamic SEO AI help.  Either key may be configured; with
+      # neither key (or on provider failure) src/seo.py automatically uses
+      # its content-derived fallback.  No fixed hashtag/tag set is used.
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       # Try Public first (29 Nov 2026): youtube.py falls back to private
       # if the public upload fails, so the video is never wasted.
       TECHSHOT_YOUTUBE_PRIVACY: public
