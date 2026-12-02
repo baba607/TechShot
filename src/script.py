@@ -9,6 +9,9 @@ A reel script is a dict:
                                          # Devanagari; Roman would be misread.
       "voice": "male" | "female",       # male = hm_omega, female = hf_alpha
       "scenes": [ {"text": str, "visual": str, "time": str} x5 ],
+      # Legacy optional AI/script SEO candidate fields.  Publish-time SEO is
+      # regenerated from the actual content by src/seo.py; fixed hashtags in
+      # these fields are filtered out and never trusted blindly.
       "caption_instagram": str, "caption_youtube_title": str,
       "caption_youtube_description": str, "hashtags": [str],
       "sources": [ {"url": str, "name": str, "date": str} ],
@@ -90,9 +93,10 @@ def draft_from_item(item):
              "time": "28-35s"},
         ],
         "caption_instagram": "",
-        "caption_youtube_title": title,
+        "caption_youtube_title": "",
         "caption_youtube_description": "",
-        "hashtags": ["#TechShot", "#TechNewsHindi", "#AINews"],
+        # No fixed hashtag set: SEO is generated per video at publish time.
+        "hashtags": [],
         "sources": [{
             "url": item.get("source_url") or item.get("link", ""),
             "name": item.get("source", "unknown"),
@@ -129,15 +133,13 @@ def render_markdown(script):
         lines.append(f"| {i} | {sc.get('time', '')} | {sc.get('visual', '')} | "
                      f"{sc.get('text', '')} |")
     lines.append("")
-    lines.append("## CAPTION (Instagram)")
-    lines.append(script.get("caption_instagram", ""))
-    lines.append("")
-    lines.append("## CAPTION (YouTube Shorts)")
-    lines.append(f"Title: {script.get('caption_youtube_title', '')}")
-    lines.append(script.get("caption_youtube_description", ""))
-    lines.append("")
-    lines.append("## HASHTAGS")
-    lines.append(" ".join(script.get("hashtags", [])))
+    lines.append("## SEO METADATA (auto-generated at publish)")
+    lines.append(
+        "Title, main/related keywords, search terms, hashtags, tags and "
+        "YouTube/Instagram/Facebook captions are generated automatically "
+        "from this script's actual content before publishing. No fixed "
+        "hashtag or tag set is used."
+    )
     lines.append("")
     lines.append("## CLAIMS NOT TO MAKE")
     for c in script.get("claims_not_to_make", []):
