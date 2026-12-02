@@ -1,1 +1,66 @@
-{"created_at": "2026-12-02T00:40:00.000000+00:00", "history": [{"at": "2026-12-02T00:40:00.000000+00:00", "from": null, "note": "Evergreen idea — morning prep 2 Dec 2026 (scan verified nothing).", "to": "DISCOVERED"}, {"at": "2026-12-02T00:40:00.000000+00:00", "from": "DISCOVERED", "note": "Verified against 2 sources (evergreen fallback — scan verified nothing).", "to": "VERIFIED"}, {"at": "2026-12-02T00:40:00.000000+00:00", "from": "VERIFIED", "note": "Evergreen script written — ready to build.", "to": "SCRIPT_READY"}], "id": "20261202-best-camera-phone-under-25000-india", "publish": {}, "score": 9.0, "sources": [{"date": "2026-12-01", "name": "Technosports — Best Camera Phones Under Rs 25,000 in India for 2026", "url": "http://technosports.co.in/best-camera-phone-under-25000-in-india-december-2026-guide/"}, {"date": "2026-12-02", "name": "Gadgets360 — Best Camera Phones in India (December, 2026)", "url": "https://www.gadgets360.com/mobiles/best-camera-phones"}], "status": "SCRIPT_READY", "summary": "Pachees hazaar ke andar best camera phones: Nothing Phone (3a) Rs 24,999 50MP 2x telephoto portrait best, POCO X7 Pro Rs 23,999 Sony OIS 4K 60fps, CMF Phone 2 Pro Rs 20,999 triple camera, Moto Edge 60 Stylus Rs 20,999, Samsung A35/M36 ~Rs 21,999-24,999.", "title": "Best Camera Phone Under 25000 India", "updated_at": "2026-12-02T00:40:00.000000+00:00", "verification": {"verdict": "VERIFIED", "reasons": ["Prices and camera specs verified against Technosports 1 Dec 2026 list and Gadgets360 December 2026 list."]}}
+{
+  "created_at": "2026-12-02T00:40:00.000000+00:00",
+  "history": [
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": null,
+      "note": "Evergreen idea — morning prep 2 Dec 2026 (scan verified nothing).",
+      "to": "DISCOVERED"
+    },
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": "DISCOVERED",
+      "note": "Verified against 2 sources (evergreen fallback — scan verified nothing).",
+      "to": "VERIFIED"
+    },
+    {
+      "at": "2026-12-02T00:40:00.000000+00:00",
+      "from": "VERIFIED",
+      "note": "Evergreen script written — ready to build.",
+      "to": "SCRIPT_READY"
+    },
+    {
+      "at": "2026-12-02T12:13:14.175833+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel #64 success; release final_video.mp4 verified."
+    },
+    {
+      "at": "2026-12-02T12:13:14.176697+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Audio checked: order hook, items, tip, CTA last; no long silence."
+    },
+    {
+      "at": "2026-12-02T12:13:14.184728+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Approved by Muse per Ajay standing rule: build and post directly."
+    }
+  ],
+  "id": "20261202-best-camera-phone-under-25000-india",
+  "publish": {},
+  "score": 9.0,
+  "sources": [
+    {
+      "date": "2026-12-01",
+      "name": "Technosports — Best Camera Phones Under Rs 25,000 in India for 2026",
+      "url": "http://technosports.co.in/best-camera-phone-under-25000-in-india-december-2026-guide/"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Gadgets360 — Best Camera Phones in India (December, 2026)",
+      "url": "https://www.gadgets360.com/mobiles/best-camera-phones"
+    }
+  ],
+  "status": "APPROVED",
+  "summary": "Pachees hazaar ke andar best camera phones: Nothing Phone (3a) Rs 24,999 50MP 2x telephoto portrait best, POCO X7 Pro Rs 23,999 Sony OIS 4K 60fps, CMF Phone 2 Pro Rs 20,999 triple camera, Moto Edge 60 Stylus Rs 20,999, Samsung A35/M36 ~Rs 21,999-24,999.",
+  "title": "Best Camera Phone Under 25000 India",
+  "updated_at": "2026-12-02T12:13:14.184748+00:00",
+  "verification": {
+    "verdict": "VERIFIED",
+    "reasons": [
+      "Prices and camera specs verified against Technosports 1 Dec 2026 list and Gadgets360 December 2026 list."
+    ]
+  }
+}
