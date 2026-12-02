@@ -13,6 +13,8 @@ Secret names used by this project (exact names, as stored in GitHub Secrets):
     YOUTUBE_CLIENT_ID
     YOUTUBE_CLIENT_SECRET
     YOUTUBE_REFRESH_TOKEN
+    GEMINI_API_KEY       (optional; dynamic SEO metadata)
+    GROQ_API_KEY         (optional; dynamic SEO metadata)
 """
 
 import os
@@ -35,6 +37,21 @@ YOUTUBE_CHANNEL_ID = os.environ.get("YOUTUBE_CHANNEL_ID")
 YOUTUBE_CLIENT_ID = os.environ.get("YOUTUBE_CLIENT_ID")
 YOUTUBE_CLIENT_SECRET = os.environ.get("YOUTUBE_CLIENT_SECRET")
 YOUTUBE_REFRESH_TOKEN = os.environ.get("YOUTUBE_REFRESH_TOKEN")
+
+# --- Dynamic SEO metadata ---------------------------------------------------
+# Optional AI help for title/keywords/hashtags/tags.  Keys come only from the
+# environment / GitHub Secrets.  With no key, or if the provider fails, the
+# publish path uses the content-derived fallback in src/seo.py.
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+SEO_AI_PROVIDER = os.environ.get("TECHSHOT_SEO_AI_PROVIDER", "auto")
+GEMINI_SEO_MODEL = os.environ.get(
+    "TECHSHOT_GEMINI_SEO_MODEL", "gemini-2.5-flash"
+)
+GROQ_SEO_MODEL = os.environ.get(
+    "TECHSHOT_GROQ_SEO_MODEL", "llama-3.3-70b-versatile"
+)
+SEO_AI_TIMEOUT = float(os.environ.get("TECHSHOT_SEO_AI_TIMEOUT", "30"))
 
 # Public HTTPS URL where a finished video is hosted (Instagram needs this —
 # it cannot upload a file directly). E.g. a raw file URL in this repo.

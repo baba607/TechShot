@@ -6,6 +6,7 @@
     python pipeline.py approve <reel-id>
     python pipeline.py reject <reel-id> [--note TEXT]
     python pipeline.py publish --id <reel-id> --platform instagram|facebook|youtube [--approve] [--dry-run]
+    python pipeline.py seo <reel-id> [--save] [--no-ai]
     python pipeline.py status [reel-id]
     python pipeline.py next       # oldest APPROVED reel id (scheduled publish)
     python pipeline.py ready      # SCRIPT_READY reel ids, oldest first
@@ -20,16 +21,23 @@ post directly". Muse therefore builds the reels each morning (scene
 images made by Muse, build via the manual build.yml workflow) and
 approves them, so the scheduled publish runs have APPROVED reels to
 pick. `publish` still requires APPROVED status + --approve.
+
+Before every publish, dynamic SEO metadata is generated from the reel's
+actual content (see src/seo.py).  Gemini/Groq are used when their API keys
+are configured; otherwise, and on any AI failure, the content-derived
+fallback runs automatically.  No fixed hashtag/tag set is used.
 """
 
 import argparse
+import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import config
-from src import captions, library, news, quality, script as script_mod, verify
+from src import library, news, quality, script as script_mod, seo, verify
 from src import video as video_mod
 from src import voice as voice_mod
 from src.publish import facebook, instagram, youtube
@@ -84,6 +92,60 @@ def _load_script(item_dir):
         raise FileNotFoundError(f"No script.md in {item_dir} — write the "
                                 "voiceover first (see content/examples/).")
     return script_mod.from_markdown(md.read_text(encoding="utf-8"))
+
+
+def _seo_ai_provider(use_ai=True):
+    if not use_ai:
+        return None
+    return seo.configured_ai_provider(
+        provider=config.SEO_AI_PROVIDER,
+        gemini_api_key=config.GEMINI_API_KEY,
+        groq_api_key=config.GROQ_API_KEY,
+        gemini_model=config.GEMINI_SEO_MODEL,
+        groq_model=config.GROQ_SEO_MODEL,
+        timeout=config.SEO_AI_TIMEOUT,
+    )
+
+
+def _previous_seo_metadata(current_reel_id):
+    """Most recent published reel's SEO metadata, for repetition checks."""
+    for item in library.list_items(config.CONTENT_DIR, status="PUBLISHED"):
+        if item.get("id") == current_reel_id:
+            continue
+        metadata = item.get("seo_metadata")
+        if isinstance(metadata, dict) and metadata:
+            return metadata
+    return None
+
+
+def _generate_seo_metadata(data, script, use_ai=True):
+    return seo.generate_metadata(
+        script,
+        item=data,
+        ai_provider=_seo_ai_provider(use_ai=use_ai),
+        previous_metadata=_previous_seo_metadata(data["id"]),
+    )
+
+
+def cmd_seo(args):
+    data = library.load_item(config.CONTENT_DIR, args.reel_id)
+    d = library.item_dir(config.CONTENT_DIR, args.reel_id)
+    script = _load_script(d)
+    metadata = _generate_seo_metadata(data, script, use_ai=not args.no_ai)
+    print(json.dumps(metadata, ensure_ascii=False, indent=2))
+    if metadata["validation_problems"]:
+        print("[seo] validation FAILED:", file=sys.stderr)
+        for problem in metadata["validation_problems"]:
+            print(f"  - {problem}", file=sys.stderr)
+        return 1
+    if args.save:
+        data["seo_metadata"] = {
+            **metadata,
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+        }
+        library.save_item(config.CONTENT_DIR, data)
+        print(f"[seo] saved metadata for {args.reel_id}", file=sys.stderr)
+    return 0
 
 
 def cmd_build(args):
@@ -193,21 +255,44 @@ def cmd_publish(args):
         print(f"[publish] no final_video.mp4 in {d} — run build first.")
         return 1
     script = _load_script(d)
+    # Dynamic SEO: analyse this reel's actual content immediately before
+    # publishing.  Gemini/Groq run when configured; any AI failure falls
+    # back to content-derived metadata inside seo.generate_metadata().
+    metadata = _generate_seo_metadata(data, script, use_ai=True)
+    if metadata["validation_problems"]:
+        print("[publish] REFUSED — SEO final check failed:")
+        for problem in metadata["validation_problems"]:
+            print(f"  - {problem}")
+        return 1
+    print(f"[seo] main keyword: {metadata['main_keyword']} "
+          f"({metadata['generation_source']})")
+    print(f"[seo] YouTube title: {metadata['youtube']['title']}")
+    if not args.dry_run:
+        data["seo_metadata"] = {
+            **metadata,
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+        }
+        library.save_item(config.CONTENT_DIR, data)
     results = {}
     for platform in args.platform:
         if platform == "instagram":
             url = args.video_url or config.VIDEO_PUBLIC_URL
-            res = instagram.publish(url, captions.instagram_caption(script),
-                                    dry_run=args.dry_run)
+            res = instagram.publish(
+                url, metadata["instagram"]["caption"], dry_run=args.dry_run
+            )
         elif platform == "facebook":
-            res = facebook.publish(video_path,
-                                   captions.instagram_caption(script),
-                                   dry_run=args.dry_run)
+            res = facebook.publish(
+                video_path, metadata["facebook"]["description"],
+                dry_run=args.dry_run,
+            )
         else:
-            res = youtube.publish(video_path, captions.youtube_title(script),
-                                  captions.youtube_description(script),
-                                  captions.youtube_tags(script),
-                                  dry_run=args.dry_run)
+            res = youtube.publish(
+                video_path,
+                metadata["youtube"]["title"],
+                metadata["youtube"]["description"],
+                metadata["youtube"]["tags"],
+                dry_run=args.dry_run,
+            )
         results[platform] = res
         print(f"[publish] {platform}: {'OK' if res['ok'] else 'FAILED'} — "
               f"{res['detail']}")
@@ -319,6 +404,16 @@ def main(argv=None):
                    help="Public video URL (Instagram only)")
     p.add_argument("--dry-run", action="store_true")
     p.set_defaults(func=cmd_publish)
+
+    p = sub.add_parser(
+        "seo", help="Preview dynamic SEO metadata generated from reel content"
+    )
+    p.add_argument("reel_id")
+    p.add_argument("--save", action="store_true",
+                   help="Save generated metadata into item.json")
+    p.add_argument("--no-ai", action="store_true",
+                   help="Use only the content-derived fallback")
+    p.set_defaults(func=cmd_seo)
 
     p = sub.add_parser("status", help="Show library / one reel")
     p.add_argument("reel_id", nargs="?")

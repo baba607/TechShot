@@ -3,7 +3,9 @@
 **Tech + AI ki khabrein, simple Hindi me.** 🚀
 Instagram Reels · Facebook Reels · YouTube Shorts — target 3/day.
 
-**Cost: ₹0/month.** No paid API, no subscription. Everything below is free.
+**Cost: ₹0/month by default.** No paid API or subscription is required.
+Optional Gemini/Groq keys can help generate SEO metadata; without them, the
+built-in content-derived SEO fallback runs automatically.
 
 > **Approval mode first:** nothing ever publishes without a human watching
 > the video and approving it. The pipeline only *prepares* reels — a human
@@ -15,7 +17,8 @@ Instagram Reels · Facebook Reels · YouTube Shorts — target 3/day.
 News (free RSS) → Score 0-10 → Verify (source + date + 2nd source for big stories)
   → Duplicate check → Hindi script (30-45s) → Images (Muse, scene-wise)
   → Voice (Kokoro, Piper fallback) → FFmpeg assemble (1080x1920, zoom/pan, subtitles)
-  → Quality check → HUMAN APPROVAL → Publish (per platform)
+  → Quality check → HUMAN APPROVAL → Dynamic SEO from actual content
+  → Publish (platform-specific metadata)
 ```
 
 Statuses: `DISCOVERED → VERIFIED → SCRIPT_READY → AUDIO_READY → VIDEO_READY
@@ -49,6 +52,8 @@ The workflows reference these exact names:
 | `YOUTUBE_CLIENT_ID` | YouTube publish | Desktop OAuth client |
 | `YOUTUBE_CLIENT_SECRET` | YouTube publish | From Google Cloud console |
 | `YOUTUBE_REFRESH_TOKEN` | YouTube publish | OAuth refresh token |
+| `GEMINI_API_KEY` | Dynamic SEO (optional) | Gemini title/keywords/hashtags/tags help |
+| `GROQ_API_KEY` | Dynamic SEO (optional) | Groq title/keywords/hashtags/tags help |
 
 Also set (optional): `TECHSHOT_VIDEO_PUBLIC_URL` (public video URL — Instagram
 needs it), `TECHSHOT_KOKORO_REPO` (defaults to the baba607/kokoro fork).
@@ -67,6 +72,21 @@ needs it), `TECHSHOT_KOKORO_REPO` (defaults to the baba607/kokoro fork).
 - Both engines need **Devanagari** Hindi input — scripts carry
   `voiceover_devanagari` alongside the Roman Hindi voiceover.
 
+## Dynamic SEO metadata
+
+Immediately before publishing, `src/seo.py` analyses the reel's actual
+content: item title/summary, hook, voiceover transcript and scene text. It
+identifies the main keyword, related keywords and audience search terms, then
+generates separate YouTube, Instagram and Facebook metadata. Titles and
+descriptions/captions start with the main keyword. Hashtags and tags are
+unique, content-relevant and never taken from a fixed set.
+
+If `GEMINI_API_KEY` or `GROQ_API_KEY` is configured, that provider helps
+generate the metadata and the result is validated against the content. If no
+key is configured, the provider fails, or its output is unrelated/repetitive,
+the deterministic content-derived fallback generates the metadata instead.
+The final validation runs before any platform publish call.
+
 ## Run it
 
 ```bash
@@ -74,7 +94,8 @@ needs it), `TECHSHOT_KOKORO_REPO` (defaults to the baba607/kokoro fork).
 python pipeline.py scan --limit 10
 
 # 2. Finish the draft script (content/YYYY/MM/DD/<id>/script.md):
-#    write the Roman + Devanagari voiceover, 5 scenes, captions.
+#    write the Roman + Devanagari voiceover and 5 scenes.  SEO captions,
+#    hashtags and tags are generated automatically at publish time.
 #    See content/examples/ for the finished format.
 
 # 3. Build: voice -> video -> quality check (needs 5 scene images in the reel dir)
@@ -87,6 +108,10 @@ python pipeline.py approve 20261123-gemini-4-neon
 # 5. Publish (only APPROVED reels, only with --approve)
 python pipeline.py publish --id 20261123-gemini-4-neon --platform instagram --approve
 python pipeline.py publish --id 20261123-gemini-4-neon --platform youtube --approve --dry-run
+
+# Preview the dynamic SEO metadata for one reel (no publishing)
+python pipeline.py seo 20261123-gemini-4-neon
+python pipeline.py seo 20261123-gemini-4-neon --no-ai  # fallback only
 
 # Library status
 python pipeline.py status
@@ -122,7 +147,8 @@ src/
   kokoro_tts.py        Kokoro runner (stdin Devanagari -> wav)
   video.py             FFmpeg assembly (zoompan, subtitles, 1080x1920)
   quality.py           ffprobe checks (playable, ratio, duration, audio, black frames)
-  captions.py          IG + YouTube captions / hashtags
+  seo.py               Dynamic content-derived SEO + Gemini/Groq + fallback
+  captions.py          Platform caption helpers backed by seo.py
   library.py           content/YYYY/MM/DD/<id>/ status tracking (JSON)
   publish/
     instagram.py       IG Graph API container flow (Reels)
