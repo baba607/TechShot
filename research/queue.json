@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T07:17:27.725106+00:00",
-  "rule": "Pick across categories; do not repeat a near-identical topic from the last 14 days; verify with 2 sources.",
+  "generated_at": "2026-12-03T07:52:04.608909+00:00",
+  "rule": "Pick across categories. Repeat a topic only after a long gap (prefer 30+ days) and only as an update with new price/model/feature; never the same video again. Verify with 2 sources.",
   "queue": [
     {
       "title": "Is OpenAI bringing ChatGPT Wallet to India? Here's what we know - Business Today",
@@ -102,6 +102,17 @@
       "verify": "fresh price/spec/source research required before scripting"
     },
     {
+      "title": "ChatGPT Plus just got way smarter as OpenAI rolls out always-on Dots AI Agent in India - India Today",
+      "category": "ai-tools",
+      "source": "Google News — ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWGJXbmJJSzJ3MGpkMDJMOXozUm1WYzNrd0pQTnQ0OVV3T1Y3THJpYVBzQUpLTmNWU2d2X3BKTk1uTkFBSmdXQXlOenZwYnF5NTZFbkItWl9zeXJrbnRIeFBhV2VGM3JLU0hKdXA3aTF6aHhpUzBoNTdhNU5oMEpnbGUyMjRlNHVCUVQ4bFh2MzlZZlZSdURWQmYxVy1NTDVRakVTTTY1RHBCMG9RRHZ0c0E4cnJjU3VJRjZBWHd2VVdoQzJzQVVuYlFFcGZocUJWa0JSN0QzTC14V3lzLW83RVdPS1JGWldfRmR2ZDdR0gHuAUFVX3lxTE1YYlduYklLMncwamQwMkw5ejNSbVZjM2t3SlBOdDQ5VXdPVjdMcmlhUHNBSktOY1ZTZ3ZfcEpOTW5OQUFKZ1dBeU56dnBicXk1NkVuQi1aX3N5cmtudEh4UGFXZUYzcktTSEp1cDdpMXpoeGlTMGg1N2E1TmgwSmdsZTIyNGU0dUJRVDhsWHYzOVlmVlJ1RFZCZjFXLU1MNVFqRVNNNjVEcEIwb1FEdnRzQThycmNTdUlGNkFYd3ZVV2hDMnNBVW5iUUVwZmhxQlZrQlI3RDNMLXhXeXMtbzdFV09LUkZaV19GZHZkN1E?oc=5",
+      "kind": "fresh-signal",
+      "score": 9.3,
+      "novelty_penalty": 0.0,
+      "category_penalty": 0.7,
+      "verify": "2 independent sources required before scripting"
+    },
+    {
       "title": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide - Analytics India Magazine",
       "category": "ai-tools",
       "source": "Google News — ChatGPT",
@@ -117,17 +128,6 @@
       "category": "ai-tools",
       "source": "Google News — ChatGPT",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeldqYVhZSElwU2VrZWNiaDl4T21Fa19hWTBfSFBkWmh6dF9GNGpyZ2JueFE3V1FDWlZqTkZ6WDZkX3dQd3VteEZrcmZGMFBSLXpmYmpMdjdoaEdJQ19sZ3FudWtuZ2NrcWFEbE9rNXVfVjVrZ3VYa1d1YVh2dWVYd3pjM1BqSWJlcXRaM1I4S0w4TEh2SVQ1VEwwR3lCVEs2dTZN?oc=5",
-      "kind": "fresh-signal",
-      "score": 9.3,
-      "novelty_penalty": 0.0,
-      "category_penalty": 0.7,
-      "verify": "2 independent sources required before scripting"
-    },
-    {
-      "title": "OpenAI brings its always-on Dots AI agents to ChatGPT Plus users worldwide - Android Authority",
-      "category": "ai-tools",
-      "source": "Google News — ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jWjJVZ2JRWUoxOV8wZHlIN3VkeHIyb1FjYk5oQzN6UzhBMDJWNThsZkJKa2Z6aVZrVHdGV1BDa2FEc1YzVmVwMzlTSUtPT3FZLU1SeUVFQV9LUVhtS2x2NDNqZzhlRzJCbkNLb0tzbmpvRzJmSEE?oc=5",
       "kind": "fresh-signal",
       "score": 9.3,
       "novelty_penalty": 0.0,
