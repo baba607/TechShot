@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-03T07:17:27.725106+00:00",
+  "rule": "Pick across categories; do not repeat a near-identical topic from the last 14 days; verify with 2 sources.",
+  "queue": [
+    {
+      "title": "Is OpenAI bringing ChatGPT Wallet to India? Here's what we know - Business Today",
+      "category": "ai-tools",
+      "source": "Google News — ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmRfbWE1UzlCQ0VpRkFqTTdNNktyeWFKMmcycnlVMmpEb1NLVVg2SUJ2bHNNbHFnbmZLdnZ2eWpsd1BxN2hORnNxLWxPNkxWWHFPdlZRaTNaLUp3MkxUS2k1d1hxRmY1X1dxTVBOWDFqTmktaXMzaGtxWlVyVlFRbks4bGtfVHZPY21ERG50bXp1RUdVekRRX0tQR25fcEpNeUItNXROSHVzdjd4aV9ZREdNTndqd1dnVW5oUS1Db0JiektXWk5LN1FB?oc=5",
+      "kind": "fresh-signal",
+      "score": 9.3,
+      "novelty_penalty": 0.0,
+      "category_penalty": 0.7,
+      "verify": "2 independent sources required before scripting"
+    },
+    {
+      "title": "WhatsApp ke 3 privacy settings jo sabko on karne chahiye",
+      "category": "cyber-safety",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 6.2,
+      "novelty_penalty": 0.0,
+      "category_penalty": 0.0,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "Smart TV kharidne se pehle 3 galtiyan",
+      "category": "gadgets",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 5.85,
+      "novelty_penalty": 0.0,
+      "category_penalty": 0.35,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "PC build me paisa kahan lagana chahiye, kahan nahi",
+      "category": "pc-hardware",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 5.15,
+      "novelty_penalty": 0.0,
+      "category_penalty": 1.05,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "Upcoming AI apps jo phone ka kaam badal sakte hain",
+      "category": "upcoming",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 4.7,
+      "novelty_penalty": 1.5,
+      "category_penalty": 0.0,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "SSD vs HDD: purane PC ko tez karne ka sahi upgrade",
+      "category": "comparison",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 4.1,
+      "novelty_penalty": 0.0,
+      "category_penalty": 2.1,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "Android ke hidden developer options jo kaam ke hain",
+      "category": "mobile-apps",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 4.0,
+      "novelty_penalty": 1.5,
+      "category_penalty": 0.7,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "Phone storage bharne ki asal wajah aur ilaaj",
+      "category": "tips",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 3.3,
+      "novelty_penalty": 1.5,
+      "category_penalty": 1.4,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "Camera phone me megapixel ka sach",
+      "category": "phones",
+      "source": "Tech Shot seed bank",
+      "url": "",
+      "kind": "evergreen-seed",
+      "score": 1.65,
+      "novelty_penalty": 3.5,
+      "category_penalty": 1.05,
+      "verify": "fresh price/spec/source research required before scripting"
+    },
+    {
+      "title": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide - Analytics India Magazine",
+      "category": "ai-tools",
+      "source": "Google News — ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVNkRVplYTZyQTRyRW1ySUx3TVFuaGlkX1BxUUZIMVBLbFRxaGsycW0wUWlZbHlibS1SS3ltNnc2N1A3WDE2UFc4ekt2QmtzRVVXWlg4di05Z0loNW5TcVRRN2lVUDJQRjdyTzJsUllZdDV4MUo5ME5qOUwwcjNLZXFOQkVKblNSQnYxRmxRUlY2NnRQRlMwalM0NTBSa0lVLWlfWDRxa2tWTVpKNVJFNg?oc=5",
+      "kind": "fresh-signal",
+      "score": 9.3,
+      "novelty_penalty": 0.0,
+      "category_penalty": 0.7,
+      "verify": "2 independent sources required before scripting"
+    },
+    {
+      "title": "Salesforce and OpenAI Launch ChatGPTforce, Bringing CRM Work Into ChatGPT - CX Today",
+      "category": "ai-tools",
+      "source": "Google News — ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeldqYVhZSElwU2VrZWNiaDl4T21Fa19hWTBfSFBkWmh6dF9GNGpyZ2JueFE3V1FDWlZqTkZ6WDZkX3dQd3VteEZrcmZGMFBSLXpmYmpMdjdoaEdJQ19sZ3FudWtuZ2NrcWFEbE9rNXVfVjVrZ3VYa1d1YVh2dWVYd3pjM1BqSWJlcXRaM1I4S0w4TEh2SVQ1VEwwR3lCVEs2dTZN?oc=5",
+      "kind": "fresh-signal",
+      "score": 9.3,
+      "novelty_penalty": 0.0,
+      "category_penalty": 0.7,
+      "verify": "2 independent sources required before scripting"
+    },
+    {
+      "title": "OpenAI brings its always-on Dots AI agents to ChatGPT Plus users worldwide - Android Authority",
+      "category": "ai-tools",
+      "source": "Google News — ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jWjJVZ2JRWUoxOV8wZHlIN3VkeHIyb1FjYk5oQzN6UzhBMDJWNThsZkJKa2Z6aVZrVHdGV1BDa2FEc1YzVmVwMzlTSUtPT3FZLU1SeUVFQV9LUVhtS2x2NDNqZzhlRzJCbkNLb0tzbmpvRzJmSEE?oc=5",
+      "kind": "fresh-signal",
+      "score": 9.3,
+      "novelty_penalty": 0.0,
+      "category_penalty": 0.7,
+      "verify": "2 independent sources required before scripting"
+    }
+  ]
+}
