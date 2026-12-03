@@ -7,6 +7,7 @@
     python pipeline.py reject <reel-id> [--note TEXT]
     python pipeline.py publish --id <reel-id> --platform instagram|facebook|youtube [--approve] [--dry-run]
     python pipeline.py seo <reel-id> [--save] [--no-ai]
+    python pipeline.py research [--limit N] [--save]
     python pipeline.py watch [--urls watch/urls.yaml]
     python pipeline.py product <url>
     python pipeline.py ocr <image-or-pdf>
@@ -44,7 +45,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import config
 from src import library, news, notify, ocr as ocr_mod, product as product_mod
-from src import quality, script as script_mod, seo, tools as tools_mod, verify
+from src import quality, research as research_mod, script as script_mod, seo
+from src import tools as tools_mod, verify
 from src import video as video_mod
 from src import voice as voice_mod
 from src.publish import facebook, instagram, youtube
@@ -328,6 +330,19 @@ def cmd_publish(args):
     return 1
 
 
+def cmd_research(args):
+    queue = research_mod.build_queue(config.CONTENT_DIR, limit=args.limit)
+    for i, item in enumerate(queue, 1):
+        print(f"{i}. [{item['category']}] {item['title']} "
+              f"(score {item['score']}, {item['kind']}, {item['source']})")
+        if item.get("url"):
+            print(f"   {item['url']}")
+    if args.save:
+        path = research_mod.save_queue(queue, Path("research/queue.json"))
+        print(f"[research] saved {path}")
+    return 0
+
+
 def cmd_watch(args):
     return tools_mod.run_urlwatch(args.urls, args.cache, args.config)
 
@@ -466,6 +481,12 @@ def main(argv=None):
     p.add_argument("--no-ai", action="store_true",
                    help="Use only the content-derived fallback")
     p.set_defaults(func=cmd_seo)
+
+    p = sub.add_parser("research", help="Build a varied topic research queue")
+    p.add_argument("--limit", type=int, default=12)
+    p.add_argument("--save", action="store_true",
+                   help="Save queue to research/queue.json")
+    p.set_defaults(func=cmd_research)
 
     p = sub.add_parser("watch", help="Monitor pages with urlwatch")
     p.add_argument("--urls", default="watch/urls.yaml")

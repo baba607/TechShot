@@ -194,3 +194,13 @@ python -m unittest discover -s tests -v
   not wired into production voice trimming because it previously silenced
   Kokoro chunks; install `requirements-optional.txt` if needed.
 - edge-tts remains the Hindi voice fallback: Kokoro -> edge-tts -> Piper.
+
+
+## Variety research queue
+
+`python pipeline.py research --save` builds `research/queue.json` from fresh
+signals (including Hacker News) plus a broad evergreen seed bank.  Topics
+similar to recent reels and over-used categories are penalised, and the first
+picks are spread across categories so the same phone/laptop comparison does
+not repeat.  Research is discovery only: verify every picked topic with two
+independent sources before scripting.
