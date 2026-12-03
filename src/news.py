@@ -26,6 +26,10 @@ FEEDS = [
     ("Gadgets360 — AI", "https://www.gadgets360.com/ai/rss"),
     ("Google Blog", "https://blog.google/rss/"),
     ("OpenAI News", "https://openai.com/news/rss.xml"),
+    # Hacker News: early AI/tech signal.  It is a discovery source only;
+    # verification still needs a second independent source.
+    ("Hacker News — Front Page", "https://hnrss.org/frontpage?points=100"),
+    ("Hacker News — AI", "https://hnrss.org/newest?q=AI&points=50"),
 ]
 
 # Keyword weights for scoring (Hindi audience: India + free + mobile first).
