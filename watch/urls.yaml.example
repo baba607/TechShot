@@ -1,0 +1,7 @@
+# Copy to watch/urls.yaml and add Tech Shot pages to monitor.
+# Example product page (replace with the real URL):
+# ---
+# name: "Example phone price"
+# url: "https://example.com/phone"
+# filter:
+#   - css: ".price"
