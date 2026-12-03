@@ -36,10 +36,35 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Approved by Muse per Ajay standing rule: build and post directly."
+    },
+    {
+      "at": "2026-12-03T11:04:14.262884+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
   "id": "20261202-best-smartwatch-under-5000-india",
-  "publish": {},
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18123225758063912",
+      "detail": "Published Reel, media id 18123225758063912"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1880767173079433",
+      "detail": "Published Facebook Reel, video id 1880767173079433"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "uVoFkvYNh-M",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/uVoFkvYNh-M"
+    }
+  },
   "score": 9.0,
   "sources": [
     {
@@ -53,14 +78,173 @@
       "url": "https://www.bajajfinserv.in/best-smartwatch-under-5000-on-emi"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "summary": "Paanch hazaar ke andar best smartwatches: Samsung Galaxy Fit3 Rs 3,899 AMOLED 13 din battery best overall, Amazfit POP 3R Rs 4,099 Bluetooth calling, REDMI Watch 5 Active Rs 4,999 140+ sports modes, realme Watch S2 Rs 3,299, CMF Watch Pro Rs 3,999.",
   "title": "Best Smartwatch Under 5000 India",
-  "updated_at": "2026-12-02T12:13:14.190540+00:00",
+  "updated_at": "2026-12-03T11:04:14.262892+00:00",
   "verification": {
     "verdict": "VERIFIED",
     "reasons": [
       "Prices and battery specs verified against WatchPriceIndia 1 Dec 2026 list and Bajaj Finserv under-5000 list."
     ]
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Best Smartwatch Under 5000 India",
+      "related_keywords": [
+        "Samsung Galaxy Fit3",
+        "Amazfit POP 3R",
+        "REDMI Watch 5 Active",
+        "CMF Watch Pro",
+        "AMOLED screen",
+        "realme Watch S2",
+        "Bluetooth calling",
+        "sports modes"
+      ],
+      "search_terms": [
+        "best smartwatch under 5000 india",
+        "paanch hazaar ke andar best smartwatch kaunsi hai",
+        "best smartwatch under 5000 india price",
+        "samsung galaxy fit3 price",
+        "amazfit pop 3r price",
+        "redmi watch 5 active price",
+        "cmf watch pro price",
+        "amoled screen price",
+        "samsung galaxy fit3",
+        "amazfit pop 3r",
+        "redmi watch 5 active",
+        "cmf watch pro"
+      ],
+      "entities": [
+        "Samsung Galaxy Fit3",
+        "Amazfit POP 3R",
+        "REDMI Watch 5 Active",
+        "CMF Watch Pro",
+        "AMOLED 13 din battery",
+        "AMOLED screen",
+        "realme Watch S2"
+      ],
+      "key_points": [
+        "Pehla naam Samsung Galaxy Fit3 — teen hazaar aath sau ninyanve rupaye, AMOLED screen aur terah din ki battery ke saath best overall",
+        "Dusra, Amazfit Pop 3R — chaar hazaar ninyanve rupaye me Bluetooth calling",
+        "Teesra, Redmi Watch 5 Active — chaar hazaar nau sau ninyanve rupaye me ek sau chaalis se zyada sports mode"
+      ],
+      "content_terms": [
+        "smartwatch",
+        "under",
+        "5000",
+        "battery",
+        "amoled",
+        "screen",
+        "samsung",
+        "galaxy",
+        "fit3",
+        "amazfit",
+        "pop",
+        "3r",
+        "bluetooth",
+        "calling",
+        "redmi",
+        "active",
+        "sport",
+        "mode",
+        "3899",
+        "13",
+        "4099",
+        "4999",
+        "140",
+        "realme",
+        "s2",
+        "3299",
+        "cmf",
+        "pro",
+        "3999",
+        "chaali",
+        "brand"
+      ],
+      "sources": [
+        "WatchPriceIndia",
+        "Bajaj Finserv"
+      ]
+    },
+    "main_keyword": "Best Smartwatch Under 5000 India",
+    "related_keywords": [
+      "Samsung Galaxy Fit3",
+      "Amazfit POP 3R",
+      "REDMI Watch 5 Active",
+      "CMF Watch Pro",
+      "AMOLED screen",
+      "realme Watch S2",
+      "Bluetooth calling",
+      "sports modes"
+    ],
+    "search_terms": [
+      "best smartwatch under 5000 india",
+      "paanch hazaar ke andar best smartwatch kaunsi hai",
+      "best smartwatch under 5000 india price",
+      "samsung galaxy fit3 price",
+      "amazfit pop 3r price",
+      "redmi watch 5 active price",
+      "cmf watch pro price",
+      "amoled screen price",
+      "samsung galaxy fit3",
+      "amazfit pop 3r",
+      "redmi watch 5 active",
+      "cmf watch pro"
+    ],
+    "youtube": {
+      "title": "Best Smartwatch Under 5000 India 2026 | Galaxy Fit3, Amazfit Pop 3R, Redmi Watch 5 Active",
+      "description": "Best Smartwatch Under 5000 India: Paanch hazaar ke andar best smartwatches: (1) Samsung Galaxy Fit3, ₹3,899, AMOLED, 13 din battery; (2) Amazfit POP 3R, ₹4,099, Bluetooth calling; (3) REDMI Watch 5 Active, ₹4,999, 140+ sports modes; (4) realme Watch S2, ₹3,299, AMOLED; (5) CMF Watch Pro, ₹3,999, 1.96 inch AMOLED. Prices aur battery specs WatchPriceIndia aur Bajaj Finserv ki December 2026 lists se verified hain. Battery life company ke claim par hai, real use me kam ho sakti hai. Khareedne se pehle live listing check karo.\nIs video me Samsung Galaxy Fit3, Amazfit POP 3R, REDMI Watch 5 Active, CMF Watch Pro, AMOLED screen par detail hai.\nTopics: best smartwatch under 5000 india, paanch hazaar ke andar best smartwatch kaunsi hai, best smartwatch under 5000 india price, samsung galaxy fit3 price, amazfit pop 3r price, redmi watch 5 active price.\nSources: WatchPriceIndia, Bajaj Finserv.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#BestSmartwatchUnder5000India #SamsungGalaxyFit3 #RedmiWatch5Active #AMOLEDScreen",
+      "tags": [
+        "best smartwatch under 5000 india",
+        "samsung galaxy fit3",
+        "amazfit pop 3r",
+        "redmi watch 5 active",
+        "cmf watch pro",
+        "amoled screen",
+        "realme watch s2",
+        "bluetooth calling",
+        "sports modes",
+        "paanch hazaar ke andar best smartwatch kaunsi hai",
+        "best smartwatch under 5000 india price",
+        "samsung galaxy fit3 price",
+        "amazfit pop 3r price",
+        "redmi watch 5 active price",
+        "cmf watch pro price"
+      ],
+      "hashtags": [
+        "#BestSmartwatchUnder5000India",
+        "#SamsungGalaxyFit3",
+        "#RedmiWatch5Active",
+        "#AMOLEDScreen"
+      ]
+    },
+    "instagram": {
+      "caption": "Best Smartwatch Under 5000 India\n\nPaanch hazaar ke andar best smartwatch kaunsi hai? AMOLED screen aur terah din battery!\n\n• Pehla naam Samsung Galaxy Fit3 — teen hazaar aath sau ninyanve rupaye, AMOLED screen aur terah din ki battery ke saath best overall\n\n• Dusra, Amazfit Pop 3R — chaar hazaar ninyanve rupaye me Bluetooth calling\n\n• Teesra, Redmi Watch 5 Active — chaar hazaar nau sau ninyanve rupaye me ek sau chaalis se zyada sports mode\n\nAapka pick kaunsa hai? Comment me batao.\n\n#BestSmartwatchUnder5000India #SamsungGalaxyFit3 #AmazfitPOP3r #RedmiWatch5Active #CMFWatchPro #AMOLEDScreen #RealmeWatchS2 #BluetoothCalling #SportsModes",
+      "hashtags": [
+        "#BestSmartwatchUnder5000India",
+        "#SamsungGalaxyFit3",
+        "#AmazfitPOP3r",
+        "#RedmiWatch5Active",
+        "#CMFWatchPro",
+        "#AMOLEDScreen",
+        "#RealmeWatchS2",
+        "#BluetoothCalling",
+        "#SportsModes"
+      ]
+    },
+    "facebook": {
+      "description": "Best Smartwatch Under 5000 India — Paanch hazaar ke andar best smartwatches: (1) Samsung Galaxy Fit3, ₹3,899, AMOLED, 13 din battery; (2) Amazfit POP 3R, ₹4,099, Bluetooth calling; (3) REDMI Watch 5 Active, ₹4,999, 140+ sports modes; (4) realme Watch S2, ₹3,299, AMOLED; (5) CMF Watch Pro, ₹3,999, 1.96 inch AMOLED. Prices aur battery specs WatchPriceIndia aur Bajaj Finserv ki December 2026 lists se verified hain. Battery life company ke claim par hai, real use me kam ho sakti hai. Khareedne se pehle live listing check karo.\n\nDusra, Amazfit Pop 3R — chaar hazaar ninyanve rupaye me Bluetooth calling Teesra, Redmi Watch 5 Active — chaar hazaar nau sau ninyanve rupaye me ek sau chaalis se zyada sports mode\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#BestSmartwatchUnder5000India #AmazfitPOP3r #CMFWatchPro #SamsungGalaxyFit3 #RedmiWatch5Active",
+      "hashtags": [
+        "#BestSmartwatchUnder5000India",
+        "#AmazfitPOP3r",
+        "#CMFWatchPro",
+        "#SamsungGalaxyFit3",
+        "#RedmiWatch5Active"
+      ]
+    },
+    "generation_source": "script_ai_candidate+content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-03T11:03:00.093213+00:00"
   }
 }
