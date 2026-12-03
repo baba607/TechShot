@@ -1120,6 +1120,16 @@ class TestVarietyResearch(unittest.TestCase):
                 ),
                 3.5,
             )
+            old = [{"title": "Best Laptop Under 50000 India",
+                    "created_at": "2026-10-01T00:00:00+00:00"}]
+            from datetime import datetime, timezone
+            now = datetime(2026, 12, 3, tzinfo=timezone.utc)
+            fresh_repeat = research_mod.novelty_penalty(
+                "Best Laptop Under 50000 India", old, now=now)
+            update_repeat = research_mod.novelty_penalty(
+                "Best Laptop Under 50000 India Update New Price", old, now=now)
+            self.assertLess(update_repeat, fresh_repeat)
+            self.assertLess(update_repeat, 2.0)
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
