@@ -17,6 +17,7 @@ import wave
 from pathlib import Path
 
 import config
+from src import tools as tools_mod
 
 GAP_BEFORE = 0.10   # silence before first chunk in a scene
 GAP_BETWEEN = 0.20  # silence between sentence chunks in a scene —
@@ -266,6 +267,13 @@ def build_reel(scene_images, chunks, scene_texts, out_path, work_dir,
     print("scene durations:", [f"{d:.2f}" for d in scene_durs],
           "total:", f"{total:.2f}s")
     full_audio = build_full_audio(chunks, scene_bounds, total, work_dir)
+    if config.LOUDNESS_NORMALIZE:
+        normalized = work_dir / "voiceover-normalized.wav"
+        if tools_mod.normalize_audio(
+            full_audio, normalized, target_level=config.LOUDNESS_TARGET
+        ):
+            full_audio = normalized
+            print(f"[loudness] normalized voiceover to {config.LOUDNESS_TARGET} LUFS")
     ass = write_ass(scene_texts, scene_bounds, work_dir / "subs.ass")
     segs = []
     for i, img in enumerate(scene_images):
