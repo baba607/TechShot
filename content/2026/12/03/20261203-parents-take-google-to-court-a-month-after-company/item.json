@@ -1,0 +1,31 @@
+{
+  "id": "20261203-parents-take-google-to-court-a-month-after-company",
+  "title": "Parents take Google to court a month after company announces ‘Gemini AI changes’ in student accounts - The Times of India",
+  "summary": "Parents take Google to court a month after company announces ‘Gemini AI changes’ in student accounts&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNazVsRTdwUEozLUVPcWZpXzZjRlFuRXJqWENYRTVfZmFQYk1uU1pZNG9TVFRpaW1FZDVHRWdsYXE4OHNOSmlySjhBQ2F4M2lTS21ubXo4Q3E1dkVmMkt2S2NFTl9WSmFqelJsdERGMTEtVThQMURTY1RCSGREUWJCZUNTbzYzSU9aM2dWb3N4S1J6bkp1YnhjOURkR0sxTW02SU5OT0VRS0swaFNWR0FjN2owRk9BV09oS0JFdUVFU2RTdmF4Vk5aQ2d4MUtaWUs2SHR4RzhUcldfOXJVR1FZZDBSV0NzaUhhVUxMQTFkYWt5RkpkMjQxUnZBRTg3U29FQjhlTGZ4amtua2FwZ3fSAZMCQVVfeXFMT1lfc0dfdnF3VWlXTWhFOGhVUTF1cU1VZEhvRnV6elF6aUsyUF9uSVlsRGhfRUhQN1BvSGtocVJnN0paZm5vZV9HRURCQjhxcjBNeUh1V1V5SXJnbHNfN0FMTkNoTjNjWVRid1VfVklwUC1mRXIzSy1ENGFNZmFUc3V6NTNvU2cteFMyc3B5dXJQVzZjTDRTekhYMUFXNlptUmhtdzQ1SDRuOFNpR01vLXJmSUk0STE0QVVIa1ZnYW1fRkZoY25kbnp3aGNOa2NVR1lZU3Zoa1dFWDVvZlhodGdVcDN4S1UtMUVhRUlvNDRWTl91UWpMSzZRcm1vV2N4WV9fdXIzQW5lbklvZ0pxeENOQmc?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-02T02:04:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-03T00:19:16.360243+00:00",
+  "updated_at": "2026-12-03T00:19:16.360608+00:00",
+  "history": [
+    {
+      "at": "2026-12-03T00:19:16.360248+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

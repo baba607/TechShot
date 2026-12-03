@@ -1,0 +1,31 @@
+{
+  "id": "20261203-openai-rolls-out-dots-agent-to-chatgpt-plus-techcr",
+  "title": "OpenAI rolls out Dots agent to ChatGPT Plus - TechCrunch",
+  "summary": "OpenAI rolls out Dots agent to ChatGPT Plus&nbsp;&nbsp;TechCrunchOpenAI’s Personal Assistant Is Getting a Killer New Email Feature. Here’s How to Start Setting It Up Today&nbsp;&nbsp;Inc.comOpenAI expands AI agents to ChatGPT Plus users globally&nbsp;&nbsp;The Economic TimesOpenAI just dropped the cost of Dots by $80 a month&nbsp;&nbsp;The VergeOpenAI brings its dots agents to all ChatGPT Plus users, Europe included&nbsp;&nbsp;The Next WebOpenAI is expanding its always-on Dots agent to ChatGPT P",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVl5cXF4cVl6RVVrM29aQ09mQW1FRjloaVNPcC1JOWFDZ0RVb3RpOFVoSTNnd1pKc0dCN1JiMmpPX1RTWWZsMkNPUTM0LURPQndFN3NhOWlMdlk4dU03QzFBaVBZcWFQaTZ2a3U3QTcwU3VxcndERWhFY3FaZndOUy01XzU?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-02T14:35:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-03T00:19:16.375995+00:00",
+  "updated_at": "2026-12-03T00:19:16.376372+00:00",
+  "history": [
+    {
+      "at": "2026-12-03T00:19:16.376000+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261203-did-gemini-get-worse-google-engineer-blames-ai-psy",
+  "title": "Did Gemini Get Worse? Google Engineer Blames ‘AI Psychosis’ as OpenAI Takes a Dig - The Hans India",
+  "summary": "Did Gemini Get Worse? Google Engineer Blames ‘AI Psychosis’ as OpenAI Takes a Dig&nbsp;&nbsp;The Hans India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZTRFYnI5R0czY3NpbC1mbUdRdDRYdEpxZ2lEWm9la0ZzeEJNY2RSWDVLZ19SSzN2OVhEQkhidmR0SHVxc0RxcUxtSWVhQWZMdXlGVlZkV3pfSFo2V0RJVThzQTVOVDNrZUU4VWNiZTZVSWw2TGhmWDFTSmRodUR2bFVtQzlHSWZ3eE9JM1BRNS04ZTJOck1tMVZyZWtNWXJ3OVFXRWFNVW85ZXVlanRadDR4OWJINThPQmFfZHVBQ27SAcYBQVVfeXFMTWR3R244Uml3aG5CQU1oTEJ3Z3J1MWRZN196cTJUdlRwU21PdnpLcVdsMUVGeDg3RWdSWnRKWmttWWtjaENnVlZZTV9UV3Nja1hWRDYzbWs4V2JnOE1xNEJtNjRMVktqdFprU0Y0ekRoZXlOWmQ3ZkQtZjBKV09DTmtwamJSNXdkeW9Lem95TG80NDlkTWdGclpLSFdDOWxBRlV2OUNrbXc1dDk5Q3ZwUzBSOVprcTkzOWtXTTVaUk12cHdpX2R3?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-02T05:56:13+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-03T00:19:16.344792+00:00",
+  "updated_at": "2026-12-03T00:19:16.345165+00:00",
+  "history": [
+    {
+      "at": "2026-12-03T00:19:16.344797+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
