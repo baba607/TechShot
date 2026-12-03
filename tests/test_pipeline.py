@@ -27,6 +27,7 @@ sys.path.insert(0, str(REPO_ROOT))
 import config  # noqa: E402
 from src import captions, library, news, quality, script as script_mod, seo, verify  # noqa: E402
 from src import latin_fix, pron_fix, trim, voice as voice_mod  # noqa: E402
+from src import notify, product as product_mod, tools as tools_mod  # noqa: E402
 from src import video as video_mod  # noqa: E402
 from src.publish import facebook, instagram, youtube  # noqa: E402
 
@@ -1054,6 +1055,40 @@ class TestQuality(unittest.TestCase):
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
+
+
+class TestFreeTools(unittest.TestCase):
+    def test_product_extraction(self):
+        html = """<script type="application/ld+json">
+        {"@type":"Product","name":"Test Phone","brand":{"name":"Acme"},
+         "offers":{"price":"24,999","priceCurrency":"INR"}}
+        </script>"""
+        got = product_mod.extract_product(html, "https://example.com/phone")
+        self.assertEqual(got["name"], "Test Phone")
+        self.assertEqual(got["brand"], "Acme")
+        self.assertEqual(got["price"], 24999.0)
+        self.assertEqual(got["currency"], "INR")
+
+    def test_notify_noop_without_config(self):
+        with mock.patch.dict(os.environ, {}, clear=True):
+            self.assertFalse(notify.notify("t", "b"))
+            self.assertFalse(notify.healthcheck("success", "x"))
+
+    def test_tool_commands(self):
+        self.assertEqual(
+            tools_mod.urlwatch_command("watch/urls.yaml", "watch/cache.db")[:3],
+            ["urlwatch", "--urls", "watch/urls.yaml"],
+        )
+        self.assertIn("ffmpeg-normalize", tools_mod.normalize_command("a.wav", "b.wav")[0])
+        self.assertEqual(tools_mod.auto_editor_command("a.wav", "b.wav")[0], "auto-editor")
+
+    def test_requirements_include_tools(self):
+        req = (REPO_ROOT / "requirements.txt").read_text(encoding="utf-8")
+        for name in ("urlwatch", "apprise", "extruct", "price-parser",
+                     "ffmpeg-normalize", "edge-tts"):
+            self.assertIn(name, req)
+        self.assertIn("paddleocr", (REPO_ROOT / "requirements-ocr.txt").read_text())
+        self.assertIn("auto-editor", (REPO_ROOT / "requirements-optional.txt").read_text())
 
 if __name__ == "__main__":
     unittest.main()
