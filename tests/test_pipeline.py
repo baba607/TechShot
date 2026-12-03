@@ -27,7 +27,8 @@ sys.path.insert(0, str(REPO_ROOT))
 import config  # noqa: E402
 from src import captions, library, news, quality, script as script_mod, seo, verify  # noqa: E402
 from src import latin_fix, pron_fix, trim, voice as voice_mod  # noqa: E402
-from src import notify, product as product_mod, tools as tools_mod  # noqa: E402
+from src import notify, product as product_mod, research as research_mod  # noqa: E402
+from src import tools as tools_mod  # noqa: E402
 from src import video as video_mod  # noqa: E402
 from src.publish import facebook, instagram, youtube  # noqa: E402
 
@@ -1089,6 +1090,38 @@ class TestFreeTools(unittest.TestCase):
             self.assertIn(name, req)
         self.assertIn("paddleocr", (REPO_ROOT / "requirements-ocr.txt").read_text())
         self.assertIn("auto-editor", (REPO_ROOT / "requirements-optional.txt").read_text())
+
+
+class TestVarietyResearch(unittest.TestCase):
+    def test_hacker_news_feed_present(self):
+        self.assertTrue(any("Hacker News" in name for name, _ in news.FEEDS))
+
+    def test_queue_penalises_repeats_and_spreads_categories(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            item = library.create_item(tmp, "Best Laptop Under 50000 India")
+            library.set_status(tmp, item["id"], "VERIFIED", "test")
+            library.set_status(tmp, item["id"], "SCRIPT_READY", "test")
+            library.set_status(tmp, item["id"], "VIDEO_READY", "test")
+            library.set_status(tmp, item["id"], "APPROVAL_PENDING", "test")
+            library.set_status(tmp, item["id"], "APPROVED", "test")
+            queue = research_mod.build_queue(tmp, limit=12, fresh_items=[
+                {"title": "Best Laptop Under 50000 India", "summary": "",
+                 "source": "Test", "link": "https://example.com/laptop", "score": 9},
+                {"title": "UPI scam alert for mobile users", "summary": "fraud security",
+                 "source": "Hacker News", "link": "https://example.com/upi", "score": 7},
+            ])
+            titles = [q["title"] for q in queue]
+            self.assertIn("UPI scam alert for mobile users", titles)
+            self.assertGreater(len({q["category"] for q in queue[:4]}), 2)
+            self.assertGreaterEqual(
+                research_mod.novelty_penalty(
+                    "Best Laptop Under 50000 India", ["Best Laptop Under 50000 India"]
+                ),
+                3.5,
+            )
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
 
 if __name__ == "__main__":
     unittest.main()
