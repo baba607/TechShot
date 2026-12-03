@@ -15,9 +15,9 @@
       "url": "https://www.howtogeek.com/windows-11-hidden-features-that-change-how-you-use-pc/"
     }
   ],
-  "status": "SCRIPT_READY",
+  "status": "APPROVED",
   "created_at": "2026-12-03T00:30:20.993989+00:00",
-  "updated_at": "2026-12-03T00:30:20.995896+00:00",
+  "updated_at": "2026-12-03T01:53:21.025791+00:00",
   "history": [
     {
       "at": "2026-12-03T00:30:20.994007+00:00",
@@ -36,6 +36,24 @@
       "from": "VERIFIED",
       "to": "SCRIPT_READY",
       "note": "Evergreen script written — ready to build."
+    },
+    {
+      "at": "2026-12-03T01:53:21.024568+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "CI Build reel run #67 succeeded; audio checked 31.75s, narration hook -> Clipboard -> Snap Layouts -> Voice Typing -> tip -> CTA last."
+    },
+    {
+      "at": "2026-12-03T01:53:21.025290+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "CI Build reel run #67 succeeded; audio checked 31.75s, narration hook -> Clipboard -> Snap Layouts -> Voice Typing -> tip -> CTA last."
+    },
+    {
+      "at": "2026-12-03T01:53:21.025784+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "CI Build reel run #67 succeeded; audio checked 31.75s, narration hook -> Clipboard -> Snap Layouts -> Voice Typing -> tip -> CTA last."
     }
   ],
   "publish": {},
