@@ -2,8 +2,9 @@
 
 Purpose: stop near-identical reels.  The queue mixes fresh signals
 (Google News/Gadgets360/official blogs/Hacker News through src.news) with a
-broad evergreen seed bank, then penalises topics that look like the last
-14 days of reels and categories that have been over-used recently.
+broad evergreen seed bank, then penalises topics that look like recent reels.  A repeat is allowed only
+after a long gap and as an update (new price/model/feature), never as the
+same video again.
 
 This is research only.  Nothing here publishes or approves a reel, and every
 picked topic still needs two-source verification before scripting.
@@ -77,39 +78,77 @@ def classify(title, summary=""):
     return best
 
 
-def recent_titles(content_dir, limit=45):
+def recent_items(content_dir, limit=90):
     items = library.list_items(content_dir)
-    chosen = [
+    return [
         item for item in items
         if item.get("status") in ("PUBLISHED", "APPROVED", "SCHEDULED")
     ][:limit]
-    return [item.get("title", "") for item in chosen]
 
 
-def novelty_penalty(title, recent):
+def recent_titles(content_dir, limit=45):
+    return [item.get("title", "") for item in recent_items(content_dir, limit)]
+
+
+UPDATE_WORDS = (
+    "update", "updated", "new", "naya", "naye", "price drop", "sasta hua",
+    "launch", "launched", "2027", "badal", "change",
+)
+
+
+def _age_days(item, now=None):
+    now = now or datetime.now(timezone.utc)
+    raw = item.get("created_at") or item.get("updated_at") or ""
+    try:
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return max(0.0, (now - dt).total_seconds() / 86400)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def novelty_penalty(title, recent, now=None):
+    """Repeat policy: same topic only after a long gap, as an update.
+
+    - Under 14 days: near-duplicate sinks hard.
+    - 14-30 days: still penalised unless clearly an update angle.
+    - After 30 days: small penalty; update framing removes most of it.
+    `recent` may be title strings (treated as fresh) or item dicts.
+    """
     mine = tokens(title)
     if not mine or not recent:
         return 0.0
+    is_update = any(word in title.lower() for word in UPDATE_WORDS)
     worst = 0.0
     for old in recent:
-        theirs = tokens(old)
+        old_title = old.get("title", "") if isinstance(old, dict) else old
+        theirs = tokens(old_title)
         if not theirs:
             continue
         overlap = len(mine & theirs) / max(1, min(len(mine), len(theirs)))
-        worst = max(worst, overlap)
-    # Near-duplicate titles sink hard; loose same-category overlap only nudges.
-    if worst >= 0.65:
-        return 6.0
-    if worst >= 0.45:
-        return 3.5
-    if worst >= 0.3:
-        return 1.5
-    return 0.0
+        if overlap < 0.3:
+            continue
+        age = _age_days(old, now) if isinstance(old, dict) else 0.0
+        if overlap >= 0.65:
+            base = 6.0
+        elif overlap >= 0.45:
+            base = 3.5
+        else:
+            base = 1.5
+        if age >= 30:
+            base *= 0.25 if is_update else 0.5
+        elif age >= 14:
+            base *= 0.45 if is_update else 0.8
+        worst = max(worst, base)
+    return round(worst, 2)
 
 
 def build_queue(content_dir, limit=12, fresh_items=None):
-    recent = recent_titles(content_dir)
-    recent_categories = Counter(classify(title) for title in recent[:21])
+    recent = recent_items(content_dir)
+    recent_categories = Counter(
+        classify(item.get("title", "")) for item in recent[:21]
+    )
     candidates = []
 
     if fresh_items is None:
@@ -175,7 +214,7 @@ def save_queue(queue, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "rule": "Pick across categories; do not repeat a near-identical topic from the last 14 days; verify with 2 sources.",
+        "rule": "Pick across categories. Repeat a topic only after a long gap (prefer 30+ days) and only as an update with new price/model/feature; never the same video again. Verify with 2 sources.",
         "queue": queue,
     }
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
