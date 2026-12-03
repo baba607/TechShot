@@ -36,10 +36,35 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Approved by Muse per Ajay standing rule: build and post directly."
+    },
+    {
+      "at": "2026-12-03T05:50:04.750934+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
   "id": "20261202-best-laptop-under-50000-india",
-  "publish": {},
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "17986882163902254",
+      "detail": "Published Reel, media id 17986882163902254"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1628766135231925",
+      "detail": "Published Facebook Reel, video id 1628766135231925"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "rt0FWd-Lv2M",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/rt0FWd-Lv2M"
+    }
+  },
   "score": 9.0,
   "sources": [
     {
@@ -53,14 +78,160 @@
       "url": "https://techbytes.app/posts/best-laptop-under-50000-india/"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "summary": "Pachaas hazaar ke andar best laptops: Lenovo V15 Rs 48,790 Ryzen 3 8GB/512GB best overall, Acer Aspire Lite Rs 46,790 best value, Acer Aspire One Rs 42,990 Ryzen 5 best processor, HP 15s Rs 45,890, Acer One Pro Rs 42,900 cheapest.",
   "title": "Best Laptop Under 50000 India",
-  "updated_at": "2026-12-02T12:13:14.186423+00:00",
+  "updated_at": "2026-12-03T05:50:04.750940+00:00",
   "verification": {
     "verdict": "VERIFIED",
     "reasons": [
       "Prices and specs verified against Sync8 1 Dec 2026 list and TechBytes December 2026 live prices list."
     ]
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Best Laptop Under 50000 India",
+      "related_keywords": [
+        "Lenovo V15",
+        "Acer Aspire Lite",
+        "Acer Aspire One",
+        "HP 15s",
+        "Acer One Pro",
+        "Ryzen 5 best processor"
+      ],
+      "search_terms": [
+        "best laptop under 50000 india",
+        "pachaas hazaar ke andar best laptop kaunsa hai",
+        "best laptop under 50000 india price",
+        "lenovo v15 price",
+        "acer aspire lite price",
+        "acer aspire one price",
+        "hp 15s price",
+        "acer one pro price",
+        "lenovo v15",
+        "acer aspire lite",
+        "acer aspire one",
+        "hp 15s"
+      ],
+      "entities": [
+        "Lenovo V15",
+        "Acer Aspire Lite",
+        "Acer Aspire One",
+        "HP 15s",
+        "Acer One Pro",
+        "Ryzen 5 best"
+      ],
+      "key_points": [
+        "Pehla naam Lenovo V15 — adtalis hazaar saat sau nabbe rupaye, Ryzen 3, aath GB RAM aur paanch sau baarah GB SSD ke saath best overall",
+        "Dusra, Acer Aspire Lite — chhiyalis hazaar saat sau nabbe rupaye me best value",
+        "Teesra, Acer Aspire One — bayalis hazaar nau sau nabbe rupaye me Ryzen 5, kaam ke liye sabse tez"
+      ],
+      "content_terms": [
+        "laptop",
+        "under",
+        "50000",
+        "acer",
+        "gb",
+        "ryzen",
+        "aspire",
+        "ram",
+        "ssd",
+        "lenovo",
+        "v15",
+        "lite",
+        "48790",
+        "8gb",
+        "512gb",
+        "46790",
+        "42990",
+        "processor",
+        "hp",
+        "15s",
+        "45890",
+        "pro",
+        "42900",
+        "tez"
+      ],
+      "sources": [
+        "Sync8",
+        "TechBytes"
+      ]
+    },
+    "main_keyword": "Best Laptop Under 50000 India",
+    "related_keywords": [
+      "Lenovo V15",
+      "Acer Aspire Lite",
+      "Acer Aspire One",
+      "HP 15s",
+      "Acer One Pro",
+      "Ryzen 5 best processor"
+    ],
+    "search_terms": [
+      "best laptop under 50000 india",
+      "pachaas hazaar ke andar best laptop kaunsa hai",
+      "best laptop under 50000 india price",
+      "lenovo v15 price",
+      "acer aspire lite price",
+      "acer aspire one price",
+      "hp 15s price",
+      "acer one pro price",
+      "lenovo v15",
+      "acer aspire lite",
+      "acer aspire one",
+      "hp 15s"
+    ],
+    "youtube": {
+      "title": "Best Laptop Under 50000 India 2026 | Lenovo V15, Acer Aspire Lite, Acer Aspire One",
+      "description": "Best Laptop Under 50000 India: Pachaas hazaar ke andar best laptops: (1) Lenovo V15, ₹48,790, Ryzen 3, 8GB RAM, 512GB SSD; (2) Acer Aspire Lite, ₹46,790, Core i3, 8GB RAM, 512GB SSD; (3) Acer Aspire One, ₹42,990, Ryzen 5, 1.48 kg; (4) HP 15s, ₹45,890; (5) Acer One Pro, ₹42,900. Prices aur specs Sync8 aur TechBytes ki 1 Dec 2026 lists se verified hain. RAM aath GB se kam mat lena aur SSD wala laptop hi lena. Khareedne se pehle live listing check karo.\nIs video me Lenovo V15, Acer Aspire Lite, Acer Aspire One, HP 15s, Acer One Pro par detail hai.\nTopics: best laptop under 50000 india, pachaas hazaar ke andar best laptop kaunsa hai, best laptop under 50000 india price, lenovo v15 price, acer aspire lite price, acer aspire one price.\nSources: Sync8, TechBytes.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#BestLaptopUnder50000India #LenovoV15 #AcerAspireOne #AcerOnePro",
+      "tags": [
+        "best laptop under 50000 india",
+        "lenovo v15",
+        "acer aspire lite",
+        "acer aspire one",
+        "hp 15s",
+        "acer one pro",
+        "ryzen 5 best processor",
+        "pachaas hazaar ke andar best laptop kaunsa hai",
+        "best laptop under 50000 india price",
+        "lenovo v15 price",
+        "acer aspire lite price",
+        "acer aspire one price",
+        "hp 15s price",
+        "acer one pro price",
+        "ryzen 5 best"
+      ],
+      "hashtags": [
+        "#BestLaptopUnder50000India",
+        "#LenovoV15",
+        "#AcerAspireOne",
+        "#AcerOnePro"
+      ]
+    },
+    "instagram": {
+      "caption": "Best Laptop Under 50000 India\n\nPachaas hazaar ke andar best laptop kaunsa hai? Aath GB RAM, SSD — sab kuch milega!\n\n• Pehla naam Lenovo V15 — adtalis hazaar saat sau nabbe rupaye, Ryzen 3, aath GB RAM aur paanch sau baarah GB SSD ke saath best overall\n\n• Dusra, Acer Aspire Lite — chhiyalis hazaar saat sau nabbe rupaye me best value\n\n• Teesra, Acer Aspire One — bayalis hazaar nau sau nabbe rupaye me Ryzen 5, kaam ke liye sabse tez\n\nAapka pick kaunsa hai? Comment me batao.\n\n#BestLaptopUnder50000India #LenovoV15 #AcerAspireLite #AcerAspireOne #Hp15s #AcerOnePro #RYZEN5Best #RYZEN5BestProcessor",
+      "hashtags": [
+        "#BestLaptopUnder50000India",
+        "#LenovoV15",
+        "#AcerAspireLite",
+        "#AcerAspireOne",
+        "#Hp15s",
+        "#AcerOnePro",
+        "#RYZEN5Best",
+        "#RYZEN5BestProcessor"
+      ]
+    },
+    "facebook": {
+      "description": "Best Laptop Under 50000 India — Pachaas hazaar ke andar best laptops: (1) Lenovo V15, ₹48,790, Ryzen 3, 8GB RAM, 512GB SSD; (2) Acer Aspire Lite, ₹46,790, Core i3, 8GB RAM, 512GB SSD; (3) Acer Aspire One, ₹42,990, Ryzen 5, 1.48 kg; (4) HP 15s, ₹45,890; (5) Acer One Pro, ₹42,900. Prices aur specs Sync8 aur TechBytes ki 1 Dec 2026 lists se verified hain. RAM aath GB se kam mat lena aur SSD wala laptop hi lena. Khareedne se pehle live listing check karo.\n\nDusra, Acer Aspire Lite — chhiyalis hazaar saat sau nabbe rupaye me best value Teesra, Acer Aspire One — bayalis hazaar nau sau nabbe rupaye me Ryzen 5, kaam ke liye sabse tez\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#BestLaptopUnder50000India #AcerAspireLite #Hp15s #LenovoV15 #AcerAspireOne",
+      "hashtags": [
+        "#BestLaptopUnder50000India",
+        "#AcerAspireLite",
+        "#Hp15s",
+        "#LenovoV15",
+        "#AcerAspireOne"
+      ]
+    },
+    "generation_source": "script_ai_candidate+content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-03T05:49:07.723567+00:00"
   }
 }
