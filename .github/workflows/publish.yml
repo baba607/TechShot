@@ -60,6 +60,8 @@ jobs:
       # Try Public first (29 Nov 2026): youtube.py falls back to private
       # if the public upload fails, so the video is never wasted.
       TECHSHOT_YOUTUBE_PRIVACY: public
+      APPRISE_URLS: ${{ secrets.APPRISE_URLS }}
+      HEALTHCHECKS_PING_URL: ${{ secrets.HEALTHCHECKS_PING_URL }}
     steps:
       - uses: actions/checkout@v4
 

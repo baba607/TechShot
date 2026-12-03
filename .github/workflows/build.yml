@@ -22,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       TECHSHOT_KOKORO_REPO: ${{ vars.KOKORO_REPO }}
+      APPRISE_URLS: ${{ secrets.APPRISE_URLS }}
+      HEALTHCHECKS_PING_URL: ${{ secrets.HEALTHCHECKS_PING_URL }}
     steps:
       - uses: actions/checkout@v4
 
