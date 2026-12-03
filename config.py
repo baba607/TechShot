@@ -15,6 +15,8 @@ Secret names used by this project (exact names, as stored in GitHub Secrets):
     YOUTUBE_REFRESH_TOKEN
     GEMINI_API_KEY       (optional; dynamic SEO metadata)
     GROQ_API_KEY         (optional; dynamic SEO metadata)
+    APPRISE_URLS         (optional; failure alerts)
+    HEALTHCHECKS_PING_URL (optional; cron monitoring)
 """
 
 import os
@@ -133,6 +135,20 @@ MUSIC_VOLUME = float(os.environ.get("TECHSHOT_MUSIC_VOLUME", "0.25"))
 MUSIC_FADE_IN = float(os.environ.get("TECHSHOT_MUSIC_FADE_IN", "2.0"))
 MUSIC_FADE_OUT = float(os.environ.get("TECHSHOT_MUSIC_FADE_OUT", "4.0"))
 MUSIC_LIMIT = float(os.environ.get("TECHSHOT_MUSIC_LIMIT", "0.95"))
+
+# --- Alerts / monitoring ------------------------------------------------------
+# Optional.  With neither set, alerts are no-ops.  Values are secrets because
+# Apprise URLs and Healthchecks ping URLs can contain tokens.
+APPRISE_URLS = os.environ.get("APPRISE_URLS")
+HEALTHCHECKS_PING_URL = os.environ.get("HEALTHCHECKS_PING_URL")
+
+# Loudness normalization is opt-in until it has been listened to on real
+# reels.  Set TECHSHOT_LOUDNESS_NORMALIZE=1 to normalize the voiceover with
+# ffmpeg-normalize before the final encode.
+LOUDNESS_NORMALIZE = os.environ.get(
+    "TECHSHOT_LOUDNESS_NORMALIZE", "0"
+).lower() in ("1", "true", "yes", "on")
+LOUDNESS_TARGET = float(os.environ.get("TECHSHOT_LOUDNESS_TARGET", "-16"))
 
 # --- News -------------------------------------------------------------------
 SCAN_MIN_SCORE = float(os.environ.get("TECHSHOT_SCAN_MIN_SCORE", "6.0"))

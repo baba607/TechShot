@@ -174,3 +174,23 @@ python -m unittest discover -s tests -v
 2. No dates / prices / specs invented — only what the sources say.
 3. No real shop data, no secrets in code, no credentials in chat.
 4. A human watches every video before it goes live.
+
+
+## Free tools integrated (2026-12-03)
+
+- `python pipeline.py watch` — urlwatch page/price monitoring. Copy
+  `watch/urls.yaml.example` to `watch/urls.yaml` and add pages.
+- Apprise + Healthchecks — optional failure/cron alerts. Set GitHub Secrets
+  `APPRISE_URLS` and/or `HEALTHCHECKS_PING_URL`; test with
+  `python pipeline.py notify-test`.
+- `python pipeline.py product <url>` — extruct + price-parser product
+  price/spec extraction for evergreen research. Verify with a second source.
+- `python pipeline.py ocr <image-or-pdf>` — optional PaddleOCR; install
+  `requirements-ocr.txt` first.
+- `python pipeline.py normalize <in> <out>` — ffmpeg-normalize loudness.
+  Automatic voiceover normalization is opt-in with
+  `TECHSHOT_LOUDNESS_NORMALIZE=1`.
+- `python pipeline.py auto-trim <in> <out>` — manual auto-editor only. It is
+  not wired into production voice trimming because it previously silenced
+  Kokoro chunks; install `requirements-optional.txt` if needed.
+- edge-tts remains the Hindi voice fallback: Kokoro -> edge-tts -> Piper.

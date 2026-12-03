@@ -2,6 +2,12 @@
 # Install:  pip install -r requirements.txt
 requests>=2.31
 PyYAML>=6.0          # only used by tests to validate workflow YAML
+urlwatch>=2.28       # product/news page change monitoring
+apprise>=1.9         # build/publish failure alerts
+extruct>=0.16        # product-page structured data extraction
+price-parser>=0.4    # price normalisation for product research
+ffmpeg-normalize>=1.27  # consistent reel loudness
+edge-tts>=7.0        # Hindi voice fallback (Kokoro -> edge-tts -> Piper)
 
 # Optional, only needed for the Kokoro voice step (PRIMARY, free, open-weight):
 #   pip install torch --index-url https://download.pytorch.org/whl/cpu
@@ -14,11 +20,8 @@ PyYAML>=6.0          # only used by tests to validate workflow YAML
 # The Piper voice model (.onnx) is downloaded separately and is NOT committed.
 #   https://github.com/rhasspy/piper-voices (hi_IN-pratham-medium)
 
-# Optional, only needed for the edge-tts voice step (2nd FALLBACK, free,
-# no key — needs network to Microsoft at build time):
-#   pip install edge-tts
-
-# Optional, only needed for the Auto-Editor silence trim (max 0.35s kept
-# at each chunk end). If it is missing, the pipeline falls back to a
-# pure-stdlib trim that needs nothing extra:
-#   pip install auto-editor
+# Optional heavy/manual tools live in separate files so normal CI stays lean:
+#   pip install -r requirements-ocr.txt       # PaddleOCR screenshot/PDF checks
+#   pip install -r requirements-optional.txt  # auto-editor (manual only)
+# auto-editor must NOT replace the production stdlib trim: it previously
+# silenced the second half of Kokoro chunks (see src/tools.py).

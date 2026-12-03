@@ -1,0 +1,3 @@
+# Optional manual tools. auto-editor is manual-only; it must not replace
+# the production stdlib silence trim (see src/tools.py).
+auto-editor>=29.0

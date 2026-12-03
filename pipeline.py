@@ -7,6 +7,12 @@
     python pipeline.py reject <reel-id> [--note TEXT]
     python pipeline.py publish --id <reel-id> --platform instagram|facebook|youtube [--approve] [--dry-run]
     python pipeline.py seo <reel-id> [--save] [--no-ai]
+    python pipeline.py watch [--urls watch/urls.yaml]
+    python pipeline.py product <url>
+    python pipeline.py ocr <image-or-pdf>
+    python pipeline.py notify-test
+    python pipeline.py normalize <input> <output>
+    python pipeline.py auto-trim <input> <output>   # manual only
     python pipeline.py status [reel-id]
     python pipeline.py next       # oldest APPROVED reel id (scheduled publish)
     python pipeline.py ready      # SCRIPT_READY reel ids, oldest first
@@ -37,7 +43,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import config
-from src import library, news, quality, script as script_mod, seo, verify
+from src import library, news, notify, ocr as ocr_mod, product as product_mod
+from src import quality, script as script_mod, seo, tools as tools_mod, verify
 from src import video as video_mod
 from src import voice as voice_mod
 from src.publish import facebook, instagram, youtube
@@ -46,6 +53,7 @@ PLATFORMS = ("instagram", "facebook", "youtube")
 
 
 def cmd_scan(args):
+    notify.healthcheck("start", "scan")
     items = news.discover(limit=args.limit, min_score=args.min_score)
     print(f"[scan] {len(items)} candidate(s) above score {args.min_score}")
     made = 0
@@ -83,6 +91,7 @@ def cmd_scan(args):
             print(f"[scan] left DISCOVERED — needs a 2nd source / date before a script.")
         made += 1
     print(f"[scan] done: {made} new item(s).")
+    notify.report("scan", True, f"{made} new item(s)")
     return 0
 
 
@@ -205,6 +214,7 @@ def cmd_build(args):
         library.set_status(config.CONTENT_DIR, args.reel_id, "FAILED",
                            "Quality check failed.")
         print("[build] quality FAILED — video NOT sent for approval.")
+        notify.report("build", False, f"{args.reel_id} quality check failed")
         return 1
     if data["status"] != "VIDEO_READY":
         library.set_status(config.CONTENT_DIR, args.reel_id, "VIDEO_READY",
@@ -212,6 +222,7 @@ def cmd_build(args):
     library.set_status(config.CONTENT_DIR, args.reel_id, "APPROVAL_PENDING",
                        "Watch final_video.mp4, then approve/reject.")
     print(f"[build] done — {out} ({info['total']}s). Awaiting human approval.")
+    notify.report("build", True, f"{args.reel_id} built ({info['total']}s)")
     return 0
 
 
@@ -307,12 +318,53 @@ def cmd_publish(args):
             library.set_status(config.CONTENT_DIR, args.reel_id, "PUBLISHED",
                                "Published to: " + ", ".join(results))
         print(f"[publish] {args.reel_id} PUBLISHED.")
+        notify.report("publish", True, f"{args.reel_id} published")
         return 0
     library.set_status(config.CONTENT_DIR, args.reel_id, "FAILED",
                        "Publish failed on: " +
                        ", ".join(p for p, r in results.items() if not r["ok"]))
     print("[publish] FAILED on some platform(s) — see above.")
+    notify.report("publish", False, f"{args.reel_id} publish failed")
     return 1
+
+
+def cmd_watch(args):
+    return tools_mod.run_urlwatch(args.urls, args.cache, args.config)
+
+
+def cmd_product(args):
+    print(json.dumps(product_mod.fetch_product(args.url), ensure_ascii=False, indent=2))
+    return 0
+
+
+def cmd_ocr(args):
+    try:
+        lines = ocr_mod.ocr_image(args.path, lang=args.lang)
+    except (FileNotFoundError, RuntimeError) as exc:
+        print(f"[ocr] {exc}")
+        return 1
+    for line in lines:
+        print(line)
+    return 0
+
+
+def cmd_notify_test(args):
+    sent = notify.notify("Tech Shot test alert", "Apprise is configured.")
+    pinged = notify.healthcheck("success", "notify-test")
+    print(f"[notify] apprise={'sent' if sent else 'not configured/failed'} "
+          f"healthchecks={'pinged' if pinged else 'not configured/failed'}")
+    return 0
+
+
+def cmd_normalize(args):
+    ok = tools_mod.normalize_audio(args.input, args.output, args.target)
+    print("[normalize] done" if ok else "[normalize] failed — original kept")
+    return 0 if ok else 1
+
+
+def cmd_auto_trim(args):
+    print("[auto-trim] manual tool only — production trim stays stdlib.")
+    return tools_mod.run_auto_editor(args.input, args.output)
 
 
 def cmd_next(args):
@@ -414,6 +466,35 @@ def main(argv=None):
     p.add_argument("--no-ai", action="store_true",
                    help="Use only the content-derived fallback")
     p.set_defaults(func=cmd_seo)
+
+    p = sub.add_parser("watch", help="Monitor pages with urlwatch")
+    p.add_argument("--urls", default="watch/urls.yaml")
+    p.add_argument("--cache", default="watch/cache.db")
+    p.add_argument("--config", default=None)
+    p.set_defaults(func=cmd_watch)
+
+    p = sub.add_parser("product", help="Extract product price/spec structured data")
+    p.add_argument("url")
+    p.set_defaults(func=cmd_product)
+
+    p = sub.add_parser("ocr", help="OCR a screenshot/PDF with optional PaddleOCR")
+    p.add_argument("path")
+    p.add_argument("--lang", default="en")
+    p.set_defaults(func=cmd_ocr)
+
+    p = sub.add_parser("notify-test", help="Test Apprise + Healthchecks alerts")
+    p.set_defaults(func=cmd_notify_test)
+
+    p = sub.add_parser("normalize", help="Normalize audio loudness")
+    p.add_argument("input")
+    p.add_argument("output")
+    p.add_argument("--target", type=float, default=config.LOUDNESS_TARGET)
+    p.set_defaults(func=cmd_normalize)
+
+    p = sub.add_parser("auto-trim", help="Manual auto-editor trim (not production)")
+    p.add_argument("input")
+    p.add_argument("output")
+    p.set_defaults(func=cmd_auto_trim)
 
     p = sub.add_parser("status", help="Show library / one reel")
     p.add_argument("reel_id", nargs="?")
