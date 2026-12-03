@@ -15,9 +15,9 @@
       "url": "https://www.howtogeek.com/windows-11-hidden-features-that-change-how-you-use-pc/"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-03T00:30:20.993989+00:00",
-  "updated_at": "2026-12-03T01:53:21.025791+00:00",
+  "updated_at": "2026-12-03T15:59:36.685978+00:00",
   "history": [
     {
       "at": "2026-12-03T00:30:20.994007+00:00",
@@ -54,13 +54,201 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI Build reel run #67 succeeded; audio checked 31.75s, narration hook -> Clipboard -> Snap Layouts -> Voice Typing -> tip -> CTA last."
+    },
+    {
+      "at": "2026-12-03T15:59:36.685972+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
-  "publish": {},
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "17917954470518318",
+      "detail": "Published Reel, media id 17917954470518318"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "2031872877394413",
+      "detail": "Published Facebook Reel, video id 2031872877394413"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "pscO9gwGMrY",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/pscO9gwGMrY"
+    }
+  },
   "verification": {
     "verdict": "VERIFIED",
     "reasons": [
       "Win+V Clipboard History, Win+Z Snap Layouts aur Win+H Voice Typing dono sources (FixTech, How-To Geek) me verified."
     ]
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Windows 11 Hidden Features India",
+      "related_keywords": [
+        "Clipboard History Win",
+        "Snap Layouts Win",
+        "Voice Typing Win",
+        "Windows gyarah",
+        "copied text photo wapas",
+        "purane copied text photo",
+        "Settings System Clipboard",
+        "Clipboard History pehle Settings",
+        "Win plus V dabao",
+        "Win plus H dabakar",
+        "photo wapas mil jayega",
+        "plus H dabakar bolkar"
+      ],
+      "search_terms": [
+        "windows 11 hidden features india",
+        "clipboard history win",
+        "snap layouts win",
+        "voice typing win",
+        "windows gyarah",
+        "copied text photo wapas",
+        "purane copied text photo",
+        "settings system clipboard",
+        "clipboard history pehle settings"
+      ],
+      "entities": [
+        "Clipboard History Win",
+        "Snap Layouts Win",
+        "Voice Typing Win"
+      ],
+      "key_points": [
+        "Pehla, Clipboard History — Win plus V dabao, purana copy kiya text aur photo wapas mil jayega",
+        "Dusra, Snap Layouts — Win plus Z se do teen window ek saath sajao",
+        "Teesra, Voice Typing — Win plus H dabakar bolkar type karo",
+        "Dhyan rahe, Clipboard History pehle Settings me on karna padta hai"
+      ],
+      "content_terms": [
+        "window",
+        "hidden",
+        "feature",
+        "11",
+        "win",
+        "clipboard",
+        "gyarah",
+        "roz",
+        "asaan",
+        "denge",
+        "history",
+        "setting",
+        "text",
+        "photo",
+        "wapa",
+        "snap",
+        "layout",
+        "sajao",
+        "voice",
+        "typing",
+        "bolkar",
+        "type",
+        "plus",
+        "system",
+        "purane",
+        "copied",
+        "dabao",
+        "purana",
+        "copy",
+        "kiya",
+        "mil",
+        "jayega",
+        "dabakar",
+        "dhyan",
+        "rahe",
+        "pehle",
+        "padta"
+      ],
+      "sources": [
+        "FixTech",
+        "How-To Geek"
+      ]
+    },
+    "main_keyword": "Windows 11 Hidden Features India",
+    "related_keywords": [
+      "Clipboard History Win",
+      "Snap Layouts Win",
+      "Voice Typing Win",
+      "Windows gyarah",
+      "copied text photo wapas",
+      "purane copied text photo",
+      "Settings System Clipboard",
+      "Clipboard History pehle Settings",
+      "Win plus V dabao",
+      "Win plus H dabakar",
+      "photo wapas mil jayega",
+      "plus H dabakar bolkar"
+    ],
+    "search_terms": [
+      "windows 11 hidden features india",
+      "clipboard history win",
+      "snap layouts win",
+      "voice typing win",
+      "windows gyarah",
+      "copied text photo wapas",
+      "purane copied text photo",
+      "settings system clipboard",
+      "clipboard history pehle settings"
+    ],
+    "youtube": {
+      "title": "Windows 11 Hidden Features India 2026 | Clipboard History, Snap Layouts, Voice Typing",
+      "description": "Windows 11 Hidden Features India: Windows 11 ke teen hidden features: (1) Clipboard History Win+V, purana copied text aur photo wapas, pehle Settings me on karo; (2) Snap Layouts Win+Z, windows ek saath sajao; (3) Voice Typing Win+H, bolkar type karo. Shortcuts FixTech aur How-To Geek se verified hain. Voice Typing ke liye mic chahiye.\nIs video me Clipboard History Win, Snap Layouts Win, Voice Typing Win, Windows gyarah, copied text photo wapas par detail hai.\nTopics: windows 11 hidden features india, clipboard history win, snap layouts win, voice typing win, windows gyarah, copied text photo wapas.\nSources: FixTech, How-To Geek.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#Windows11HiddenFeaturesIndia #ClipboardHistoryWin #VoiceTypingWin #CopiedTextPhotoWapas",
+      "tags": [
+        "windows 11 hidden features india",
+        "clipboard history win",
+        "snap layouts win",
+        "voice typing win",
+        "windows gyarah",
+        "copied text photo wapas",
+        "purane copied text photo",
+        "settings system clipboard",
+        "clipboard history pehle settings",
+        "win plus v dabao",
+        "win plus h dabakar",
+        "photo wapas mil jayega",
+        "plus h dabakar bolkar"
+      ],
+      "hashtags": [
+        "#Windows11HiddenFeaturesIndia",
+        "#ClipboardHistoryWin",
+        "#VoiceTypingWin",
+        "#CopiedTextPhotoWapas"
+      ]
+    },
+    "instagram": {
+      "caption": "Windows 11 Hidden Features India\n\nWindows gyarah me teen hidden features hain jo roz ka kaam asaan kar denge!\n\n• Pehla, Clipboard History — Win plus V dabao, purana copy kiya text aur photo wapas mil jayega\n\n• Dusra, Snap Layouts — Win plus Z se do teen window ek saath sajao\n\n• Teesra, Voice Typing — Win plus H dabakar bolkar type karo\n\nAapka pick kaunsa hai? Comment me batao.\n\n#Windows11HiddenFeaturesIndia #ClipboardHistoryWin #SnapLayoutsWin #VoiceTypingWin #WindowsGyarah #CopiedTextPhotoWapas #PuraneCopiedTextPhoto #SettingsSystemClipboard #ClipboardHistoryPehleSettings #WinPlusVDabao",
+      "hashtags": [
+        "#Windows11HiddenFeaturesIndia",
+        "#ClipboardHistoryWin",
+        "#SnapLayoutsWin",
+        "#VoiceTypingWin",
+        "#WindowsGyarah",
+        "#CopiedTextPhotoWapas",
+        "#PuraneCopiedTextPhoto",
+        "#SettingsSystemClipboard",
+        "#ClipboardHistoryPehleSettings",
+        "#WinPlusVDabao"
+      ]
+    },
+    "facebook": {
+      "description": "Windows 11 Hidden Features India — Windows 11 ke teen hidden features: (1) Clipboard History Win+V, purana copied text aur photo wapas, pehle Settings me on karo; (2) Snap Layouts Win+Z, windows ek saath sajao; (3) Voice Typing Win+H, bolkar type karo. Shortcuts FixTech aur How-To Geek se verified hain. Voice Typing ke liye mic chahiye.\n\nDusra, Snap Layouts — Win plus Z se do teen window ek saath sajao Teesra, Voice Typing — Win plus H dabakar bolkar type karo\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#Windows11HiddenFeaturesIndia #SnapLayoutsWin #WindowsGyarah #ClipboardHistoryWin #VoiceTypingWin",
+      "hashtags": [
+        "#Windows11HiddenFeaturesIndia",
+        "#SnapLayoutsWin",
+        "#WindowsGyarah",
+        "#ClipboardHistoryWin",
+        "#VoiceTypingWin"
+      ]
+    },
+    "generation_source": "script_ai_candidate+content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-03T15:58:36.984327+00:00"
   }
 }
