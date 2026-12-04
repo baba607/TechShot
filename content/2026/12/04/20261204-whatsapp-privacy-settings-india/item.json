@@ -1,0 +1,42 @@
+{
+  "id": "20261204-whatsapp-privacy-settings-india",
+  "title": "WhatsApp Privacy Settings India",
+  "summary": "WhatsApp ki teen privacy settings: Two-Step Verification PIN (Settings > Account), Silence Unknown Callers (Settings > Privacy > Calls), Groups ko My Contacts par rakho (Settings > Privacy > Groups). PIN kisi se share mat karo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "MixMinded — WhatsApp Privacy Settings",
+      "url": "https://mixminded.com/whatsapp-privacy-settings/",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "LaunchIdea — WhatsApp Security Settings",
+      "url": "https://www.launchidea.in/blog/cyber-security/12-whatsapp-security-and-privacy-settings-everyone-should-turn-on-right-now",
+      "date": "2026-12-04"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-04T00:31:13.811188+00:00",
+  "updated_at": "2026-12-04T00:31:13.812766+00:00",
+  "history": [
+    {
+      "at": "2026-12-04T00:31:13.811198+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-04T00:31:13.812259+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (4 Dec scan verified nothing SCRIPT_READY; variety pick across categories)."
+    },
+    {
+      "at": "2026-12-04T00:31:13.812756+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
