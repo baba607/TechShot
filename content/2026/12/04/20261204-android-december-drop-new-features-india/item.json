@@ -1,0 +1,42 @@
+{
+  "id": "20261204-android-december-drop-new-features-india",
+  "title": "Android December Drop New Features India",
+  "summary": "Google December Android Drop: saat naye features, teen kaam ke — Tap to Share ab kuch Xiaomi/Oppo/Motorola phones me bhi, Android Auto me Gemini se email/calendar voice se, Google Photos video maker. Har feature har phone me nahi milega.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Gadgets360 — Google December 2026 Android Drop",
+      "url": "https://www.gadgets360.com/mobiles/news/google-december-2026-android-drop-adds-tap-to-share-gemini-features-and-more-12406034",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "News18 — Google December Android Update",
+      "url": "https://www.news18.com/tech/googles-december-android-update-adds-gemini-features-easier-file-sharing-and-new-google-photos-tools-cx-amz-10451439.html",
+      "date": "2026-12-04"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-04T00:31:06.648834+00:00",
+  "updated_at": "2026-12-04T00:31:13.810623+00:00",
+  "history": [
+    {
+      "at": "2026-12-04T00:31:06.648851+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-04T00:31:13.809869+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (4 Dec scan verified nothing SCRIPT_READY; variety pick across categories)."
+    },
+    {
+      "at": "2026-12-04T00:31:13.810613+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
