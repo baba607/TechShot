@@ -1,0 +1,31 @@
+{
+  "id": "20261204-google-launches-gemini-4-live-and-translate-ceo-su",
+  "title": "Google launches Gemini 4 Live and Translate; CEO Sundar Pichai highlights faster AI conversations - The Times of India",
+  "summary": "Google launches Gemini 4 Live and Translate; CEO Sundar Pichai highlights faster AI conversations&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaE85NVlwTkhjSWFCRG5aWXVPWVI1ck9ibjM0c3JMTmRlTi1tX3Fyd2p1bWhFZkRHMXpjTDZIckkycXBTa29XbnpoaWlVUTY3QTFFWjd0ZzNvbkJRY2E3SnZOQ1lhODkwSlpWN09tcVB0N0hyc3RHQlRPWXI1WmlpVmUxVF9mM29kcGpVSWpPcWFNVjJ2ZUphVkNxdFVmSGtycVBNU0hCajFWeFZyLTRJRl9rdlI5Qndtb0N2WVpYTlhOWmotLVpwbW9VajBuZXJpQ3o5dlR0bzBlRGsxMExkdmtZZGNtMjJUUzR0ZXJfSDEzRGNUNy1ZamRaNUVzUTVyaW9YYWlUVlY0MVXSAZACQVVfeXFMT3FvX2hHYWQyOEhhYjFxUE1XaXUxSDZxUDZHbENrSkNOdzVXZkVHRGNhel8xQkNJNFVlNUNacEJMbTRpREp6VkJvbkJXeElRYmtIMll0aUhOd0psQ0Vyd0pTMkZWZ3pnODlFcUg1WGVnNFdfYXRJelhCTkZQMGp5ODM3TU9jbjE2YTRXTklXc3hndTlUVzdWUE1jQWR0dWdzLVZHMXRLa1hjRWhUR3ZIX2V1VldrWGFwSHpqYlhZRTlvQjNSTXFLYzg3T1Eyd1ZSb2toaXVxRmV0S1lEdU5WSTMtdEdDd2hCUHRwdmNGclk4aWVfMjh0cWZWRzd6dTJLdDAyanZZQWdvTTlJdlIzdWg?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-03T08:19:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-04T00:08:48.096693+00:00",
+  "updated_at": "2026-12-04T00:08:48.097317+00:00",
+  "history": [
+    {
+      "at": "2026-12-04T00:08:48.096699+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

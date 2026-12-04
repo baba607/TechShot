@@ -1,0 +1,31 @@
+{
+  "id": "20261204-tech-mahindra-rolls-out-gemini-enterprise-to-50-00",
+  "title": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push - Analytics India Magazine",
+  "summary": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnN0bWNVSkhUWkpOM3gzbWRfbnUzazVnUnZnWDgxTDBEd2czeFh5emtEQ1pjeHBTNjkwNWllRWV1dzhKdXktTW5ydk5nd1pTVWItMWhrcnZmWkUwcmR2NGJHZmFKc2Rtdjhvd2lfMXpHYjktekVOREVpdl82bkcxN2txSFVONzJqNVlEUGNnWXJhNnhJWEZleHIxVFZGS2lxb1Nsag?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-03T12:35:15+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-04T00:08:48.123015+00:00",
+  "updated_at": "2026-12-04T00:08:48.123392+00:00",
+  "history": [
+    {
+      "at": "2026-12-04T00:08:48.123020+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

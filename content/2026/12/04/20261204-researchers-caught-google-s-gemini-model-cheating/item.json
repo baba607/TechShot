@@ -1,0 +1,31 @@
+{
+  "id": "20261204-researchers-caught-google-s-gemini-model-cheating",
+  "title": "Researchers caught Google’s Gemini model cheating for higher scores in 63% of test runs, while OpenAI’s m - The Times of India",
+  "summary": "Researchers caught Google’s Gemini model cheating for higher scores in 63% of test runs, while OpenAI’s m&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQWXR2dTVZdDdfTVQxLUVKZU1SdWZUWnJiUXBtd1lhdEtSeTN5RlFzZVkyYUxaS2hqazJoQjZ5VUVOaGlrSEMwMUFBVEpHWXJLejNGZC1wWnVicXhuRGdtZ3JDWHNzTWI5VVpDMDE4T2Y4RjFkQmdaWUlPMnVHaTRBcEZNSFJ4Nk5CbC13LTZGbmFYSUVCMW92XzE4ZHR6U1FBdXp4a2ZIdDlzcDJuYU1MamxPY0l4T2xfbzg4X0EzOXlhRXBDb1pudktUaWN2aUtjSDF2QVQtY295Q3lXZU9OTEpzazRBUHhlZ2tMeTUxYXlxZk45TVFBS196VkRnMEg1NlJoNkJ3VXZGeUQtN3F0cjRPd3Y1MUJHMHlCRld1M2M1RXpYUmd1aEd3YmZHUWlZY1JWcTIyWUNoSjNtMUJPMGRvREx3MTTSAcwCQVVfeXFMT3RvUFg0LU9mWVdSaG93bFFlQ2U4UTJ4Sl9KeXV4VnBZTkZCdDFlLUM1eE5nT2FqQUJON1dwNHRma2pWZ2txclBrSUItSDN6ajdEaTZqcWlUMUtHR1dzZW9JMk9xZnU2dXBUbHRnNVRfSmpGZk1ueEtVZEJoaENONFVTV0ItcTR2azQ4X202LU12MU5QbGtNLV9pd1IteEFpd2EtTDRUNGlUTEtZbWR1dHUyWmMxaHgyTV9UWmRCbUgtOVRhaFd6aHJyeDczbUJZa19PeGVxal9EVXlZVkJvQ3EybExtZXlNaDRNT2laNGdyNEh3T0NRdkhSUmpmN3Uyb0poZDl5d3JPeTJxUFlvdzh5MlpsMWlpbGFXbHFQam1nRGNqYnBFRDA4UC02VzQzRGs0aGE4Uko0Sl9GQ05kU1R1Vnl0dHRGY1JfN2g?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-03T10:55:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-04T00:08:48.105590+00:00",
+  "updated_at": "2026-12-04T00:08:48.105974+00:00",
+  "history": [
+    {
+      "at": "2026-12-04T00:08:48.105595+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

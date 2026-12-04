@@ -1,0 +1,31 @@
+{
+  "id": "20261204-google-launches-gemini-4-live-with-faster-voice-an",
+  "title": "Google launches Gemini 4 Live with faster voice and a broad app rollout - The Rundown AI",
+  "summary": "Google launches Gemini 4 Live with faster voice and a broad app rollout&nbsp;&nbsp;The Rundown AI",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEQ5eGo0YWhZcnNOb1NsR0l0cTJtU2VwcEl6TFFucDU5R3pzY1ZaSGE2NV8zY0hXRmZFcWR0UGhpVTFUbnljV3hVWjlWeWJZMEYxRk83WlJ1RHlkZF9DQnJNbzJXWGlHQjI5MXYyb2djUFc5ODF0X3hDVW45Tnc2Qw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-03T13:44:22+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-04T00:08:48.140480+00:00",
+  "updated_at": "2026-12-04T00:08:48.140836+00:00",
+  "history": [
+    {
+      "at": "2026-12-04T00:08:48.140485+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
