@@ -204,3 +204,17 @@ similar to recent reels and over-used categories are penalised, and the first
 picks are spread across categories so the same phone/laptop comparison does
 not repeat.  Research is discovery only: verify every picked topic with two
 independent sources before scripting.
+
+
+## Hook + title packaging check
+
+Idea adapted from Jakeschincariol/youtube-agent-skill (MIT, free, no API key):
+score the hook before building and lint title + thumbnail as one pairing.
+
+```bash
+python pipeline.py hook "Smart TV kharidne se pehle 3 galtiyan mat karo"
+python pipeline.py title-lint "Smart TV Kharidne Ki Galtiyan India" --thumb "3 Galtiyan"
+```
+
+Tech Shot keeps its own automation (research, build, SEO, publish); only the
+free packaging checks were adopted.  Scores are heuristics, not predictions.

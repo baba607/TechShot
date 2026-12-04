@@ -8,6 +8,8 @@
     python pipeline.py publish --id <reel-id> --platform instagram|facebook|youtube [--approve] [--dry-run]
     python pipeline.py seo <reel-id> [--save] [--no-ai]
     python pipeline.py research [--limit N] [--save]
+    python pipeline.py hook "<hook line>"
+    python pipeline.py title-lint "<title>" [--thumb "<thumbnail text>"]
     python pipeline.py watch [--urls watch/urls.yaml]
     python pipeline.py product <url>
     python pipeline.py ocr <image-or-pdf>
@@ -45,7 +47,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import config
 from src import library, news, notify, ocr as ocr_mod, product as product_mod
-from src import quality, research as research_mod, script as script_mod, seo
+from src import packaging, quality, research as research_mod, seo
+from src import script as script_mod
 from src import tools as tools_mod, verify
 from src import video as video_mod
 from src import voice as voice_mod
@@ -343,6 +346,24 @@ def cmd_research(args):
     return 0
 
 
+def cmd_hook(args):
+    result = packaging.score_hook(args.hook)
+    print(f"Hook score {result['score']}/100 ({result['verdict']}) {result['parts']}")
+    for fix in result["fixes"]:
+        print(f"- {fix}")
+    return 0 if result["score"] >= 50 else 1
+
+
+def cmd_title_lint(args):
+    result = packaging.lint_title(args.title, args.thumb or "")
+    if result["ok"]:
+        print("Title/thumbnail pairing ok")
+        return 0
+    for problem in result["problems"]:
+        print(f"- {problem}")
+    return 1
+
+
 def cmd_watch(args):
     return tools_mod.run_urlwatch(args.urls, args.cache, args.config)
 
@@ -487,6 +508,15 @@ def main(argv=None):
     p.add_argument("--save", action="store_true",
                    help="Save queue to research/queue.json")
     p.set_defaults(func=cmd_research)
+
+    p = sub.add_parser("hook", help="Score a reel hook line")
+    p.add_argument("hook")
+    p.set_defaults(func=cmd_hook)
+
+    p = sub.add_parser("title-lint", help="Lint title + thumbnail pairing")
+    p.add_argument("title")
+    p.add_argument("--thumb", default="")
+    p.set_defaults(func=cmd_title_lint)
 
     p = sub.add_parser("watch", help="Monitor pages with urlwatch")
     p.add_argument("--urls", default="watch/urls.yaml")
