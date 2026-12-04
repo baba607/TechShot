@@ -15,9 +15,9 @@
       "date": "2026-12-04"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-04T00:31:13.811188+00:00",
-  "updated_at": "2026-12-04T00:57:12.054313+00:00",
+  "updated_at": "2026-12-04T09:45:28.336050+00:00",
   "history": [
     {
       "at": "2026-12-04T00:31:13.811198+00:00",
@@ -54,7 +54,207 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI Build reel run #69 succeeded; audio checked 35.06s, narration hook -> Two Step -> Silence Unknown -> Groups -> tip -> CTA last, numbers as words, no long silence."
+    },
+    {
+      "at": "2026-12-04T09:45:28.336043+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18145831195613864",
+      "detail": "Published Reel, media id 18145831195613864"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1129148669882829",
+      "detail": "Published Facebook Reel, video id 1129148669882829"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "iuAeZlvc7nU",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/iuAeZlvc7nU"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "WhatsApp Privacy Settings India",
+      "related_keywords": [
+        "Step Verification PIN",
+        "Silence Unknown Callers",
+        "My Contacts",
+        "Two Step Verification",
+        "Apna PIN",
+        "Settings Privacy Groups",
+        "settings aaj hi",
+        "Settings Privacy Calls",
+        "WhatsApp hack",
+        "Two-Step Verification PIN",
+        "Settings Account",
+        "PIN kisi"
+      ],
+      "search_terms": [
+        "whatsapp privacy settings india",
+        "whatsapp privacy settings india price",
+        "step verification pin price",
+        "silence unknown callers price",
+        "my contacts price",
+        "two step verification price",
+        "apna pin price",
+        "step verification pin",
+        "silence unknown callers",
+        "my contacts",
+        "two step verification",
+        "apna pin"
+      ],
+      "entities": [
+        "Step Verification PIN",
+        "Silence Unknown Callers",
+        "My Contacts",
+        "Two Step Verification",
+        "Apna PIN"
+      ],
+      "key_points": [
+        "Pehla, Two Step Verification — Settings, Account me chhe digit ka PIN lagao, naya phone register karne par PIN lagega",
+        "Dusra, Silence Unknown Callers — Settings, Privacy, Calls me on karo, anjaan number ki call ring nahi karegi",
+        "Teesra, Groups setting — Privacy, Groups me My Contacts chuno, ajnabi group me nahi jod payenge",
+        "Apna PIN kisi se share mat karo"
+      ],
+      "content_terms": [
+        "setting",
+        "privacy",
+        "whatsapp",
+        "pin",
+        "group",
+        "hack",
+        "bachna",
+        "aaj",
+        "hi",
+        "call",
+        "verification",
+        "account",
+        "silence",
+        "unknown",
+        "caller",
+        "my",
+        "contact",
+        "kisi",
+        "share",
+        "two-step",
+        "rakho",
+        "two",
+        "step",
+        "digit",
+        "lagao",
+        "naya",
+        "phone",
+        "register",
+        "karne",
+        "lagega",
+        "anjaan",
+        "number",
+        "ring",
+        "karegi",
+        "chuno",
+        "ajnabi",
+        "jod",
+        "payenge",
+        "apna"
+      ],
+      "sources": [
+        "MixMinded",
+        "LaunchIdea"
+      ]
+    },
+    "main_keyword": "WhatsApp Privacy Settings India",
+    "related_keywords": [
+      "Step Verification PIN",
+      "Silence Unknown Callers",
+      "My Contacts",
+      "Two Step Verification",
+      "Apna PIN",
+      "Settings Privacy Groups",
+      "settings aaj hi",
+      "Settings Privacy Calls",
+      "WhatsApp hack",
+      "Two-Step Verification PIN",
+      "Settings Account",
+      "PIN kisi"
+    ],
+    "search_terms": [
+      "whatsapp privacy settings india",
+      "whatsapp privacy settings india price",
+      "step verification pin price",
+      "silence unknown callers price",
+      "my contacts price",
+      "two step verification price",
+      "apna pin price",
+      "step verification pin",
+      "silence unknown callers",
+      "my contacts",
+      "two step verification",
+      "apna pin"
+    ],
+    "youtube": {
+      "title": "WhatsApp Privacy Settings India | Step Verification PIN, Silence Unknown Callers, My Contacts",
+      "description": "WhatsApp Privacy Settings India: WhatsApp ki teen privacy settings: Two-Step Verification PIN (Settings, Account), Silence Unknown Callers (Settings, Privacy, Calls), Groups ko My Contacts par rakho (Settings, Privacy, Groups). PIN kisi se share mat karo.\nIs video me Step Verification PIN, Silence Unknown Callers, My Contacts, Two Step Verification, Apna PIN par detail hai.\nTopics: whatsapp privacy settings india, whatsapp privacy settings india price, step verification pin price, silence unknown callers price, my contacts price, two step verification price.\nSources: MixMinded, LaunchIdea.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#WhatsAppPrivacySettingsIndia #TwoStepVerificationPin #TwoStepVerification #SettingsPrivacyGroups",
+      "tags": [
+        "whatsapp privacy settings india",
+        "step verification pin",
+        "silence unknown callers",
+        "my contacts",
+        "two step verification",
+        "apna pin",
+        "settings privacy groups",
+        "settings aaj hi",
+        "settings privacy calls",
+        "whatsapp hack",
+        "two-step verification pin",
+        "settings account",
+        "pin kisi",
+        "whatsapp privacy settings india price",
+        "step verification pin price"
+      ],
+      "hashtags": [
+        "#WhatsAppPrivacySettingsIndia",
+        "#TwoStepVerificationPin",
+        "#TwoStepVerification",
+        "#SettingsPrivacyGroups"
+      ]
+    },
+    "instagram": {
+      "caption": "WhatsApp Privacy Settings India\n\nWhatsApp hack se bachna hai to ye teen settings aaj hi on karo!\n\n• Pehla, Two Step Verification — Settings, Account me chhe digit ka PIN lagao, naya phone register karne par PIN lagega\n\n• Dusra, Silence Unknown Callers — Settings, Privacy, Calls me on karo, anjaan number ki call ring nahi karegi\n\n• Teesra, Groups setting — Privacy, Groups me My Contacts chuno, ajnabi group me nahi jod payenge\n\nAapka pick kaunsa hai? Comment me batao.\n\n#WhatsAppPrivacySettingsIndia #TwoStepVerificationPin #MyContacts #TwoStepVerification #ApnaPin #SettingsPrivacyGroups #SettingsAajHi #SettingsPrivacyCalls #SettingsAccount #PinKisi",
+      "hashtags": [
+        "#WhatsAppPrivacySettingsIndia",
+        "#TwoStepVerificationPin",
+        "#MyContacts",
+        "#TwoStepVerification",
+        "#ApnaPin",
+        "#SettingsPrivacyGroups",
+        "#SettingsAajHi",
+        "#SettingsPrivacyCalls",
+        "#SettingsAccount",
+        "#PinKisi"
+      ]
+    },
+    "facebook": {
+      "description": "WhatsApp Privacy Settings India — WhatsApp ki teen privacy settings: Two-Step Verification PIN (Settings > Account), Silence Unknown Callers (Settings > Privacy > Calls), Groups ko My Contacts par rakho (Settings > Privacy > Groups). PIN kisi se share mat karo.\n\nDusra, Silence Unknown Callers — Settings, Privacy, Calls me on karo, anjaan number ki call ring nahi karegi Teesra, Groups setting — Privacy, Groups me My Contacts chuno, ajnabi group me nahi jod payenge\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#WhatsAppPrivacySettingsIndia #MyContacts #ApnaPin #TwoStepVerificationPin #TwoStepVerification",
+      "hashtags": [
+        "#WhatsAppPrivacySettingsIndia",
+        "#MyContacts",
+        "#ApnaPin",
+        "#TwoStepVerificationPin",
+        "#TwoStepVerification"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-04T09:43:43.585240+00:00"
+  }
 }
