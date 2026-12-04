@@ -27,7 +27,8 @@ sys.path.insert(0, str(REPO_ROOT))
 import config  # noqa: E402
 from src import captions, library, news, quality, script as script_mod, seo, verify  # noqa: E402
 from src import latin_fix, pron_fix, trim, voice as voice_mod  # noqa: E402
-from src import notify, product as product_mod, research as research_mod  # noqa: E402
+from src import notify, packaging, product as product_mod  # noqa: E402
+from src import research as research_mod  # noqa: E402
 from src import tools as tools_mod  # noqa: E402
 from src import video as video_mod  # noqa: E402
 from src.publish import facebook, instagram, youtube  # noqa: E402
@@ -1132,6 +1133,21 @@ class TestVarietyResearch(unittest.TestCase):
             self.assertLess(update_repeat, 2.0)
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
+
+
+class TestPackaging(unittest.TestCase):
+    def test_strong_hook_beats_weak(self):
+        strong = packaging.score_hook(
+            "Smart TV kharidne se pehle 3 galtiyan mat karo, paisa bachega")
+        weak = packaging.score_hook("New video about technology")
+        self.assertGreater(strong["score"], weak["score"])
+        self.assertIn(strong["verdict"], ("STRONG", "WORKABLE"))
+
+    def test_title_lint_catches_duplication(self):
+        result = packaging.lint_title(
+            "Best Smart TV Kharidne Ki Galtiyan India",
+            "Smart TV Kharidne Galtiyan")
+        self.assertFalse(result["ok"])
 
 if __name__ == "__main__":
     unittest.main()
