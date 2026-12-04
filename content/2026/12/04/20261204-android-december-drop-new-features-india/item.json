@@ -15,9 +15,9 @@
       "date": "2026-12-04"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-04T00:31:06.648834+00:00",
-  "updated_at": "2026-12-04T01:27:56.541558+00:00",
+  "updated_at": "2026-12-04T04:46:17.430723+00:00",
   "history": [
     {
       "at": "2026-12-04T00:31:06.648851+00:00",
@@ -54,7 +54,198 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI Build reel run #71 succeeded (scene 1 fixed to 2026); audio checked 36.05s, narration hook -> Tap to Share -> Gemini Auto -> Photos maker -> tip -> CTA last, numbers as words, no long silence."
+    },
+    {
+      "at": "2026-12-04T04:46:17.430718+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18375954619209020",
+      "detail": "Published Reel, media id 18375954619209020"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1746541326894707",
+      "detail": "Published Facebook Reel, video id 1746541326894707"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "uxwzAI7KVzk",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/uxwzAI7KVzk"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Android December Drop New Features India",
+      "related_keywords": [
+        "Google December Android Drop",
+        "Android Auto",
+        "Google Photos",
+        "December Android update",
+        "Har feature har phone",
+        "naye features aaye",
+        "Xiaomi Oppo Motorola phones",
+        "Photos video maker",
+        "phone paas laakar photo",
+        "email calendar voice",
+        "compatible phone paas laakar",
+        "video khud banega"
+      ],
+      "search_terms": [
+        "android december drop new features india",
+        "google december android drop",
+        "android auto",
+        "google photos",
+        "december android update",
+        "har feature har phone",
+        "naye features aaye",
+        "xiaomi oppo motorola phones",
+        "photos video maker"
+      ],
+      "entities": [
+        "Google December Android Drop",
+        "Android Auto",
+        "Google Photos"
+      ],
+      "key_points": [
+        "Pehla, Tap to Share — do compatible phone paas laakar photo, video, contact bhejo, ab kuch Xiaomi, Oppo, Motorola phone me bhi",
+        "Dusra, Android Auto me Gemini — bolkar email suno, important mail star karo, calendar badlo",
+        "Teesra, Google Photos video maker — clips chuno, template lagao, video khud banega",
+        "Dhyan rahe, har feature har phone me nahi milega"
+      ],
+      "content_terms": [
+        "android",
+        "feature",
+        "december",
+        "drop",
+        "phone",
+        "naye",
+        "har",
+        "google",
+        "aaye",
+        "photo",
+        "tap",
+        "share",
+        "xiaomi",
+        "oppo",
+        "motorola",
+        "auto",
+        "gemini",
+        "email",
+        "calendar",
+        "maker",
+        "voice",
+        "compatible",
+        "paas",
+        "laakar",
+        "contact",
+        "bhejo",
+        "bolkar",
+        "suno",
+        "important",
+        "mail",
+        "star",
+        "badlo",
+        "clip",
+        "chuno",
+        "template",
+        "lagao",
+        "khud",
+        "banega",
+        "dhyan",
+        "rahe"
+      ],
+      "sources": [
+        "Gadgets360",
+        "News18"
+      ]
+    },
+    "main_keyword": "Android December Drop New Features India",
+    "related_keywords": [
+      "Google December Android Drop",
+      "Android Auto",
+      "Google Photos",
+      "December Android update",
+      "Har feature har phone",
+      "naye features aaye",
+      "Xiaomi Oppo Motorola phones",
+      "Photos video maker",
+      "phone paas laakar photo",
+      "email calendar voice",
+      "compatible phone paas laakar",
+      "video khud banega"
+    ],
+    "search_terms": [
+      "android december drop new features india",
+      "google december android drop",
+      "android auto",
+      "google photos",
+      "december android update",
+      "har feature har phone",
+      "naye features aaye",
+      "xiaomi oppo motorola phones",
+      "photos video maker"
+    ],
+    "youtube": {
+      "title": "Android December Drop New Features India | Google December Android Drop, Android Auto, Google Photos",
+      "description": "Android December Drop New Features India: Google December Android Drop: saat naye features, teen kaam ke — Tap to Share ab kuch Xiaomi/Oppo/Motorola phones me bhi, Android Auto me Gemini se email/calendar voice se, Google Photos video maker. Har feature har phone me nahi milega.\nIs video me Google December Android Drop, Android Auto, Google Photos, December Android update, Har feature har phone par detail hai.\nTopics: android december drop new features india, google december android drop, android auto, google photos, december android update, har feature har phone.\nSources: Gadgets360, News18.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#AndroidDecemberDropNewFeaturesIndia #GoogleDecemberAndroidDrop #GooglePhotos #HarFeatureHarPhone",
+      "tags": [
+        "android december drop new features india",
+        "google december android drop",
+        "android auto",
+        "google photos",
+        "december android update",
+        "har feature har phone",
+        "naye features aaye",
+        "xiaomi oppo motorola phones",
+        "photos video maker",
+        "phone paas laakar photo",
+        "email calendar voice",
+        "compatible phone paas laakar",
+        "video khud banega"
+      ],
+      "hashtags": [
+        "#AndroidDecemberDropNewFeaturesIndia",
+        "#GoogleDecemberAndroidDrop",
+        "#GooglePhotos",
+        "#HarFeatureHarPhone"
+      ]
+    },
+    "instagram": {
+      "caption": "Android December Drop New Features India\n\nDecember Android update me saat naye features aaye hain, teen sabse kaam ke hain!\n\n• Pehla, Tap to Share — do compatible phone paas laakar photo, video, contact bhejo, ab kuch Xiaomi, Oppo, Motorola phone me bhi\n\n• Dusra, Android Auto me Gemini — bolkar email suno, important mail star karo, calendar badlo\n\n• Teesra, Google Photos video maker — clips chuno, template lagao, video khud banega\n\nAapka pick kaunsa hai? Comment me batao.\n\n#AndroidDecemberDropNewFeaturesIndia #GoogleDecemberAndroidDrop #AndroidAuto #GooglePhotos #DecemberAndroidUpdate #HarFeatureHarPhone #NayeFeaturesAaye #XiaomiOppoMotorolaPhones #PhotosVideoMaker #PhonePaasLaakarPhoto",
+      "hashtags": [
+        "#AndroidDecemberDropNewFeaturesIndia",
+        "#GoogleDecemberAndroidDrop",
+        "#AndroidAuto",
+        "#GooglePhotos",
+        "#DecemberAndroidUpdate",
+        "#HarFeatureHarPhone",
+        "#NayeFeaturesAaye",
+        "#XiaomiOppoMotorolaPhones",
+        "#PhotosVideoMaker",
+        "#PhonePaasLaakarPhoto"
+      ]
+    },
+    "facebook": {
+      "description": "Android December Drop New Features India — Google December Android Drop: saat naye features, teen kaam ke — Tap to Share ab kuch Xiaomi/Oppo/Motorola phones me bhi, Android Auto me Gemini se email/calendar voice se, Google Photos video maker. Har feature har phone me nahi milega.\n\nDusra, Android Auto me Gemini — bolkar email suno, important mail star karo, calendar badlo Teesra, Google Photos video maker — clips chuno, template lagao, video khud banega\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#AndroidDecemberDropNewFeaturesIndia #AndroidAuto #DecemberAndroidUpdate #GoogleDecemberAndroidDrop #GooglePhotos",
+      "hashtags": [
+        "#AndroidDecemberDropNewFeaturesIndia",
+        "#AndroidAuto",
+        "#DecemberAndroidUpdate",
+        "#GoogleDecemberAndroidDrop",
+        "#GooglePhotos"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-04T04:45:20.066658+00:00"
+  }
 }
