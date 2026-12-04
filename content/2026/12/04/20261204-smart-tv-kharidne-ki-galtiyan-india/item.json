@@ -15,9 +15,9 @@
       "date": "2026-12-04"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-04T00:31:17.985319+00:00",
-  "updated_at": "2026-12-04T01:27:56.554930+00:00",
+  "updated_at": "2026-12-04T14:44:09.044474+00:00",
   "history": [
     {
       "at": "2026-12-04T00:31:17.985336+00:00",
@@ -54,7 +54,200 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI Build reel run #72 succeeded (scene 1 fixed); audio checked 34.35s, narration hook -> size -> refresh rate -> HDMI ports -> tip -> CTA last, numbers as words, no long silence."
+    },
+    {
+      "at": "2026-12-04T14:44:09.044468+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "17886279048534185",
+      "detail": "Published Reel, media id 17886279048534185"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "2645377735884527",
+      "detail": "Published Facebook Reel, video id 2645377735884527"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "Tyb-n_fEk1M",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/Tyb-n_fEk1M"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Smart TV Kharidne Ki Galtiyan India",
+      "related_keywords": [
+        "native 60Hz kaafi",
+        "HDMI ports na dekhna",
+        "bada size dekhna",
+        "nakli effective refresh rate",
+        "Panel pehle",
+        "paisa dena",
+        "film cricket",
+        "badge baad",
+        "motion number panel",
+        "set top box",
+        "size chuno",
+        "Pehli galti"
+      ],
+      "search_terms": [
+        "smart tv kharidne ki galtiyan india",
+        "native 60hz kaafi",
+        "hdmi ports na dekhna",
+        "bada size dekhna",
+        "nakli effective refresh rate",
+        "panel pehle",
+        "paisa dena",
+        "film cricket",
+        "badge baad"
+      ],
+      "entities": [
+        "Smart TV kharidne se pehle",
+        "native 60Hz kaafi"
+      ],
+      "key_points": [
+        "Pehli galti, bada size dekhna — baithne ki doori se size chuno, showroom dekhkar nahi",
+        "Dusri galti, nakli refresh rate par paisa dena — box ka motion number panel nahi, film, cricket ke liye saath hertz kaafi hai",
+        "Teesri galti, ports na dekhna — set top box, soundbar, console ke liye kam se kam teen HDMI port dekho",
+        "Panel pehle, badge baad me"
+      ],
+      "content_terms": [
+        "smart",
+        "tv",
+        "kharidne",
+        "galtiyan",
+        "pehle",
+        "size",
+        "dekhna",
+        "port",
+        "panel",
+        "bada",
+        "doori",
+        "nakli",
+        "refresh",
+        "rate",
+        "paisa",
+        "dena",
+        "film",
+        "cricket",
+        "kaafi",
+        "hdmi",
+        "na",
+        "badge",
+        "baad",
+        "galti",
+        "hisaab",
+        "effective",
+        "native",
+        "60hz",
+        "box",
+        "pehli",
+        "baithne",
+        "chuno",
+        "showroom",
+        "dekhkar",
+        "dusri",
+        "motion",
+        "number",
+        "hertz",
+        "teesri",
+        "set",
+        "soundbar",
+        "console"
+      ],
+      "sources": [
+        "NeoBudha",
+        "TOQ"
+      ]
+    },
+    "main_keyword": "Smart TV Kharidne Ki Galtiyan India",
+    "related_keywords": [
+      "native 60Hz kaafi",
+      "HDMI ports na dekhna",
+      "bada size dekhna",
+      "nakli effective refresh rate",
+      "Panel pehle",
+      "paisa dena",
+      "film cricket",
+      "badge baad",
+      "motion number panel",
+      "set top box",
+      "size chuno",
+      "Pehli galti"
+    ],
+    "search_terms": [
+      "smart tv kharidne ki galtiyan india",
+      "native 60hz kaafi",
+      "hdmi ports na dekhna",
+      "bada size dekhna",
+      "nakli effective refresh rate",
+      "panel pehle",
+      "paisa dena",
+      "film cricket",
+      "badge baad"
+    ],
+    "youtube": {
+      "title": "Smart TV Kharidne Ki Galtiyan India | Smart TV kharidne se pehle, native 60Hz kaafi, HDMI ports na",
+      "description": "Smart TV Kharidne Ki Galtiyan India: Smart TV kharidne ki teen galtiyan: sirf bada size dekhna (doori ke hisaab se size), nakli/effective refresh rate par paisa dena (film/cricket ke liye native 60Hz kaafi), HDMI ports na dekhna (kam se kam teen). Panel pehle, badge baad me.\nIs video me native 60Hz kaafi, HDMI ports na dekhna, bada size dekhna, nakli effective refresh rate, Panel pehle par detail hai.\nTopics: smart tv kharidne ki galtiyan india, native 60hz kaafi, hdmi ports na dekhna, bada size dekhna, nakli effective refresh rate, panel pehle.\nSources: NeoBudha, TOQ.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#SmartTVKharidneGaltiyanIndia #SmartTVKharidnePehle #HdmiPortsNaDekhna #NakliEffectiveRefreshRate",
+      "tags": [
+        "smart tv kharidne ki galtiyan india",
+        "native 60hz kaafi",
+        "hdmi ports na dekhna",
+        "bada size dekhna",
+        "nakli effective refresh rate",
+        "panel pehle",
+        "paisa dena",
+        "film cricket",
+        "badge baad",
+        "motion number panel",
+        "set top box",
+        "size chuno",
+        "pehli galti",
+        "smart tv kharidne se pehle"
+      ],
+      "hashtags": [
+        "#SmartTVKharidneGaltiyanIndia",
+        "#SmartTVKharidnePehle",
+        "#HdmiPortsNaDekhna",
+        "#NakliEffectiveRefreshRate"
+      ]
+    },
+    "instagram": {
+      "caption": "Smart TV Kharidne Ki Galtiyan India\n\nSmart TV kharidne se pehle ye teen galtiyan mat karna!\n\n• Pehli galti, bada size dekhna — baithne ki doori se size chuno, showroom dekhkar nahi\n\n• Dusri galti, nakli refresh rate par paisa dena — box ka motion number panel nahi, film, cricket ke liye saath hertz kaafi hai\n\n• Teesri galti, ports na dekhna — set top box, soundbar, console ke liye kam se kam teen HDMI port dekho\n\nAapka pick kaunsa hai? Comment me batao.\n\n#SmartTVKharidneGaltiyanIndia #SmartTVKharidnePehle #Native60hzKaafi #HdmiPortsNaDekhna #BadaSizeDekhna #NakliEffectiveRefreshRate #PanelPehle #PaisaDena #FilmCricket #BadgeBaad",
+      "hashtags": [
+        "#SmartTVKharidneGaltiyanIndia",
+        "#SmartTVKharidnePehle",
+        "#Native60hzKaafi",
+        "#HdmiPortsNaDekhna",
+        "#BadaSizeDekhna",
+        "#NakliEffectiveRefreshRate",
+        "#PanelPehle",
+        "#PaisaDena",
+        "#FilmCricket",
+        "#BadgeBaad"
+      ]
+    },
+    "facebook": {
+      "description": "Smart TV Kharidne Ki Galtiyan India — Smart TV kharidne ki teen galtiyan: sirf bada size dekhna (doori ke hisaab se size), nakli/effective refresh rate par paisa dena (film/cricket ke liye native 60Hz kaafi), HDMI ports na dekhna (kam se kam teen). Panel pehle, badge baad me.\n\nDusri galti, nakli refresh rate par paisa dena — box ka motion number panel nahi, film, cricket ke liye saath hertz kaafi hai Teesri galti, ports na dekhna — set top box, soundbar, console ke liye kam se kam teen HDMI port dekho\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#SmartTVKharidneGaltiyanIndia #Native60hzKaafi #BadaSizeDekhna #SmartTVKharidnePehle #HdmiPortsNaDekhna",
+      "hashtags": [
+        "#SmartTVKharidneGaltiyanIndia",
+        "#Native60hzKaafi",
+        "#BadaSizeDekhna",
+        "#SmartTVKharidnePehle",
+        "#HdmiPortsNaDekhna"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-04T14:43:09.469436+00:00"
+  }
 }
