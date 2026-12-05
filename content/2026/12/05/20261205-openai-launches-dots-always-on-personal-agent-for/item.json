@@ -1,0 +1,31 @@
+{
+  "id": "20261205-openai-launches-dots-always-on-personal-agent-for",
+  "title": "OpenAI launches Dots always-on personal agent for ChatGPT Plus subscribers - TechGig",
+  "summary": "OpenAI launches Dots always-on personal agent for ChatGPT Plus subscribers&nbsp;&nbsp;TechGig",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd0kyT1h0Z2VER0FDaGRfdExNRTFtN2FFaVpKQTZ4WGRVNW4zbk95WW5YT0FyZHh4QnRYazdQbnREOEhMV0RybHVLRXdSQ3gycUhzcFJUYldERFBBUENoOEtZMEdFWUNoWjdVcDduT1ltd2NKaVN5N0Zod0N2UHdHZ1pteUFFTGJTdkZ2a3RKeS0yX3lTd3Y4VEJfek5KcmhMWHBTSTFTaUJqUFlLS0VrLVN30gG3AUFVX3lxTE5FYWlXWTd5YUQ4LWE0ZURMMEpGaFZMQm8tLWVUWmNCWDB4N2dGUDV3bzhCdGhrTFotNkp3bEt0M2ZNMk4xbFFUTTgxX2FyeDF1WFpsOXZCZzZvVVdlbXAtUS1IUnQtTDN5bWcyM2N1Y1I0Z2h5VEFlUVNGUlVCYXdJWnlCanV3clpWVVZ3MDdGOVVUbldZcWtjNDMxV2RyY2s2bGZ4V3U5RThtWVpVdFQ2dmlsak9GYw?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-03T23:15:46+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-05T23:07:27.582881+00:00",
+  "updated_at": "2026-12-05T23:07:27.583127+00:00",
+  "history": [
+    {
+      "at": "2026-12-05T23:07:27.582884+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

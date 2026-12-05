@@ -1,0 +1,31 @@
+{
+  "id": "20261205-openai-brings-its-dots-personal-ai-agents-to-chatg",
+  "title": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide - Analytics India Magazine",
+  "summary": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVNkRVplYTZyQTRyRW1ySUx3TVFuaGlkX1BxUUZIMVBLbFRxaGsycW0wUWlZbHlibS1SS3ltNnc2N1A3WDE2UFc4ekt2QmtzRVVXWlg4di05Z0loNW5TcVRRN2lVUDJQRjdyTzJsUllZdDV4MUo5ME5qOUwwcjNLZXFOQkVKblNSQnYxRmxRUlY2NnRQRlMwalM0NTBSa0lVLWlfWDRxa2tWTVpKNVJFNg?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-03T05:28:51+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-05T23:07:27.573336+00:00",
+  "updated_at": "2026-12-05T23:07:27.573588+00:00",
+  "history": [
+    {
+      "at": "2026-12-05T23:07:27.573339+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
