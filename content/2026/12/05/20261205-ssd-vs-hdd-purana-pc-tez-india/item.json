@@ -15,9 +15,9 @@
       "date": "2026-12-05"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-05T00:29:06.877966+00:00",
-  "updated_at": "2026-12-05T01:47:13.277181+00:00",
+  "updated_at": "2026-12-05T14:25:47.943770+00:00",
   "history": [
     {
       "at": "2026-12-05T00:29:06.877971+00:00",
@@ -54,7 +54,210 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI Build reel run #81 succeeded; audio checked 34.60s, narration hook -> HDD -> SSD -> laptop tez -> processor tip -> CTA last, numbers as words, no long silence."
+    },
+    {
+      "at": "2026-12-05T14:25:47.943763+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: instagram"
     }
   ],
-  "publish": {}
+  "publish": {
+    "instagram": {
+      "ok": false,
+      "platform": "instagram",
+      "detail": "Container create failed (400): {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841474391591717' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethod"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1210200824870308",
+      "detail": "Published Facebook Reel, video id 1210200824870308"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "875i6f7Pctw",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/875i6f7Pctw"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "SSD Vs HDD Purana PC Tez India",
+      "related_keywords": [
+        "purana laptop slow",
+        "purane PC laptop",
+        "pehle 1 upgrade",
+        "SSD lagane",
+        "app khulna tez",
+        "Naya lene",
+        "pehle apna laptop check",
+        "koi moving part",
+        "mechanical arm data dhoondhta",
+        "ghoomti disk",
+        "flash chip",
+        "lekin processor"
+      ],
+      "search_terms": [
+        "ssd vs hdd purana pc tez india",
+        "aapka purana laptop slow hai",
+        "ssd vs hdd purana kaise karein",
+        "ssd vs hdd purana fix",
+        "purana laptop slow",
+        "purane pc laptop",
+        "pehle 1 upgrade",
+        "ssd lagane",
+        "app khulna tez",
+        "naya lene",
+        "pehle apna laptop check",
+        "koi moving part"
+      ],
+      "entities": [
+        "purane PC laptop me SSD",
+        "PC laptop me SSD lagane",
+        "pehle 1 upgrade se tez",
+        "lene se pehle 1 upgrade",
+        "SSD me flash chip",
+        "SSD lagane se boot",
+        "bhaari kaam SSD"
+      ],
+      "key_points": [
+        "HDD ke andar ghoomti disk aur mechanical arm data dhoondhta hai, isliye wait lagta hai",
+        "SSD me flash chip hoti hai, koi moving part nahi, data turant milta hai",
+        "Isse laptop jaldi on hoga aur app bhi tez khulenge",
+        "Lekin bhaari processor wala kaam sirf SSD se tez nahi hoga, pehle apna laptop check karo"
+      ],
+      "content_terms": [
+        "tez",
+        "ssd",
+        "purana",
+        "hdd",
+        "pc",
+        "vs",
+        "laptop",
+        "pehle",
+        "slow",
+        "naya",
+        "lene",
+        "upgrade",
+        "sach",
+        "ghoomti",
+        "disk",
+        "mechanical",
+        "arm",
+        "flash",
+        "chip",
+        "koi",
+        "moving",
+        "app",
+        "lekin",
+        "processor",
+        "bhaari",
+        "purane",
+        "lagane",
+        "boot",
+        "khulna",
+        "data",
+        "dhoondhta",
+        "isliye",
+        "wait",
+        "lagta",
+        "turant",
+        "milta",
+        "isse",
+        "jaldi",
+        "khulenge",
+        "apna",
+        "check"
+      ],
+      "sources": [
+        "GeekzUP",
+        "Lumicode"
+      ]
+    },
+    "main_keyword": "SSD Vs HDD Purana PC Tez India",
+    "related_keywords": [
+      "purana laptop slow",
+      "purane PC laptop",
+      "pehle 1 upgrade",
+      "SSD lagane",
+      "app khulna tez",
+      "Naya lene",
+      "pehle apna laptop check",
+      "koi moving part",
+      "mechanical arm data dhoondhta",
+      "ghoomti disk",
+      "flash chip",
+      "lekin processor"
+    ],
+    "search_terms": [
+      "ssd vs hdd purana pc tez india",
+      "aapka purana laptop slow hai",
+      "ssd vs hdd purana kaise karein",
+      "ssd vs hdd purana fix",
+      "purana laptop slow",
+      "purane pc laptop",
+      "pehle 1 upgrade",
+      "ssd lagane",
+      "app khulna tez",
+      "naya lene",
+      "pehle apna laptop check",
+      "koi moving part"
+    ],
+    "youtube": {
+      "title": "SSD Vs HDD Purana PC Tez India | purane PC laptop me SSD, PC laptop me SSD lagane, pehle 1 upgrade",
+      "description": "SSD Vs HDD Purana PC Tez India: HDD me ghoomti disk aur mechanical arm hota hai, SSD me flash chip aur koi moving part nahi; purane PC/laptop me SSD lagane se boot aur app khulna tez hota hai, lekin processor wala bhaari kaam SSD se tez nahi hoga.\nIs video me purana laptop slow, purane PC laptop, pehle 1 upgrade, SSD lagane, app khulna tez par detail hai.\nTopics: ssd vs hdd purana pc tez india, aapka purana laptop slow hai, ssd vs hdd purana kaise karein, ssd vs hdd purana fix, purana laptop slow, purane pc laptop.\nSources: GeekzUP, Lumicode.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#SSDVsHddPuranaPCTezIndia #PuranePCLaptopSSD #Pehle1UpgradeTez #SSDFlashChip",
+      "tags": [
+        "ssd vs hdd purana pc tez india",
+        "purana laptop slow",
+        "purane pc laptop",
+        "pehle 1 upgrade",
+        "ssd lagane",
+        "app khulna tez",
+        "naya lene",
+        "pehle apna laptop check",
+        "koi moving part",
+        "mechanical arm data dhoondhta",
+        "ghoomti disk",
+        "flash chip",
+        "lekin processor",
+        "aapka purana laptop slow hai",
+        "ssd vs hdd purana kaise karein"
+      ],
+      "hashtags": [
+        "#SSDVsHddPuranaPCTezIndia",
+        "#PuranePCLaptopSSD",
+        "#Pehle1UpgradeTez",
+        "#SSDFlashChip"
+      ]
+    },
+    "instagram": {
+      "caption": "SSD Vs HDD Purana PC Tez India\n\nAapka purana laptop slow hai? Naya lene se pehle 1 upgrade se tez karo, sach ye hai!\n\n• HDD ke andar ghoomti disk aur mechanical arm data dhoondhta hai, isliye wait lagta hai\n\n• SSD me flash chip hoti hai, koi moving part nahi, data turant milta hai\n\n• Isse laptop jaldi on hoga aur app bhi tez khulenge\n\nAapka pick kaunsa hai? Comment me batao.\n\n#SSDVsHddPuranaPCTezIndia #PuranePCLaptopSSD #PCLaptopSSDLagane #Pehle1UpgradeTez #LenePehle1Upgrade #SSDFlashChip #SSDLaganeBoot #BhaariSSD #PuranaLaptopSlow #AppKhulnaTez",
+      "hashtags": [
+        "#SSDVsHddPuranaPCTezIndia",
+        "#PuranePCLaptopSSD",
+        "#PCLaptopSSDLagane",
+        "#Pehle1UpgradeTez",
+        "#LenePehle1Upgrade",
+        "#SSDFlashChip",
+        "#SSDLaganeBoot",
+        "#BhaariSSD",
+        "#PuranaLaptopSlow",
+        "#AppKhulnaTez"
+      ]
+    },
+    "facebook": {
+      "description": "SSD Vs HDD Purana PC Tez India — HDD me ghoomti disk aur mechanical arm hota hai, SSD me flash chip aur koi moving part nahi; purane PC/laptop me SSD lagane se boot aur app khulna tez hota hai, lekin processor wala bhaari kaam SSD se tez nahi hoga.\n\nSSD me flash chip hoti hai, koi moving part nahi, data turant milta hai Isse laptop jaldi on hoga aur app bhi tez khulenge\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#SSDVsHddPuranaPCTezIndia #PCLaptopSSDLagane #LenePehle1Upgrade #PuranePCLaptopSSD #Pehle1UpgradeTez",
+      "hashtags": [
+        "#SSDVsHddPuranaPCTezIndia",
+        "#PCLaptopSSDLagane",
+        "#LenePehle1Upgrade",
+        "#PuranePCLaptopSSD",
+        "#Pehle1UpgradeTez"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-05T14:25:35.027684+00:00"
+  }
 }
