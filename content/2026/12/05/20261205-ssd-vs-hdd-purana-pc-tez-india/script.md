@@ -10,7 +10,7 @@ Aapka purana laptop slow hai? Naya lene se pehle 1 upgrade se tez karo, sach ye 
 ## VOICEOVER SCRIPT (Roman Hindi)
 Aapka purana laptop slow hai? Naya lene se pehle ek upgrade se tez karo, sach ye hai! HDD ke andar ghoomti disk aur mechanical arm data dhoondhta hai, isliye wait lagta hai. SSD me flash chip hoti hai, koi moving part nahi, data turant milta hai. Isse laptop jaldi on hoga aur app bhi tez khulenge. Lekin bhaari processor wala kaam sirf SSD se tez nahi hoga, pehle apna laptop check karo. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
 
-## VOICEOVER SCRIPT (Devanagari — TTS input)
+## VOICEOVER SCRIPT (Devanagari)
 आपका पुराना लैपटॉप स्लो है? नया लेने से पहले एक अपग्रेड से तेज़ करो, सच ये है! एचडीडी के अंदर घूमती डिस्क और मैकेनिकल आर्म डेटा ढूंढता है, इसलिए वेट लगता है। एसएसडी में फ्लैश चिप होती है, कोई मूविंग पार्ट नहीं, डेटा तुरंत मिलता है। इससे लैपटॉप जल्दी ऑन होगा और ऐप भी तेज़ खुलेंगे। लेकिन भारी प्रोसेसर वाला काम सिर्फ एसएसडी से तेज़ नहीं होगा, पहले अपना लैपटॉप चेक करो। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
 
 ## SCENE BREAKDOWN
