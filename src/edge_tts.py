@@ -42,6 +42,14 @@ def main():
         print("edge_tts: empty input text", file=sys.stderr)
         return 2
 
+    # This runner file is itself named edge_tts.py and Python puts its
+    # directory (src/) first on sys.path, so a plain `import edge_tts`
+    # imports THIS file instead of the installed edge-tts package
+    # (no Communicate attribute — build runs #76-78, 2026-12-05).
+    # Drop the script directory from sys.path before importing.
+    _here = str(Path(__file__).resolve().parent)
+    sys.path = [q for q in sys.path
+                if q and str(Path(q).resolve()) != _here]
     try:
         import edge_tts
     except ImportError:
