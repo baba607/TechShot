@@ -15,9 +15,9 @@
       "date": "2026-12-05"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-05T00:29:06.875778+00:00",
-  "updated_at": "2026-12-05T01:47:13.275543+00:00",
+  "updated_at": "2026-12-05T04:32:58.077825+00:00",
   "history": [
     {
       "at": "2026-12-05T00:29:06.875794+00:00",
@@ -54,7 +54,206 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI Build reel run #79 succeeded; audio checked 34.63s, narration hook -> password manager -> master password -> nakli site -> tip -> CTA last, numbers as words, no long silence."
+    },
+    {
+      "at": "2026-12-05T04:32:58.077818+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: instagram, facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "instagram": {
+      "ok": true,
+      "platform": "instagram",
+      "media_id": "18216258256368942",
+      "detail": "Published Reel, media id 18216258256368942"
+    },
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1902382710922728",
+      "detail": "Published Facebook Reel, video id 1902382710922728"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "U2xkt768C-k",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/U2xkt768C-k"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Password Manager Kyu Zaruri Hai India",
+      "related_keywords": [
+        "account 1 password",
+        "password manager har",
+        "master password yaad rakhna",
+        "alag lamba password banakar",
+        "lamba password banakar encrypted",
+        "password banakar encrypted vault",
+        "manager har account",
+        "majboot master password yaad",
+        "hi password",
+        "lamba password banata",
+        "jagah reuse karne",
+        "tijori jaise encrypted vault"
+      ],
+      "search_terms": [
+        "password manager kyu zaruri hai india",
+        "account 1 password",
+        "password manager har",
+        "master password yaad rakhna",
+        "alag lamba password banakar",
+        "lamba password banakar encrypted",
+        "password banakar encrypted vault",
+        "manager har account",
+        "majboot master password yaad"
+      ],
+      "entities": [
+        "account 1 password se safe"
+      ],
+      "key_points": [
+        "Password manager har account ke liye alag, lamba password banata hai aur use band tijori jaise encrypted vault me rakhta hai",
+        "Aapko sirf ek majboot master password yaad rakhna hai, baaki login woh khud bhar deta hai",
+        "Nakli website par autofill nahi hoga, isse phishing pakadne me madad milti hai",
+        "Master password par doosra suraksha step bhi on rakho"
+      ],
+      "content_terms": [
+        "password",
+        "manager",
+        "kyu",
+        "zaruri",
+        "account",
+        "phone",
+        "safe",
+        "galti",
+        "master",
+        "har",
+        "alag",
+        "lamba",
+        "encrypted",
+        "vault",
+        "rakhta",
+        "yaad",
+        "rakhna",
+        "nakli",
+        "autofill",
+        "hi",
+        "jagah",
+        "reuse",
+        "karne",
+        "risk",
+        "banakar",
+        "site",
+        "banata",
+        "use",
+        "band",
+        "tijori",
+        "jaise",
+        "aapko",
+        "majboot",
+        "baaki",
+        "login",
+        "woh",
+        "khud",
+        "bhar",
+        "deta",
+        "website",
+        "isse",
+        "phishing",
+        "pakadne",
+        "madad",
+        "milti",
+        "doosra",
+        "suraksha",
+        "step",
+        "rakho"
+      ],
+      "sources": [
+        "Nashville.gov",
+        "HoperUp"
+      ]
+    },
+    "main_keyword": "Password Manager Kyu Zaruri Hai India",
+    "related_keywords": [
+      "account 1 password",
+      "password manager har",
+      "master password yaad rakhna",
+      "alag lamba password banakar",
+      "lamba password banakar encrypted",
+      "password banakar encrypted vault",
+      "manager har account",
+      "majboot master password yaad",
+      "hi password",
+      "lamba password banata",
+      "jagah reuse karne",
+      "tijori jaise encrypted vault"
+    ],
+    "search_terms": [
+      "password manager kyu zaruri hai india",
+      "account 1 password",
+      "password manager har",
+      "master password yaad rakhna",
+      "alag lamba password banakar",
+      "lamba password banakar encrypted",
+      "password banakar encrypted vault",
+      "manager har account",
+      "majboot master password yaad"
+    ],
+    "youtube": {
+      "title": "Password Manager Kyu Zaruri Hai India | account 1 password se safe, account 1 password, password",
+      "description": "Password Manager Kyu Zaruri Hai India: Ek hi password sab jagah reuse karne ka risk, password manager har account ke liye alag lamba password banakar encrypted vault me rakhta hai, sirf ek master password yaad rakhna hai, nakli site par autofill nahi hota.\nIs video me account 1 password, password manager har, master password yaad rakhna, alag lamba password banakar, lamba password banakar encrypted par detail hai.\nTopics: password manager kyu zaruri hai india, account 1 password, password manager har, master password yaad rakhna, alag lamba password banakar, lamba password banakar encrypted.\nSources: Nashville.gov, HoperUp.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#PasswordManagerKyuZaruriIndia #Account1PasswordSafe #MasterPasswordYaadRakhna #LambaPasswordBanakarEncrypted",
+      "tags": [
+        "password manager kyu zaruri hai india",
+        "account 1 password",
+        "password manager har",
+        "master password yaad rakhna",
+        "alag lamba password banakar",
+        "lamba password banakar encrypted",
+        "password banakar encrypted vault",
+        "manager har account",
+        "majboot master password yaad",
+        "hi password",
+        "lamba password banata",
+        "jagah reuse karne",
+        "tijori jaise encrypted vault",
+        "account 1 password se safe"
+      ],
+      "hashtags": [
+        "#PasswordManagerKyuZaruriIndia",
+        "#Account1PasswordSafe",
+        "#MasterPasswordYaadRakhna",
+        "#LambaPasswordBanakarEncrypted"
+      ]
+    },
+    "instagram": {
+      "caption": "Password Manager Kyu Zaruri Hai India\n\nAapke phone ke sab account 1 password se safe nahi, ye galti mat karo!\n\n• Password manager har account ke liye alag, lamba password banata hai aur use band tijori jaise encrypted vault me rakhta hai\n\n• Aapko sirf ek majboot master password yaad rakhna hai, baaki login woh khud bhar deta hai\n\n• Nakli website par autofill nahi hoga, isse phishing pakadne me madad milti hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#PasswordManagerKyuZaruriIndia #Account1PasswordSafe #PasswordManagerHar #MasterPasswordYaadRakhna #AlagLambaPasswordBanakar #LambaPasswordBanakarEncrypted #PasswordBanakarEncryptedVault #ManagerHarAccount #MajbootMasterPasswordYaad #HiPassword",
+      "hashtags": [
+        "#PasswordManagerKyuZaruriIndia",
+        "#Account1PasswordSafe",
+        "#PasswordManagerHar",
+        "#MasterPasswordYaadRakhna",
+        "#AlagLambaPasswordBanakar",
+        "#LambaPasswordBanakarEncrypted",
+        "#PasswordBanakarEncryptedVault",
+        "#ManagerHarAccount",
+        "#MajbootMasterPasswordYaad",
+        "#HiPassword"
+      ]
+    },
+    "facebook": {
+      "description": "Password Manager Kyu Zaruri Hai India — Ek hi password sab jagah reuse karne ka risk, password manager har account ke liye alag lamba password banakar encrypted vault me rakhta hai, sirf ek master password yaad rakhna hai, nakli site par autofill nahi hota.\n\nAapko sirf ek majboot master password yaad rakhna hai, baaki login woh khud bhar deta hai Nakli website par autofill nahi hoga, isse phishing pakadne me madad milti hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#PasswordManagerKyuZaruriIndia #PasswordManagerHar #AlagLambaPasswordBanakar #Account1PasswordSafe #MasterPasswordYaadRakhna",
+      "hashtags": [
+        "#PasswordManagerKyuZaruriIndia",
+        "#PasswordManagerHar",
+        "#AlagLambaPasswordBanakar",
+        "#Account1PasswordSafe",
+        "#MasterPasswordYaadRakhna"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-05T04:31:39.357822+00:00"
+  }
 }
