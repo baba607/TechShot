@@ -10,7 +10,7 @@ Aapke phone ke sab account 1 password se safe nahi, ye galti mat karo!
 ## VOICEOVER SCRIPT (Roman Hindi)
 Aapke phone ke sab account ek password se safe nahi, ye galti mat karo! Password manager har account ke liye alag, lamba password banata hai aur use band tijori jaise encrypted vault me rakhta hai. Aapko sirf ek majboot master password yaad rakhna hai, baaki login woh khud bhar deta hai. Nakli website par autofill nahi hoga, isse phishing pakadne me madad milti hai. Master password par doosra suraksha step bhi on rakho. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
 
-## VOICEOVER SCRIPT (Devanagari — TTS input)
+## VOICEOVER SCRIPT (Devanagari)
 आपके फोन के सब अकाउंट एक पासवर्ड से सेफ नहीं, ये गलती मत करो! पासवर्ड मैनेजर हर अकाउंट के लिए अलग, लंबा पासवर्ड बनाता है और उसे बंद तिजोरी जैसे एन्क्रिप्टेड वॉल्ट में रखता है। आपको सिर्फ एक मजबूत मास्टर पासवर्ड याद रखना है, बाकी लॉगिन वो खुद भर देता है। नकली वेबसाइट पर ऑटोफिल नहीं होगा, इससे फिशिंग पकड़ने में मदद मिलती है। मास्टर पासवर्ड पर दूसरा सुरक्षा स्टेप भी ऑन रखो। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
 
 ## SCENE BREAKDOWN
