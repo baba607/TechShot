@@ -10,7 +10,7 @@ Phone earbuds ANC sach me kaam karta hai? 2 shor kam, awaaz nahi, aap jaano!
 ## VOICEOVER SCRIPT (Roman Hindi)
 Phone earbuds ANC sach me kaam karta hai? Do shor kam, awaaz nahi, aap jaano! Earbuds ke microphone bahar ka shor sunte hain, chip uski ulti sound wave banati hai, dono takra kar shor kam ho jata hai. Bus, train aur fan jaisa lagatar shor achha kam hota hai. Lekin paas wale insaan ki awaaz aur achanak horn poora band nahi hoga. Sahi ear tip fit bhi zaruri hai, warna ANC kamzor lagega. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
 
-## VOICEOVER SCRIPT (Devanagari — TTS input)
+## VOICEOVER SCRIPT (Devanagari)
 फोन ईयरबड्स एएनसी सच में काम करता है? दो शोर कम, आवाज़ नहीं, आप जानो! ईयरबड्स के माइक्रोफोन बाहर का शोर सुनते हैं, चिप उसकी उलटी साउंड वेव बनाती है, दोनों टकरा कर शोर कम हो जाता है। बस, ट्रेन और फैन जैसा लगातार शोर अच्छा कम होता है। लेकिन पास वाले इंसान की आवाज़ और अचानक हॉर्न पूरा बंद नहीं होगा। सही ईयर टिप फिट भी ज़रूरी है, वरना एएनसी कमज़ोर लगेगा। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
 
 ## SCENE BREAKDOWN
