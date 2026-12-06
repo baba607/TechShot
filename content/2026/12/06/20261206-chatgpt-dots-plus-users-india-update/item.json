@@ -15,9 +15,9 @@
       "date": "2026-12-03"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-06T00:30:00.561575+00:00",
-  "updated_at": "2026-12-06T00:54:25.038435+00:00",
+  "updated_at": "2026-12-06T04:32:04.378644+00:00",
   "history": [
     {
       "at": "2026-12-06T00:30:00.561592+00:00",
@@ -54,7 +54,193 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Build success + audio check pass 2026-12-06"
+    },
+    {
+      "at": "2026-12-06T04:32:04.378637+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1936123467738778",
+      "detail": "Published Facebook Reel, video id 1936123467738778"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "0RlTjWQeTlc",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/0RlTjWQeTlc"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "ChatGPT Dots Plus Users India Update",
+      "related_keywords": [
+        "agents ChatGPT Plus users",
+        "AI agents ChatGPT Plus",
+        "Dots always-on AI agents",
+        "always-on AI agents ChatGPT",
+        "apne always-on Dots agents",
+        "paid Plus feature",
+        "Dot apne virtual computer",
+        "ChatGPT Plus subscribers",
+        "ne apne always-on Dots",
+        "OpenAI ne apne always-on",
+        "duniya bhar",
+        "ongoing tasks"
+      ],
+      "search_terms": [
+        "chatgpt dots plus users india update",
+        "chatgpt dots plus users india update price in india",
+        "ai agents chatgpt plus users price",
+        "dots always-on ai agents chatgpt price",
+        "always-on ai agents chatgpt plus price",
+        "openai ke dots always-on ai price",
+        "agents chatgpt plus users",
+        "ai agents chatgpt plus",
+        "dots always-on ai agents",
+        "always-on ai agents chatgpt",
+        "apne always-on dots agents",
+        "paid plus feature"
+      ],
+      "entities": [
+        "AI agents ChatGPT Plus users",
+        "Dots always-on AI agents ChatGPT",
+        "always-on AI agents ChatGPT Plus",
+        "OpenAI ke Dots always-on AI"
+      ],
+      "key_points": [
+        "OpenAI ne apne always-on Dots agents ko ChatGPT Plus subscribers ke liye duniya bhar me expand kiya hai",
+        "Dot apne virtual computer se ongoing tasks par kaam kar sakta hai, email aur meetings me bhi madad kar sakta hai",
+        "Lekin dhyan rahe, ye paid Plus feature hai, sabke liye free nahi hai"
+      ],
+      "content_terms": [
+        "plus",
+        "chatgpt",
+        "dots",
+        "user",
+        "agent",
+        "karega",
+        "jaano",
+        "apne",
+        "sakta",
+        "openai",
+        "always-on",
+        "duniya",
+        "bhar",
+        "expand",
+        "dot",
+        "virtual",
+        "computer",
+        "ongoing",
+        "task",
+        "email",
+        "meeting",
+        "madad",
+        "lekin",
+        "paid",
+        "feature",
+        "ai",
+        "hue",
+        "ne",
+        "subscriber",
+        "kiya",
+        "dhyan",
+        "rahe",
+        "sabke"
+      ],
+      "sources": [
+        "TechCrunch",
+        "Gadgets360"
+      ]
+    },
+    "main_keyword": "ChatGPT Dots Plus Users India Update",
+    "related_keywords": [
+      "agents ChatGPT Plus users",
+      "AI agents ChatGPT Plus",
+      "Dots always-on AI agents",
+      "always-on AI agents ChatGPT",
+      "apne always-on Dots agents",
+      "paid Plus feature",
+      "Dot apne virtual computer",
+      "ChatGPT Plus subscribers",
+      "ne apne always-on Dots",
+      "OpenAI ne apne always-on",
+      "duniya bhar",
+      "ongoing tasks"
+    ],
+    "search_terms": [
+      "chatgpt dots plus users india update",
+      "chatgpt dots plus users india update price in india",
+      "ai agents chatgpt plus users price",
+      "dots always-on ai agents chatgpt price",
+      "always-on ai agents chatgpt plus price",
+      "openai ke dots always-on ai price",
+      "agents chatgpt plus users",
+      "ai agents chatgpt plus",
+      "dots always-on ai agents",
+      "always-on ai agents chatgpt",
+      "apne always-on dots agents",
+      "paid plus feature"
+    ],
+    "youtube": {
+      "title": "ChatGPT Dots Plus Users India Update | AI agents ChatGPT Plus users, Dots always-on AI agents",
+      "description": "ChatGPT Dots Plus Users India Update: OpenAI ke Dots always-on AI agents ChatGPT Plus users ke liye duniya bhar me expand hue; Dot apne virtual computer se ongoing tasks, email aur meetings me madad kar sakta hai, lekin ye paid Plus feature hai, free nahi.\nIs video me agents ChatGPT Plus users, AI agents ChatGPT Plus, Dots always-on AI agents, always-on AI agents ChatGPT, apne always-on Dots agents par detail hai.\nTopics: chatgpt dots plus users india update, chatgpt dots plus users india update price in india, ai agents chatgpt plus users price, dots always-on ai agents chatgpt price, always-on ai agents chatgpt plus price, openai ke dots always-on ai price.\nSources: TechCrunch, Gadgets360.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#ChatGptDotsPlusUsersIndiaUpdate #DotsAlwaysAIAgentsChatGpt #OpenAIDotsAlwaysAI #PaidPlusFeature",
+      "tags": [
+        "chatgpt dots plus users india update",
+        "agents chatgpt plus users",
+        "ai agents chatgpt plus",
+        "dots always-on ai agents",
+        "always-on ai agents chatgpt",
+        "apne always-on dots agents",
+        "paid plus feature",
+        "dot apne virtual computer",
+        "chatgpt plus subscribers",
+        "ne apne always-on dots",
+        "openai ne apne always-on",
+        "duniya bhar",
+        "ongoing tasks",
+        "chatgpt dots plus users india update price in india",
+        "ai agents chatgpt plus users price"
+      ],
+      "hashtags": [
+        "#ChatGptDotsPlusUsersIndiaUpdate",
+        "#DotsAlwaysAIAgentsChatGpt",
+        "#OpenAIDotsAlwaysAI",
+        "#PaidPlusFeature"
+      ]
+    },
+    "instagram": {
+      "caption": "ChatGPT Dots Plus Users India Update\n\nChatGPT Dots ab Plus users ke liye, 1 agent kaam karega, aap jaano!\n\n• OpenAI ne apne always-on Dots agents ko ChatGPT Plus subscribers ke liye duniya bhar me expand kiya hai\n\n• Dot apne virtual computer se ongoing tasks par kaam kar sakta hai, email aur meetings me bhi madad kar sakta hai\n\n• Lekin dhyan rahe, ye paid Plus feature hai, sabke liye free nahi hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#ChatGptDotsPlusUsersIndiaUpdate #DotsAlwaysAIAgentsChatGpt #AlwaysAIAgentsChatGptPlus #OpenAIDotsAlwaysAI #ApneAlwaysDotsAgents #PaidPlusFeature #DotApneVirtualComputer #NeApneAlwaysDots #OpenAINeApneAlways #DuniyaBhar",
+      "hashtags": [
+        "#ChatGptDotsPlusUsersIndiaUpdate",
+        "#DotsAlwaysAIAgentsChatGpt",
+        "#AlwaysAIAgentsChatGptPlus",
+        "#OpenAIDotsAlwaysAI",
+        "#ApneAlwaysDotsAgents",
+        "#PaidPlusFeature",
+        "#DotApneVirtualComputer",
+        "#NeApneAlwaysDots",
+        "#OpenAINeApneAlways",
+        "#DuniyaBhar"
+      ]
+    },
+    "facebook": {
+      "description": "ChatGPT Dots Plus Users India Update — OpenAI ke Dots always-on AI agents ChatGPT Plus users ke liye duniya bhar me expand hue; Dot apne virtual computer se ongoing tasks, email aur meetings me madad kar sakta hai, lekin ye paid Plus feature hai, free nahi.\n\nDot apne virtual computer se ongoing tasks par kaam kar sakta hai, email aur meetings me bhi madad kar sakta hai Lekin dhyan rahe, ye paid Plus feature hai, sabke liye free nahi hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#ChatGptDotsPlusUsersIndiaUpdate #AlwaysAIAgentsChatGptPlus #ApneAlwaysDotsAgents #DotsAlwaysAIAgentsChatGpt #OpenAIDotsAlwaysAI",
+      "hashtags": [
+        "#ChatGptDotsPlusUsersIndiaUpdate",
+        "#AlwaysAIAgentsChatGptPlus",
+        "#ApneAlwaysDotsAgents",
+        "#DotsAlwaysAIAgentsChatGpt",
+        "#OpenAIDotsAlwaysAI"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-06T04:31:53.838371+00:00"
+  }
 }
