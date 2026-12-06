@@ -85,8 +85,8 @@ jobs:
             exit 0
           fi
           echo "REEL_ID=$REEL_ID" >> "$GITHUB_ENV"
-          echo "PLATFORMS=instagram,facebook,youtube" >> "$GITHUB_ENV"
-          echo "Scheduled publish: $REEL_ID to instagram,facebook,youtube"
+          echo "PLATFORMS=facebook,youtube" >> "$GITHUB_ENV"
+          echo "Scheduled publish: $REEL_ID to facebook,youtube (Instagram disabled 2026-12-05)"
 
       # Manual dispatch: the reel + platforms come from the inputs.
       - name: Use manual inputs
