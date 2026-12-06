@@ -15,9 +15,9 @@
       "date": "2026-12-06"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-06T00:30:00.567401+00:00",
-  "updated_at": "2026-12-06T00:54:25.041675+00:00",
+  "updated_at": "2026-12-06T14:21:54.987779+00:00",
   "history": [
     {
       "at": "2026-12-06T00:30:00.567414+00:00",
@@ -54,7 +54,195 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Build success + audio check pass 2026-12-06"
+    },
+    {
+      "at": "2026-12-06T14:21:54.987772+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1016809424308680",
+      "detail": "Published Facebook Reel, video id 1016809424308680"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "HOSvhvuje9s",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/HOSvhvuje9s"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "UPI Scam Se Bachne Ke Tareeke India",
+      "related_keywords": [
+        "Apna UPI PIN",
+        "UPI PIN ya OTP",
+        "PIN ya OTP kisi",
+        "paisa kaise bachaye",
+        "paisa receive karne",
+        "PIN maange",
+        "pehle receiver",
+        "ruk jao",
+        "PIN daalne",
+        "hamesha verify",
+        "pehle screen",
+        "pehle socho"
+      ],
+      "search_terms": [
+        "upi scam se bachne ke tareeke india",
+        "upi scam se paisa kaise bachaye",
+        "upi scam bachne tareeke kaise karein",
+        "upi scam bachne tareeke fix",
+        "apna upi pin",
+        "upi pin ya otp",
+        "pin ya otp kisi",
+        "paisa kaise bachaye",
+        "paisa receive karne",
+        "pin maange",
+        "pehle receiver",
+        "ruk jao"
+      ],
+      "entities": [
+        "Apna UPI PIN"
+      ],
+      "key_points": [
+        "Payment se pehle screen par receiver ka naam hamesha verify karo",
+        "Apna UPI PIN ya OTP kisi ko mat do, bank bhi ye nahi maangta",
+        "Agar paisa receive karne ke naam par PIN daalne ko bole, turant ruk jao, ye scam ho sakta hai",
+        "Jaldi ke dabav me payment mat karo, pehle socho, phir bhejo"
+      ],
+      "content_terms": [
+        "upi",
+        "scam",
+        "bachne",
+        "pin",
+        "tareeke",
+        "paisa",
+        "payment",
+        "verify",
+        "otp",
+        "receive",
+        "kaise",
+        "bachaye",
+        "galtiyan",
+        "jaano",
+        "pehle",
+        "receiver",
+        "ya",
+        "kisi",
+        "karne",
+        "ruk",
+        "jao",
+        "jaldi",
+        "dabav",
+        "bacho",
+        "maange",
+        "screen",
+        "hamesha",
+        "apna",
+        "bank",
+        "maangta",
+        "daalne",
+        "bole",
+        "turant",
+        "sakta",
+        "socho",
+        "phir",
+        "bhejo"
+      ],
+      "sources": [
+        "Moneycontrol",
+        "Times of India"
+      ]
+    },
+    "main_keyword": "UPI Scam Se Bachne Ke Tareeke India",
+    "related_keywords": [
+      "Apna UPI PIN",
+      "UPI PIN ya OTP",
+      "PIN ya OTP kisi",
+      "paisa kaise bachaye",
+      "paisa receive karne",
+      "PIN maange",
+      "pehle receiver",
+      "ruk jao",
+      "PIN daalne",
+      "hamesha verify",
+      "pehle screen",
+      "pehle socho"
+    ],
+    "search_terms": [
+      "upi scam se bachne ke tareeke india",
+      "upi scam se paisa kaise bachaye",
+      "upi scam bachne tareeke kaise karein",
+      "upi scam bachne tareeke fix",
+      "apna upi pin",
+      "upi pin ya otp",
+      "pin ya otp kisi",
+      "paisa kaise bachaye",
+      "paisa receive karne",
+      "pin maange",
+      "pehle receiver",
+      "ruk jao"
+    ],
+    "youtube": {
+      "title": "UPI Scam Se Bachne Ke Tareeke India | Apna UPI PIN, UPI PIN ya OTP, PIN ya OTP kisi",
+      "description": "UPI Scam Se Bachne Ke Tareeke India: UPI scam se bachne ke liye payment se pehle receiver ka naam verify karo, PIN ya OTP kisi ko mat do, aur paisa receive karne ke naam par PIN maange to ruk jao; jaldi ke dabav me payment mat karo.\nIs video me Apna UPI PIN, UPI PIN ya OTP, PIN ya OTP kisi, paisa kaise bachaye, paisa receive karne par detail hai.\nTopics: upi scam se bachne ke tareeke india, upi scam se paisa kaise bachaye, upi scam bachne tareeke kaise karein, upi scam bachne tareeke fix, apna upi pin, upi pin ya otp.\nSources: Moneycontrol, Times of India.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#UpiScamBachneTareekeIndia #ApnaUpiPin #PinYaOtpKisi #PaisaReceiveKarne",
+      "tags": [
+        "upi scam se bachne ke tareeke india",
+        "apna upi pin",
+        "upi pin ya otp",
+        "pin ya otp kisi",
+        "paisa kaise bachaye",
+        "paisa receive karne",
+        "pin maange",
+        "pehle receiver",
+        "ruk jao",
+        "pin daalne",
+        "hamesha verify",
+        "pehle screen",
+        "pehle socho",
+        "upi scam se paisa kaise bachaye",
+        "upi scam bachne tareeke kaise karein"
+      ],
+      "hashtags": [
+        "#UpiScamBachneTareekeIndia",
+        "#ApnaUpiPin",
+        "#PinYaOtpKisi",
+        "#PaisaReceiveKarne"
+      ]
+    },
+    "instagram": {
+      "caption": "UPI Scam Se Bachne Ke Tareeke India\n\nUPI scam se paisa kaise bachaye? 3 galtiyan mat karo, aap jaano!\n\n• Payment se pehle screen par receiver ka naam hamesha verify karo\n\n• Apna UPI PIN ya OTP kisi ko mat do, bank bhi ye nahi maangta\n\n• Agar paisa receive karne ke naam par PIN daalne ko bole, turant ruk jao, ye scam ho sakta hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#UpiScamBachneTareekeIndia #ApnaUpiPin #UpiPinYaOtp #PinYaOtpKisi #PaisaKaiseBachaye #PaisaReceiveKarne #PinMaange #PehleReceiver #RukJao #PinDaalne",
+      "hashtags": [
+        "#UpiScamBachneTareekeIndia",
+        "#ApnaUpiPin",
+        "#UpiPinYaOtp",
+        "#PinYaOtpKisi",
+        "#PaisaKaiseBachaye",
+        "#PaisaReceiveKarne",
+        "#PinMaange",
+        "#PehleReceiver",
+        "#RukJao",
+        "#PinDaalne"
+      ]
+    },
+    "facebook": {
+      "description": "UPI Scam Se Bachne Ke Tareeke India — UPI scam se bachne ke liye payment se pehle receiver ka naam verify karo, PIN ya OTP kisi ko mat do, aur paisa receive karne ke naam par PIN maange to ruk jao; jaldi ke dabav me payment mat karo.\n\nApna UPI PIN ya OTP kisi ko mat do, bank bhi ye nahi maangta Agar paisa receive karne ke naam par PIN daalne ko bole, turant ruk jao, ye scam ho sakta hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#UpiScamBachneTareekeIndia #UpiPinYaOtp #PaisaKaiseBachaye #ApnaUpiPin #PinYaOtpKisi",
+      "hashtags": [
+        "#UpiScamBachneTareekeIndia",
+        "#UpiPinYaOtp",
+        "#PaisaKaiseBachaye",
+        "#ApnaUpiPin",
+        "#PinYaOtpKisi"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-06T14:21:40.550710+00:00"
+  }
 }
