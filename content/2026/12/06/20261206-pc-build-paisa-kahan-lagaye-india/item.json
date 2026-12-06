@@ -15,9 +15,9 @@
       "date": "2026-12-06"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-06T00:30:00.564913+00:00",
-  "updated_at": "2026-12-06T00:54:25.040139+00:00",
+  "updated_at": "2026-12-06T09:22:10.539166+00:00",
   "history": [
     {
       "at": "2026-12-06T00:30:00.564927+00:00",
@@ -54,7 +54,211 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Build success + audio check pass 2026-12-06"
+    },
+    {
+      "at": "2026-12-06T09:22:10.539159+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "2089624425084923",
+      "detail": "Published Facebook Reel, video id 2089624425084923"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "3AKRda78jBo",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/3AKRda78jBo"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "PC Build Paisa Kahan Lagaye India",
+      "related_keywords": [
+        "Gaming PC build",
+        "paisa GPU",
+        "match karta CPU",
+        "lekin achhi quality PSU",
+        "wo poore PC",
+        "phir GPU",
+        "kaafi RAM",
+        "paisa graphics card",
+        "Lekin achhi quality power",
+        "tez SSD rakho",
+        "achhi quality power supply",
+        "kharcha performance"
+      ],
+      "search_terms": [
+        "pc build paisa kahan lagaye india",
+        "pc build me paisa kahan lagaye",
+        "gaming pc build",
+        "paisa gpu",
+        "match karta cpu",
+        "lekin achhi quality psu",
+        "wo poore pc",
+        "phir gpu",
+        "kaafi ram",
+        "paisa graphics card"
+      ],
+      "entities": [
+        "Gaming PC build",
+        "phir GPU ko match karta",
+        "GPU ko match karta CPU",
+        "wo poore PC ko surakshit",
+        "poore PC ko surakshit rakhti",
+        "paisa GPU",
+        "kaafi RAM aur tez SSD",
+        "RAM aur tez SSD rakho",
+        "case aur RGB"
+      ],
+      "key_points": [
+        "Gaming ke liye sabse zyada paisa graphics card par lagao, kyunki frame rate wahi tay karta hai",
+        "Phir aisa processor lo jo graphics card ko rok na de, saath me kaafi RAM aur tez SSD rakho",
+        "Motherboard, case aur RGB par zyada kharcha performance nahi badhata",
+        "Lekin achhi quality power supply par samjhota mat karo, wo poore PC ko surakshit rakhti hai"
+      ],
+      "content_terms": [
+        "pc",
+        "paisa",
+        "build",
+        "kahan",
+        "lagaye",
+        "galtiyan",
+        "jaano",
+        "gpu",
+        "gaming",
+        "phir",
+        "karta",
+        "kaafi",
+        "ram",
+        "ssd",
+        "motherboard",
+        "case",
+        "rgb",
+        "kharcha",
+        "performance",
+        "badhata",
+        "lekin",
+        "achhi",
+        "quality",
+        "samjhota",
+        "match",
+        "cpu",
+        "psu",
+        "graphic",
+        "card",
+        "lagao",
+        "kyunki",
+        "frame",
+        "rate",
+        "wahi",
+        "tay",
+        "aisa",
+        "processor",
+        "lo",
+        "rok",
+        "na",
+        "de",
+        "tez",
+        "rakho",
+        "power",
+        "supply",
+        "wo",
+        "poore",
+        "surakshit",
+        "rakhti"
+      ],
+      "sources": [
+        "RJ Digital Alliance",
+        "Xigox"
+      ]
+    },
+    "main_keyword": "PC Build Paisa Kahan Lagaye India",
+    "related_keywords": [
+      "Gaming PC build",
+      "paisa GPU",
+      "match karta CPU",
+      "lekin achhi quality PSU",
+      "wo poore PC",
+      "phir GPU",
+      "kaafi RAM",
+      "paisa graphics card",
+      "Lekin achhi quality power",
+      "tez SSD rakho",
+      "achhi quality power supply",
+      "kharcha performance"
+    ],
+    "search_terms": [
+      "pc build paisa kahan lagaye india",
+      "pc build me paisa kahan lagaye",
+      "gaming pc build",
+      "paisa gpu",
+      "match karta cpu",
+      "lekin achhi quality psu",
+      "wo poore pc",
+      "phir gpu",
+      "kaafi ram",
+      "paisa graphics card"
+    ],
+    "youtube": {
+      "title": "PC Build Paisa Kahan Lagaye India | Gaming PC build, phir GPU ko match karta, GPU ko match karta CPU",
+      "description": "PC Build Paisa Kahan Lagaye India: Gaming PC build me sabse zyada paisa GPU par, phir GPU ko match karta CPU, kaafi RAM aur SSD; motherboard, case aur RGB par zyada kharcha performance nahi badhata, lekin achhi quality PSU par samjhota nahi karna chahiye.\nIs video me Gaming PC build, paisa GPU, match karta CPU, lekin achhi quality PSU, wo poore PC par detail hai.\nTopics: pc build paisa kahan lagaye india, pc build me paisa kahan lagaye, gaming pc build, paisa gpu, match karta cpu, lekin achhi quality psu.\nSources: RJ Digital Alliance, Xigox.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#PCBuildPaisaKahanLagayeIndia #GamingPCBuild #GPUMatchKartaCPU #PoorePCSurakshitRakhti",
+      "tags": [
+        "pc build paisa kahan lagaye india",
+        "gaming pc build",
+        "paisa gpu",
+        "match karta cpu",
+        "lekin achhi quality psu",
+        "wo poore pc",
+        "phir gpu",
+        "kaafi ram",
+        "paisa graphics card",
+        "lekin achhi quality power",
+        "tez ssd rakho",
+        "achhi quality power supply",
+        "kharcha performance",
+        "pc build me paisa kahan lagaye",
+        "phir gpu ko match karta"
+      ],
+      "hashtags": [
+        "#PCBuildPaisaKahanLagayeIndia",
+        "#GamingPCBuild",
+        "#GPUMatchKartaCPU",
+        "#PoorePCSurakshitRakhti"
+      ]
+    },
+    "instagram": {
+      "caption": "PC Build Paisa Kahan Lagaye India\n\nPC build me paisa kahan lagaye? 3 galtiyan mat karo, aap jaano!\n\n• Gaming ke liye sabse zyada paisa graphics card par lagao, kyunki frame rate wahi tay karta hai\n\n• Phir aisa processor lo jo graphics card ko rok na de, saath me kaafi RAM aur tez SSD rakho\n\n• Motherboard, case aur RGB par zyada kharcha performance nahi badhata\n\nAapka pick kaunsa hai? Comment me batao.\n\n#PCBuildPaisaKahanLagayeIndia #GamingPCBuild #PhirGPUMatchKarta #GPUMatchKartaCPU #WoPoorePCSurakshit #PoorePCSurakshitRakhti #PaisaGPU #KaafiRAMTezSSD #RAMTezSSDRakho #CaseRGB",
+      "hashtags": [
+        "#PCBuildPaisaKahanLagayeIndia",
+        "#GamingPCBuild",
+        "#PhirGPUMatchKarta",
+        "#GPUMatchKartaCPU",
+        "#WoPoorePCSurakshit",
+        "#PoorePCSurakshitRakhti",
+        "#PaisaGPU",
+        "#KaafiRAMTezSSD",
+        "#RAMTezSSDRakho",
+        "#CaseRGB"
+      ]
+    },
+    "facebook": {
+      "description": "PC Build Paisa Kahan Lagaye India — Gaming PC build me sabse zyada paisa GPU par, phir GPU ko match karta CPU, kaafi RAM aur SSD; motherboard, case aur RGB par zyada kharcha performance nahi badhata, lekin achhi quality PSU par samjhota nahi karna chahiye.\n\nPhir aisa processor lo jo graphics card ko rok na de, saath me kaafi RAM aur tez SSD rakho Motherboard, case aur RGB par zyada kharcha performance nahi badhata\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#PCBuildPaisaKahanLagayeIndia #PhirGPUMatchKarta #WoPoorePCSurakshit #GamingPCBuild #GPUMatchKartaCPU",
+      "hashtags": [
+        "#PCBuildPaisaKahanLagayeIndia",
+        "#PhirGPUMatchKarta",
+        "#WoPoorePCSurakshit",
+        "#GamingPCBuild",
+        "#GPUMatchKartaCPU"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-06T09:21:59.474551+00:00"
+  }
 }
