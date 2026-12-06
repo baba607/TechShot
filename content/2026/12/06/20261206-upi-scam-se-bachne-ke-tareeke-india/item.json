@@ -1,0 +1,42 @@
+{
+  "id": "20261206-upi-scam-se-bachne-ke-tareeke-india",
+  "title": "UPI Scam Se Bachne Ke Tareeke India",
+  "summary": "UPI scam se bachne ke liye payment se pehle receiver ka naam verify karo, PIN ya OTP kisi ko mat do, aur paisa receive karne ke naam par PIN maange to ruk jao; jaldi ke dabav me payment mat karo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Moneycontrol — Digital transaction fraud five security habits",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/staying-safe-on-upi-five-security-habits-that-actually-work-13695014.html",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "Times of India — NPCI shares 5 key tips for safe UPI use",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/are-you-making-digital-payments-npci-shares-5-key-tips-for-safe-upi-use-heres-how-to-avoid-getting-scammed/amp_articleshow/122364617.cms",
+      "date": "2026-12-06"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-06T00:30:00.567401+00:00",
+  "updated_at": "2026-12-06T00:30:00.568505+00:00",
+  "history": [
+    {
+      "at": "2026-12-06T00:30:00.567414+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-06T00:30:00.567899+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (6 Dec morning prep recovery; variety pick across categories)."
+    },
+    {
+      "at": "2026-12-06T00:30:00.568495+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
