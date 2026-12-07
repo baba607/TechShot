@@ -8,10 +8,10 @@
 Smartwatch health number sach hai? 3 baatein jaano, paisa bachega, galti se bacho!
 
 ## VOICEOVER SCRIPT (Roman Hindi)
-Smartwatch health number sach hai? Teen baatein jaano, paisa bachega, galti se bacho! Aaram ke time heart rate ka trend kaafi bharosemand hota hai. Lekin sleep stages, calories aur oxygen number sirf estimate hain, exact report nahi. Watch ko apni roz ki aadat samajhne ke liye use karo, ilaaj ka faisla sirf watch se mat lo. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
+Smartwatch health number sach hai? Teen baatein jaano, paisa bachega, galti se bacho! Aaram ke time heart rate ka trend kaafi bharosemand hota hai. Lekin sleep stages, calories aur oxygen number sirf estimate hain, exact report nahi. Watch ko apni roz ki aadat samajhne ke liye use karo, ilaaj ka faisla sirf watch se mat lo. Tabiyat kharab lage to doctor ki salaah hamesha sabse pehle rakho. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
 
 ## VOICEOVER SCRIPT (Devanagari)
-स्मार्टवॉच हेल्थ नंबर सच है? तीन बातें जानो, पैसा बचेगा, गलती से बचो! आराम के समय हार्ट रेट का ट्रेंड काफ़ी भरोसेमंद होता है। लेकिन स्लीप स्टेजेज़, कैलोरीज़ और ऑक्सीजन नंबर सिर्फ़ एस्टिमेट हैं, एक्ज़ैक्ट रिपोर्ट नहीं। वॉच को अपनी रोज़ की आदत समझने के लिए यूज़ करो, इलाज का फ़ैसला सिर्फ़ वॉच से मत लो। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
+स्मार्टवॉच हेल्थ नंबर सच है? तीन बातें जानो, पैसा बचेगा, गलती से बचो! आराम के समय हार्ट रेट का ट्रेंड काफ़ी भरोसेमंद होता है। लेकिन स्लीप स्टेजेज़, कैलोरीज़ और ऑक्सीजन नंबर सिर्फ़ एस्टिमेट हैं, एक्ज़ैक्ट रिपोर्ट नहीं। वॉच को अपनी रोज़ की आदत समझने के लिए यूज़ करो, इलाज का फ़ैसला सिर्फ़ वॉच से मत लो। तबियत खराब लगे तो डॉक्टर की सलाह हमेशा सबसे पहले रखो। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
 
 ## SCENE BREAKDOWN
 | Scene | Time | Visual | On-screen text |
