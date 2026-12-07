@@ -1,0 +1,42 @@
+{
+  "id": "20261207-chatgpt-free-me-ads-india-update",
+  "title": "ChatGPT Free Me Ads India Update",
+  "summary": "ChatGPT Free aur Go plans me sponsored ads dikh sakte hain, Plus aur upar ke plans ad-free hain; ads answer ke neeche labelled hote hain aur personalization control settings me milta hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Privacy Affairs — Which AI chatbots show ads",
+      "url": "https://www.privacyaffairs.com/ai-chatbot-ads/",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Stackbrook — ChatGPT ads who sees them",
+      "url": "https://stackbrook.com/posts/chatgpt-ads-who-sees-them-how-to-turn-off-personalization",
+      "date": "2026-12-07"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-07T00:30:08.048089+00:00",
+  "updated_at": "2026-12-07T00:30:08.050203+00:00",
+  "history": [
+    {
+      "at": "2026-12-07T00:30:08.048110+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-07T00:30:08.049280+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (7 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-07T00:30:08.050188+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
