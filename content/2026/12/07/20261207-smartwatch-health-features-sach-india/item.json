@@ -1,0 +1,42 @@
+{
+  "id": "20261207-smartwatch-health-features-sach-india",
+  "title": "Smartwatch Health Features Sach India",
+  "summary": "Smartwatch ka resting heart rate kaafi bharosemand trend deta hai, lekin sleep stages, calories aur SpO2 estimates hain; ye medical device nahi hai, ilaaj ka faisla sirf watch se mat lo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Android Authority — fitness tracking limitations study",
+      "url": "https://www.androidauthority.com/fitness-health-tracking-devices-limitations-study-3474029/",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "PubMed — fitness smartwatch validation study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40063512/",
+      "date": "2026-12-07"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-07T00:30:08.050713+00:00",
+  "updated_at": "2026-12-07T00:30:08.058832+00:00",
+  "history": [
+    {
+      "at": "2026-12-07T00:30:08.050724+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-07T00:30:08.058025+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (7 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-07T00:30:08.058823+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
