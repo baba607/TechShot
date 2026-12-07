@@ -1,0 +1,31 @@
+{
+  "id": "20261207-openai-cfo-says-chatgpt-s-3b-ad-run-rate-is-built",
+  "title": "OpenAI CFO says ChatGPT’s $3B ad run rate is built on Cyber Monday - Crypto Briefing",
+  "summary": "OpenAI CFO says ChatGPT’s $3B ad run rate is built on Cyber Monday&nbsp;&nbsp;Crypto Briefing",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5QzhQS1RTdWFpLXVQWGtqYzI3UWFNbktTQml4VE1xcTNTSDg4REJQQXFSQnNNTFNkTHBpV3o5U0VnMEo4SFVXN2tFWFh4RThFS05rejRNRXR3Sl80Wk5ZNXNCYUhsNERmTUNHYjRR?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-07T12:01:47+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-07T23:27:02.591776+00:00",
+  "updated_at": "2026-12-07T23:27:02.592052+00:00",
+  "history": [
+    {
+      "at": "2026-12-07T23:27:02.591780+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

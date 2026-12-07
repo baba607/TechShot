@@ -1,0 +1,31 @@
+{
+  "id": "20261207-iit-madras-launches-gopalakrishnan-suresh-centre-f",
+  "title": "IIT Madras launches Gopalakrishnan-Suresh Centre for Leadership - Indian Institute of Technology Madras",
+  "summary": "IIT Madras launches Gopalakrishnan-Suresh Centre for Leadership&nbsp;&nbsp;Indian Institute of Technology Madras",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaXRyTXZ4dFRKaUFsc0JQTF9QakVSMEx4b0lUeUl2Qk93bWRpVXlWVzBnNWhkcHZjZFNJU3ZxcFpDTGhuaDY1WktIbURySm0wbUVocEYwS3NuTV9pamxOblN2eWZxRzhVUXFGLU52ZFdiSDAybDZ2VDRQbzRybE42QTdLdE1NclZybmZuQnlOeFk3M2J5dDJPZHktSXJoakJZWjZSQzR0ckdwT1VKSVhTd0dzazFFREJEMEdQMGFHTQ?oc=5",
+      "name": "Google News — Tech",
+      "date": "2026-12-07T15:42:48+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-07T23:27:02.541840+00:00",
+  "updated_at": "2026-12-07T23:27:02.542555+00:00",
+  "history": [
+    {
+      "at": "2026-12-07T23:27:02.541846+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

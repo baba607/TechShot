@@ -1,0 +1,31 @@
+{
+  "id": "20261207-openai-s-chatgpt-ad-business-hits-3-billion-annual",
+  "title": "OpenAI's ChatGPT ad business hits $3 billion annualised run rate on Cyber Monday - Social Samosa",
+  "summary": "OpenAI's ChatGPT ad business hits $3 billion annualised run rate on Cyber Monday&nbsp;&nbsp;Social Samosa",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEFYR3NVTERQb3hZdXBvcHFXWkhVMk10LWwzZUhaTkxOY254SjFLRmFEWTRiQjdMbWFaalEwTHZ3YUlwYURzVGtxUl9RMGNCWEUtSU9NMVlBV2ZDYkJjZGI4MXZNQWFTTEhQUEh3bmc1Mmh5WGRWVDRuQnBYLUExWTF0ckJwRVBpRk9NOFlPUFdzU0ZsM2pLTnNDY2pUNDRycExnX1U1bUJWejlfU1IzV09PZUfSAbQBQVVfeXFMT2hBWEdzVUxEUG94WXVwb3BxV1pIVTJNdC1sM2VIWk5MTmNueEoxS0ZhRFk0YkI3TG1hWmpRMEx2d2FJcGFEc1RrcVJfUTBjQlhFLUlPTTFZQVdmQ2JCY2RiODF2TUFhU0xIUFBId25nNTJoeVhkVlQ0bkJwWC1BMVkxdHJCcEVQaUZPTThZT1BXc1NGbDNqS05zQ2NqVDQ0cnBMZ19VNW1CVno5X1NSM1dPT2VH?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-07T07:43:26+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-07T23:27:02.579437+00:00",
+  "updated_at": "2026-12-07T23:27:02.579710+00:00",
+  "history": [
+    {
+      "at": "2026-12-07T23:27:02.579440+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
