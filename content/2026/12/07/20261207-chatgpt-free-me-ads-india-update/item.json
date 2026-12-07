@@ -15,9 +15,9 @@
       "date": "2026-12-07"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-07T00:30:08.048089+00:00",
-  "updated_at": "2026-12-07T01:17:06.618977+00:00",
+  "updated_at": "2026-12-07T04:45:57.448078+00:00",
   "history": [
     {
       "at": "2026-12-07T00:30:08.048110+00:00",
@@ -54,7 +54,190 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Build success + audio check pass 2026-12-07"
+    },
+    {
+      "at": "2026-12-07T04:45:57.448071+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "1181211054480752",
+      "detail": "Published Facebook Reel, video id 1181211054480752"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "9sTUc_gzoew",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/9sTUc_gzoew"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "ChatGPT Free Me Ads India Update",
+      "related_keywords": [
+        "ads kyun aaye",
+        "sponsored ads dikh sakte",
+        "neeche sponsored ads dikh",
+        "paisa bachega",
+        "baatein jaano",
+        "ads answer",
+        "Ads labelled hote",
+        "neeche labelled hote",
+        "personalization control settings",
+        "plans ad-free bataye gaye",
+        "Go plans",
+        "pehle apna plan check"
+      ],
+      "search_terms": [
+        "chatgpt free me ads india update",
+        "chatgpt free me ads kyun aaye",
+        "ads kyun aaye",
+        "sponsored ads dikh sakte",
+        "neeche sponsored ads dikh",
+        "paisa bachega",
+        "baatein jaano",
+        "ads answer",
+        "ads labelled hote",
+        "neeche labelled hote"
+      ],
+      "entities": [],
+      "key_points": [
+        "Free aur Go plans me answer ke neeche sponsored ads dikh sakte hain",
+        "Plus aur usse upar ke plans ad-free bataye gaye hain",
+        "Ads labelled hote hain, aur settings me personalization control bhi milta hai",
+        "Sirf ads hatane ke liye turant paisa mat do, pehle apna plan check karo",
+        "Region ke hisaab se rollout dheere dheere badal sakta hai"
+      ],
+      "content_terms": [
+        "ads",
+        "chatgpt",
+        "plan",
+        "paisa",
+        "kyun",
+        "aaye",
+        "baatein",
+        "jaano",
+        "bachega",
+        "go",
+        "sponsored",
+        "dikh",
+        "sakte",
+        "plus",
+        "upar",
+        "ad-free",
+        "answer",
+        "neeche",
+        "labelled",
+        "hote",
+        "personalization",
+        "control",
+        "setting",
+        "milta",
+        "dheere",
+        "usse",
+        "bataye",
+        "gaye",
+        "hatane",
+        "turant",
+        "pehle",
+        "apna",
+        "check",
+        "region",
+        "hisaab",
+        "rollout",
+        "badal",
+        "sakta"
+      ],
+      "sources": [
+        "Privacy Affairs",
+        "Stackbrook"
+      ]
+    },
+    "main_keyword": "ChatGPT Free Me Ads India Update",
+    "related_keywords": [
+      "ads kyun aaye",
+      "sponsored ads dikh sakte",
+      "neeche sponsored ads dikh",
+      "paisa bachega",
+      "baatein jaano",
+      "ads answer",
+      "Ads labelled hote",
+      "neeche labelled hote",
+      "personalization control settings",
+      "plans ad-free bataye gaye",
+      "Go plans",
+      "pehle apna plan check"
+    ],
+    "search_terms": [
+      "chatgpt free me ads india update",
+      "chatgpt free me ads kyun aaye",
+      "ads kyun aaye",
+      "sponsored ads dikh sakte",
+      "neeche sponsored ads dikh",
+      "paisa bachega",
+      "baatein jaano",
+      "ads answer",
+      "ads labelled hote",
+      "neeche labelled hote"
+    ],
+    "youtube": {
+      "title": "ChatGPT Free Me Ads India Update | ads kyun aaye, sponsored ads dikh sakte, neeche sponsored ads",
+      "description": "ChatGPT Free Me Ads India Update: ChatGPT Free aur Go plans me sponsored ads dikh sakte hain, Plus aur upar ke plans ad-free hain; ads answer ke neeche labelled hote hain aur personalization control settings me milta hai.\nIs video me ads kyun aaye, sponsored ads dikh sakte, neeche sponsored ads dikh, paisa bachega, baatein jaano par detail hai.\nTopics: chatgpt free me ads india update, chatgpt free me ads kyun aaye, ads kyun aaye, sponsored ads dikh sakte, neeche sponsored ads dikh, paisa bachega.\nSources: Privacy Affairs, Stackbrook.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#ChatGptFreeAdsIndiaUpdate #AdsKyunAaye #NeecheSponsoredAdsDikh #BaateinJaano",
+      "tags": [
+        "chatgpt free me ads india update",
+        "ads kyun aaye",
+        "sponsored ads dikh sakte",
+        "neeche sponsored ads dikh",
+        "paisa bachega",
+        "baatein jaano",
+        "ads answer",
+        "ads labelled hote",
+        "neeche labelled hote",
+        "personalization control settings",
+        "plans ad-free bataye gaye",
+        "go plans",
+        "pehle apna plan check",
+        "chatgpt free me ads kyun aaye"
+      ],
+      "hashtags": [
+        "#ChatGptFreeAdsIndiaUpdate",
+        "#AdsKyunAaye",
+        "#NeecheSponsoredAdsDikh",
+        "#BaateinJaano"
+      ]
+    },
+    "instagram": {
+      "caption": "ChatGPT Free Me Ads India Update\n\nChatGPT free me ads kyun aaye? 3 baatein jaano, paisa bachega!\n\n• Free aur Go plans me answer ke neeche sponsored ads dikh sakte hain\n\n• Plus aur usse upar ke plans ad-free bataye gaye hain\n\n• Ads labelled hote hain, aur settings me personalization control bhi milta hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#ChatGptFreeAdsIndiaUpdate #AdsKyunAaye #SponsoredAdsDikhSakte #NeecheSponsoredAdsDikh #PaisaBachega #BaateinJaano #AdsAnswer #AdsLabelledHote #NeecheLabelledHote #PersonalizationControlSettings",
+      "hashtags": [
+        "#ChatGptFreeAdsIndiaUpdate",
+        "#AdsKyunAaye",
+        "#SponsoredAdsDikhSakte",
+        "#NeecheSponsoredAdsDikh",
+        "#PaisaBachega",
+        "#BaateinJaano",
+        "#AdsAnswer",
+        "#AdsLabelledHote",
+        "#NeecheLabelledHote",
+        "#PersonalizationControlSettings"
+      ]
+    },
+    "facebook": {
+      "description": "ChatGPT Free Me Ads India Update — ChatGPT Free aur Go plans me sponsored ads dikh sakte hain, Plus aur upar ke plans ad-free hain; ads answer ke neeche labelled hote hain aur personalization control settings me milta hai.\n\nPlus aur usse upar ke plans ad-free bataye gaye hain Ads labelled hote hain, aur settings me personalization control bhi milta hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#ChatGptFreeAdsIndiaUpdate #SponsoredAdsDikhSakte #PaisaBachega #AdsKyunAaye #NeecheSponsoredAdsDikh",
+      "hashtags": [
+        "#ChatGptFreeAdsIndiaUpdate",
+        "#SponsoredAdsDikhSakte",
+        "#PaisaBachega",
+        "#AdsKyunAaye",
+        "#NeecheSponsoredAdsDikh"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-07T04:45:43.878708+00:00"
+  }
 }
