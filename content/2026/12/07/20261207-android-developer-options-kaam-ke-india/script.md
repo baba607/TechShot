@@ -8,10 +8,10 @@
 Android hidden settings phone tez karein? 3 options jaano, galti se bacho!
 
 ## VOICEOVER SCRIPT (Roman Hindi)
-Android hidden settings phone tez karein? Teen options jaano, galti se bacho! Animation scale kam karne se phone tez mehsoos hota hai, asal speed nahi badhti. Background process limit zyada kam karne se apps aur notifications ruk sakte hain. USB debugging sirf bharosemand computer ke liye on karo, kaam ke baad band kar do. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
+Android hidden settings phone tez karein? Teen options jaano, galti se bacho! Animation scale kam karne se phone tez mehsoos hota hai, asal speed nahi badhti. Background process limit zyada kam karne se apps aur notifications ruk sakte hain. USB debugging sirf bharosemand computer ke liye on karo, kaam ke baad band kar do. Har setting badalne se pehle purani value note kar lo taaki wapas normal kar sako. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
 
 ## VOICEOVER SCRIPT (Devanagari)
-एंड्रॉइड हिडन सेटिंग्स फ़ोन तेज़ करें? तीन ऑप्शन्स जानो, गलती से बचो! एनिमेशन स्केल कम करने से फ़ोन तेज़ महसूस होता है, असल स्पीड नहीं बढ़ती। बैकग्राउंड प्रोसेस लिमिट ज़्यादा कम करने से ऐप्स और नोटिफ़िकेशन्स रुक सकते हैं। यूएसबी डीबगिंग सिर्फ़ भरोसेमंद कंप्यूटर के लिए ऑन करो, काम के बाद बंद कर दो। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
+एंड्रॉइड हिडन सेटिंग्स फ़ोन तेज़ करें? तीन ऑप्शन्स जानो, गलती से बचो! एनिमेशन स्केल कम करने से फ़ोन तेज़ महसूस होता है, असल स्पीड नहीं बढ़ती। बैकग्राउंड प्रोसेस लिमिट ज़्यादा कम करने से ऐप्स और नोटिफ़िकेशन्स रुक सकते हैं। यूएसबी डीबगिंग सिर्फ़ भरोसेमंद कंप्यूटर के लिए ऑन करो, काम के बाद बंद कर दो। हर सेटिंग बदलने से पहले पुरानी वैल्यू नोट कर लो ताकि वापस नॉर्मल कर सको। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
 
 ## SCENE BREAKDOWN
 | Scene | Time | Visual | On-screen text |
