@@ -15,9 +15,9 @@
       "date": "2026-12-08"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-08T00:29:26.623357+00:00",
-  "updated_at": "2026-12-08T00:46:36.547982+00:00",
+  "updated_at": "2026-12-08T09:43:44.623580+00:00",
   "history": [
     {
       "at": "2026-12-08T00:29:26.623365+00:00",
@@ -54,7 +54,197 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-08 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-08T09:43:44.623574+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"You cannot access the app till you log in to www.facebook.com and follow the instructions given.\",\"type\":\"OAuthException\",\"code\":190,\"error_data\":\"{\\\"checkpoint_url\\\":\\\"https:\\\\\\/\\\\\\/www.facebook.com\\\"}\",\"error_subcode\":459,\"fbtrace_id\":\"AJnr285j1AxMsfYIwiD6ABQ\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "pBmtFMY_zC8",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/pBmtFMY_zC8"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Laptop Garam Hota Hai India",
+      "related_keywords": [
+        "Laptop Garam Kyun",
+        "Laptop garam hone",
+        "band karke vent saaf",
+        "aam wajah band hawa",
+        "baatein jaano",
+        "paisa bachega",
+        "service centre dikhao",
+        "band karke safai",
+        "bhaari background",
+        "sakht table",
+        "rasta ruk sakta",
+        "jami dhool fan"
+      ],
+      "search_terms": [
+        "laptop garam hota hai india",
+        "laptop garam ho raha hai",
+        "laptop garam kyun",
+        "laptop garam hone",
+        "band karke vent saaf",
+        "aam wajah band hawa",
+        "baatein jaano",
+        "paisa bachega",
+        "service centre dikhao",
+        "band karke safai"
+      ],
+      "entities": [
+        "Laptop Garam Kyun"
+      ],
+      "key_points": [
+        "Bed ya sofa par rakhne se hawa ka rasta ruk sakta hai, isliye sakht table par rakho",
+        "Vent me jami dhool fan ko zyada mehnat karwati hai, band karke safai karo",
+        "Zyada apps aur bhaari kaam bhi garmi badhate hain, background kaam band karo",
+        "Phir bhi band ho jaye to service centre dikhao"
+      ],
+      "content_terms": [
+        "laptop",
+        "garam",
+        "band",
+        "vent",
+        "raha",
+        "baatein",
+        "jaano",
+        "paisa",
+        "bachega",
+        "galti",
+        "bacho",
+        "hawa",
+        "rasta",
+        "dhool",
+        "bhaari",
+        "background",
+        "sakht",
+        "table",
+        "rakho",
+        "karke",
+        "phir",
+        "service",
+        "centre",
+        "dikhao",
+        "kyun",
+        "hone",
+        "aam",
+        "wajah",
+        "saaf",
+        "bed",
+        "ya",
+        "sofa",
+        "rakhne",
+        "ruk",
+        "sakta",
+        "isliye",
+        "jami",
+        "fan",
+        "mehnat",
+        "karwati",
+        "safai",
+        "apps",
+        "garmi",
+        "badhate",
+        "jaye"
+      ],
+      "sources": [
+        "HP Support",
+        "Dell Support"
+      ]
+    },
+    "main_keyword": "Laptop Garam Hota Hai India",
+    "related_keywords": [
+      "Laptop Garam Kyun",
+      "Laptop garam hone",
+      "band karke vent saaf",
+      "aam wajah band hawa",
+      "baatein jaano",
+      "paisa bachega",
+      "service centre dikhao",
+      "band karke safai",
+      "bhaari background",
+      "sakht table",
+      "rasta ruk sakta",
+      "jami dhool fan"
+    ],
+    "search_terms": [
+      "laptop garam hota hai india",
+      "laptop garam ho raha hai",
+      "laptop garam kyun",
+      "laptop garam hone",
+      "band karke vent saaf",
+      "aam wajah band hawa",
+      "baatein jaano",
+      "paisa bachega",
+      "service centre dikhao",
+      "band karke safai"
+    ],
+    "youtube": {
+      "title": "Laptop Garam Hota Hai India | Laptop Garam Kyun, Laptop garam hone, band karke vent saaf",
+      "description": "Laptop Garam Hota Hai India: Laptop garam hone ki aam wajah band hawa ka rasta, vent ki dhool aur bhaari background kaam hain; sakht table par rakho, band karke vent saaf karo, phir bhi band ho to service centre dikhao.\nIs video me Laptop Garam Kyun, Laptop garam hone, band karke vent saaf, aam wajah band hawa, baatein jaano par detail hai.\nTopics: laptop garam hota hai india, laptop garam ho raha hai, laptop garam kyun, laptop garam hone, band karke vent saaf, aam wajah band hawa.\nSources: HP Support, Dell Support.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#LaptopGaramIndia #LaptopGaramKyun #BandKarkeVentSaaf #BaateinJaano",
+      "tags": [
+        "laptop garam hota hai india",
+        "laptop garam kyun",
+        "laptop garam hone",
+        "band karke vent saaf",
+        "aam wajah band hawa",
+        "baatein jaano",
+        "paisa bachega",
+        "service centre dikhao",
+        "band karke safai",
+        "bhaari background",
+        "sakht table",
+        "rasta ruk sakta",
+        "jami dhool fan",
+        "laptop garam ho raha hai"
+      ],
+      "hashtags": [
+        "#LaptopGaramIndia",
+        "#LaptopGaramKyun",
+        "#BandKarkeVentSaaf",
+        "#BaateinJaano"
+      ]
+    },
+    "instagram": {
+      "caption": "Laptop Garam Hota Hai India\n\nLaptop garam ho raha hai? 3 baatein jaano, paisa bachega, galti se bacho!\n\n• Bed ya sofa par rakhne se hawa ka rasta ruk sakta hai, isliye sakht table par rakho\n\n• Vent me jami dhool fan ko zyada mehnat karwati hai, band karke safai karo\n\n• Zyada apps aur bhaari kaam bhi garmi badhate hain, background kaam band karo\n\nAapka pick kaunsa hai? Comment me batao.\n\n#LaptopGaramIndia #LaptopGaramKyun #LaptopGaramHone #BandKarkeVentSaaf #AamWajahBandHawa #BaateinJaano #PaisaBachega #ServiceCentreDikhao #BandKarkeSafai #BhaariBackground",
+      "hashtags": [
+        "#LaptopGaramIndia",
+        "#LaptopGaramKyun",
+        "#LaptopGaramHone",
+        "#BandKarkeVentSaaf",
+        "#AamWajahBandHawa",
+        "#BaateinJaano",
+        "#PaisaBachega",
+        "#ServiceCentreDikhao",
+        "#BandKarkeSafai",
+        "#BhaariBackground"
+      ]
+    },
+    "facebook": {
+      "description": "Laptop Garam Hota Hai India — Laptop garam hone ki aam wajah band hawa ka rasta, vent ki dhool aur bhaari background kaam hain; sakht table par rakho, band karke vent saaf karo, phir bhi band ho to service centre dikhao.\n\nVent me jami dhool fan ko zyada mehnat karwati hai, band karke safai karo Zyada apps aur bhaari kaam bhi garmi badhate hain, background kaam band karo\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#LaptopGaramIndia #LaptopGaramHone #AamWajahBandHawa #LaptopGaramKyun #BandKarkeVentSaaf",
+      "hashtags": [
+        "#LaptopGaramIndia",
+        "#LaptopGaramHone",
+        "#AamWajahBandHawa",
+        "#LaptopGaramKyun",
+        "#BandKarkeVentSaaf"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-08T09:43:42.666496+00:00"
+  }
 }
