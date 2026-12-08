@@ -15,9 +15,9 @@
       "date": "2026-12-08"
     }
   ],
-  "status": "APPROVED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-08T00:29:26.620991+00:00",
-  "updated_at": "2026-12-08T00:46:36.546012+00:00",
+  "updated_at": "2026-12-08T04:35:27.331873+00:00",
   "history": [
     {
       "at": "2026-12-08T00:29:26.621008+00:00",
@@ -54,7 +54,194 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-08 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-08T04:35:27.331867+00:00",
+      "from": "APPROVED",
+      "to": "PUBLISHED",
+      "note": "Published to: facebook, youtube"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": true,
+      "platform": "facebook",
+      "media_id": "3569544669883973",
+      "detail": "Published Facebook Reel, video id 3569544669883973"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "ZQdPwDmdQXU",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/ZQdPwDmdQXU"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Browser Extension Permission Sach India",
+      "related_keywords": [
+        "Extension Data Dekhta",
+        "data dekh sakta",
+        "permission mil sakti",
+        "extension roz use",
+        "baatein jaano",
+        "paisa bachega",
+        "extension lagao",
+        "permission padho",
+        "data padhne",
+        "permission screen dhyaan",
+        "use hata",
+        "har website"
+      ],
+      "search_terms": [
+        "browser extension permission sach india",
+        "browser extension aapka data dekh sakta hai",
+        "extension data dekhta",
+        "data dekh sakta",
+        "permission mil sakti",
+        "extension roz use",
+        "baatein jaano",
+        "paisa bachega",
+        "extension lagao",
+        "permission padho"
+      ],
+      "entities": [
+        "Extension Data Dekhta Hai"
+      ],
+      "key_points": [
+        "Kuch extensions ko har website ka data padhne aur badalne ki permission mil sakti hai",
+        "Translate jaise kaam ke liye bharosemand developer ka extension hi lagao, aur permission screen dhyaan se padho",
+        "Jo extension roz use nahi hota, use hata do, browser halka aur surakshit rahega",
+        "Banking ke time extra dhyaan rakho hamesha"
+      ],
+      "content_terms": [
+        "extension",
+        "browser",
+        "permission",
+        "sach",
+        "data",
+        "use",
+        "dekh",
+        "sakta",
+        "baatein",
+        "jaano",
+        "paisa",
+        "bachega",
+        "galti",
+        "bacho",
+        "har",
+        "website",
+        "padhne",
+        "badalne",
+        "mil",
+        "sakti",
+        "bharosemand",
+        "developer",
+        "lagao",
+        "padho",
+        "roz",
+        "hata",
+        "dekhta",
+        "dhyaan",
+        "translate",
+        "jaise",
+        "hi",
+        "screen",
+        "halka",
+        "surakshit",
+        "rahega",
+        "banking",
+        "time",
+        "extra",
+        "rakho",
+        "hamesha"
+      ],
+      "sources": [
+        "Google Chrome Web Store Help",
+        "Chrome Web Store"
+      ]
+    },
+    "main_keyword": "Browser Extension Permission Sach India",
+    "related_keywords": [
+      "Extension Data Dekhta",
+      "data dekh sakta",
+      "permission mil sakti",
+      "extension roz use",
+      "baatein jaano",
+      "paisa bachega",
+      "extension lagao",
+      "permission padho",
+      "data padhne",
+      "permission screen dhyaan",
+      "use hata",
+      "har website"
+    ],
+    "search_terms": [
+      "browser extension permission sach india",
+      "browser extension aapka data dekh sakta hai",
+      "extension data dekhta",
+      "data dekh sakta",
+      "permission mil sakti",
+      "extension roz use",
+      "baatein jaano",
+      "paisa bachega",
+      "extension lagao",
+      "permission padho"
+    ],
+    "youtube": {
+      "title": "Browser Extension Permission Sach India | Extension Data Dekhta Hai, Extension Data Dekhta, data",
+      "description": "Browser Extension Permission Sach India: Kuch browser extensions ko har website ka data padhne aur badalne ki permission mil sakti hai; bharosemand developer ka extension lagao, permission padho, aur jo roz use nahi hota use hata do.\nIs video me Extension Data Dekhta, data dekh sakta, permission mil sakti, extension roz use, baatein jaano par detail hai.\nTopics: browser extension permission sach india, browser extension aapka data dekh sakta hai, extension data dekhta, data dekh sakta, permission mil sakti, extension roz use.\nSources: Google Chrome Web Store Help, Chrome Web Store.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#BrowserExtensionPermissionSachIndia #ExtensionDataDekhta #PermissionMilSakti #BaateinJaano",
+      "tags": [
+        "browser extension permission sach india",
+        "extension data dekhta",
+        "data dekh sakta",
+        "permission mil sakti",
+        "extension roz use",
+        "baatein jaano",
+        "paisa bachega",
+        "extension lagao",
+        "permission padho",
+        "data padhne",
+        "permission screen dhyaan",
+        "use hata",
+        "har website",
+        "browser extension aapka data dekh sakta hai",
+        "extension data dekhta hai"
+      ],
+      "hashtags": [
+        "#BrowserExtensionPermissionSachIndia",
+        "#ExtensionDataDekhta",
+        "#PermissionMilSakti",
+        "#BaateinJaano"
+      ]
+    },
+    "instagram": {
+      "caption": "Browser Extension Permission Sach India\n\nBrowser extension aapka data dekh sakta hai? 3 baatein jaano, paisa bachega, galti se bacho!\n\n• Kuch extensions ko har website ka data padhne aur badalne ki permission mil sakti hai\n\n• Translate jaise kaam ke liye bharosemand developer ka extension hi lagao, aur permission screen dhyaan se padho\n\n• Jo extension roz use nahi hota, use hata do, browser halka aur surakshit rahega\n\nAapka pick kaunsa hai? Comment me batao.\n\n#BrowserExtensionPermissionSachIndia #ExtensionDataDekhta #DataDekhSakta #PermissionMilSakti #ExtensionRozUse #BaateinJaano #PaisaBachega #ExtensionLagao #PermissionPadho #DataPadhne",
+      "hashtags": [
+        "#BrowserExtensionPermissionSachIndia",
+        "#ExtensionDataDekhta",
+        "#DataDekhSakta",
+        "#PermissionMilSakti",
+        "#ExtensionRozUse",
+        "#BaateinJaano",
+        "#PaisaBachega",
+        "#ExtensionLagao",
+        "#PermissionPadho",
+        "#DataPadhne"
+      ]
+    },
+    "facebook": {
+      "description": "Browser Extension Permission Sach India — Kuch browser extensions ko har website ka data padhne aur badalne ki permission mil sakti hai; bharosemand developer ka extension lagao, permission padho, aur jo roz use nahi hota use hata do.\n\nTranslate jaise kaam ke liye bharosemand developer ka extension hi lagao, aur permission screen dhyaan se padho Jo extension roz use nahi hota, use hata do, browser halka aur surakshit rahega\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#BrowserExtensionPermissionSachIndia #DataDekhSakta #ExtensionRozUse #ExtensionDataDekhta #PermissionMilSakti",
+      "hashtags": [
+        "#BrowserExtensionPermissionSachIndia",
+        "#DataDekhSakta",
+        "#ExtensionRozUse",
+        "#ExtensionDataDekhta",
+        "#PermissionMilSakti"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-08T04:35:17.157522+00:00"
+  }
 }
