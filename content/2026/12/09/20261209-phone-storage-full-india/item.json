@@ -1,0 +1,42 @@
+{
+  "id": "20261209-phone-storage-full-india",
+  "title": "Phone Storage Full India",
+  "summary": "Phone storage full ho to pehle Settings me sabse badi category dekho, bade video aur purane download backup check karke hatao, unused app archive karo, aur Clear Storage se bacho kyunki app data ud sakta hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Google Pixel Help — Free up space",
+      "url": "https://support.google.com/pixelphone/answer/2840863?hl=en&ref_topic=7084099",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Flagship Verdict — Free up storage on Android",
+      "url": "https://www.flagshipverdict.com/2026/12/free-up-storage-android.html",
+      "date": "2026-12-09"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-09T00:29:27.760915+00:00",
+  "updated_at": "2026-12-09T00:29:27.762764+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T00:29:27.760931+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-09T00:29:27.762108+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (9 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-09T00:29:27.762754+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
