@@ -15,9 +15,9 @@
       "date": "2026-12-09"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-09T00:29:27.760915+00:00",
-  "updated_at": "2026-12-09T01:11:17.540201+00:00",
+  "updated_at": "2026-12-09T17:10:30.001862+00:00",
   "history": [
     {
       "at": "2026-12-09T00:29:27.760931+00:00",
@@ -54,7 +54,198 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-09 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-09T17:10:30.001857+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ak1M4IZdYGdyoLyJOzRPA95\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "baC1c_z95EM",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/baC1c_z95EM"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Phone Storage Full India",
+      "related_keywords": [
+        "Clear Storage",
+        "Pehle Settings",
+        "jagah turant khaali",
+        "app data ud sakta",
+        "kyunki app data ud",
+        "bacho kyunki app data",
+        "purane download backup check",
+        "download backup check karke",
+        "backup check karke hatao",
+        "galtiyan band",
+        "unused app archive",
+        "duplicate file pehle hatao"
+      ],
+      "search_terms": [
+        "phone storage full india",
+        "phone storage full",
+        "clear storage",
+        "pehle settings",
+        "jagah turant khaali",
+        "app data ud sakta",
+        "kyunki app data ud",
+        "bacho kyunki app data",
+        "purane download backup check",
+        "download backup check karke"
+      ],
+      "entities": [
+        "Clear Storage",
+        "Pehle Settings"
+      ],
+      "key_points": [
+        "Pehle Settings me Storage kholo, sabse badi category dekho, andha delete mat karo",
+        "Bade video, purane download aur duplicate file pehle hatao, backup check karke",
+        "Jo app roz nahi chalate, use archive ya uninstall karo",
+        "Cache saaf kar sakte ho, lekin Clear Storage se app ka data ud sakta hai"
+      ],
+      "content_terms": [
+        "storage",
+        "full",
+        "phone",
+        "app",
+        "galtiyan",
+        "band",
+        "jagah",
+        "khaali",
+        "pehle",
+        "turant",
+        "setting",
+        "badi",
+        "category",
+        "bade",
+        "purane",
+        "download",
+        "backup",
+        "check",
+        "karke",
+        "hatao",
+        "archive",
+        "clear",
+        "data",
+        "ud",
+        "sakta",
+        "unused",
+        "bacho",
+        "kyunki",
+        "gaya",
+        "paisa",
+        "bachega",
+        "kholo",
+        "andha",
+        "delete",
+        "duplicate",
+        "file",
+        "roz",
+        "chalate",
+        "use",
+        "ya",
+        "uninstall",
+        "cache",
+        "saaf",
+        "sakte",
+        "lekin"
+      ],
+      "sources": [
+        "Google Pixel Help",
+        "Flagship Verdict"
+      ]
+    },
+    "main_keyword": "Phone Storage Full India",
+    "related_keywords": [
+      "Clear Storage",
+      "Pehle Settings",
+      "jagah turant khaali",
+      "app data ud sakta",
+      "kyunki app data ud",
+      "bacho kyunki app data",
+      "purane download backup check",
+      "download backup check karke",
+      "backup check karke hatao",
+      "galtiyan band",
+      "unused app archive",
+      "duplicate file pehle hatao"
+    ],
+    "search_terms": [
+      "phone storage full india",
+      "phone storage full",
+      "clear storage",
+      "pehle settings",
+      "jagah turant khaali",
+      "app data ud sakta",
+      "kyunki app data ud",
+      "bacho kyunki app data",
+      "purane download backup check",
+      "download backup check karke"
+    ],
+    "youtube": {
+      "title": "Phone Storage Full India | Clear Storage, Pehle Settings, jagah turant khaali",
+      "description": "Phone Storage Full India: Phone storage full ho to pehle Settings me sabse badi category dekho, bade video aur purane download backup check karke hatao, unused app archive karo, aur Clear Storage se bacho kyunki app data ud sakta hai.\nIs video me Clear Storage, Pehle Settings, jagah turant khaali, app data ud sakta, kyunki app data ud par detail hai.\nTopics: phone storage full india, phone storage full, clear storage, pehle settings, jagah turant khaali, app data ud sakta.\nSources: Google Pixel Help, Flagship Verdict.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#PhoneStorageFullIndia #ClearStorage #JagahTurantKhaali #KyunkiAppDataUd",
+      "tags": [
+        "phone storage full india",
+        "clear storage",
+        "pehle settings",
+        "jagah turant khaali",
+        "app data ud sakta",
+        "kyunki app data ud",
+        "bacho kyunki app data",
+        "purane download backup check",
+        "download backup check karke",
+        "backup check karke hatao",
+        "galtiyan band",
+        "unused app archive",
+        "duplicate file pehle hatao",
+        "phone storage full"
+      ],
+      "hashtags": [
+        "#PhoneStorageFullIndia",
+        "#ClearStorage",
+        "#JagahTurantKhaali",
+        "#KyunkiAppDataUd"
+      ]
+    },
+    "instagram": {
+      "caption": "Phone Storage Full India\n\nPhone storage full? Teen galtiyan band karo, jagah turant khaali hogi!\n\n• Pehle Settings me Storage kholo, sabse badi category dekho, andha delete mat karo\n\n• Bade video, purane download aur duplicate file pehle hatao, backup check karke\n\n• Jo app roz nahi chalate, use archive ya uninstall karo\n\nAapka pick kaunsa hai? Comment me batao.\n\n#PhoneStorageFullIndia #ClearStorage #PehleSettings #JagahTurantKhaali #AppDataUdSakta #KyunkiAppDataUd #BachoKyunkiAppData #PuraneDownloadBackupCheck #DownloadBackupCheckKarke #BackupCheckKarkeHatao",
+      "hashtags": [
+        "#PhoneStorageFullIndia",
+        "#ClearStorage",
+        "#PehleSettings",
+        "#JagahTurantKhaali",
+        "#AppDataUdSakta",
+        "#KyunkiAppDataUd",
+        "#BachoKyunkiAppData",
+        "#PuraneDownloadBackupCheck",
+        "#DownloadBackupCheckKarke",
+        "#BackupCheckKarkeHatao"
+      ]
+    },
+    "facebook": {
+      "description": "Phone Storage Full India — Phone storage full ho to pehle Settings me sabse badi category dekho, bade video aur purane download backup check karke hatao, unused app archive karo, aur Clear Storage se bacho kyunki app data ud sakta hai.\n\nBade video, purane download aur duplicate file pehle hatao, backup check karke Jo app roz nahi chalate, use archive ya uninstall karo\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#PhoneStorageFullIndia #PehleSettings #AppDataUdSakta #ClearStorage #JagahTurantKhaali",
+      "hashtags": [
+        "#PhoneStorageFullIndia",
+        "#PehleSettings",
+        "#AppDataUdSakta",
+        "#ClearStorage",
+        "#JagahTurantKhaali"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-09T17:10:25.825483+00:00"
+  }
 }
