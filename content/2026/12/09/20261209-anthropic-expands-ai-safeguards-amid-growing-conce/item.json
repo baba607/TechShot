@@ -1,0 +1,31 @@
+{
+  "id": "20261209-anthropic-expands-ai-safeguards-amid-growing-conce",
+  "title": "Anthropic expands AI safeguards amid growing concerns over encryption security - The Indian Express",
+  "summary": "Anthropic expands AI safeguards amid growing concerns over encryption security&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNGs0NXg5WVpBVVdHbk5JcFp4MjlzekNLNHl0WmEyaUhiQ29KMU5NR182dkl3bnB5cEwxUEZvWkpBTjlIUEEwLUw1VlptOThTaTdvVDVQandzSzQ4SEpTaTBXak1NekhFODh1OFpaU3F6V3RNSWk1VXh0ODJKQS0zY0hBdGg5dkN4LWRrNC1GZ2w3QnpHNjBxVVNlLW92aUllTzREWHdoX0FvV2xzWDhfZnlRMGdIb1NtQmdVWnNJYkdQUDB3aGdjMVBaa2h5ZGpWc2gwTVhaWGVvVnh3ekx2a2llLTJFWGdyQzc5ZV9B0gH0AUFVX3lxTE14dldNZ29DaEE2eHB3QXN0RXRidmR3VllPc216MGNkem9KYm56TE1WYWVTdmZYUHVMb0JSYkVPenNkdzhteGVvd3JzM0dIRlRTRllBQlpwcWRXNktGaUNZTkIxQnZ1azJpSGlRclhDZmp0ZG9OOWQ3cnZHSVNSQTV3WDI4bmxQTzZnNGVrc1dyc3Q1dmFHLTJTcGVFcXh2SHNEQi1xVi1IbHo1TDJaWW84OWpnOWVZSHlWZWVBSXVWazd3YlFJUVA5T1hESldqM2E3dHlUNDhBTm1wYXgwek5IYmJPYmE0RmFsXzJkcDdBTGJWYzU?oc=5",
+      "name": "Google News — Tech",
+      "date": "2026-12-09T02:31:28+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:20.965915+00:00",
+  "updated_at": "2026-12-09T06:53:20.966415+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:20.965920+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

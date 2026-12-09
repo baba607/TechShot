@@ -1,0 +1,31 @@
+{
+  "id": "20261209-amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgp",
+  "title": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini - Bloomberg",
+  "summary": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini&nbsp;&nbsp;Bloomberg",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb01IVDZEbzRudlg1WVFwWDk1VkF3WlZjOHVqM2JxYlZHM3pQZmRtelFYYUY1d3VuZzhIRnd5QmtvTnNub2tVcnFacHV4ekdpV1NUc1A5TEZ1TnE5a0FVdS1sd1hxcGd5dVhXSm5aOVlKdzRPaWd4MDJIbzltNjc5NHh1N0xYV0xFLVRsQW9rR1J2TXhvSnAzMlpyaEJvR1lfTGF1VVZsNjFJZGNOS2c?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-08T20:33:46+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:20.976322+00:00",
+  "updated_at": "2026-12-09T06:53:20.976664+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:20.976326+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

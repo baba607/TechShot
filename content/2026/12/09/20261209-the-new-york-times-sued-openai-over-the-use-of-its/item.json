@@ -1,0 +1,31 @@
+{
+  "id": "20261209-the-new-york-times-sued-openai-over-the-use-of-its",
+  "title": "The New York Times sued OpenAI over the use of its journalism to train ChatGPT; it has now sued Elon Musk - The Times of India",
+  "summary": "The New York Times sued OpenAI over the use of its journalism to train ChatGPT; it has now sued Elon Musk&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxObk5JbWtwdk9vcHpiOEVBUTN6TUg4RjZTVC15b3R2bmtXN1RZWVR4NktEVjItNTZKNkhvS000TndTbEFQX3I5aW8wNUcycExZbUdRTkdxMl9nV3laakdqbVF2aTFIZ2RNNmd4Q1VOZnlnaTYxZDBxblFqMWl6eGtBdUQtWS1aSTR5dHBkQk9vR2JYTHNRbkwzMkJXOEF2NXMwbURXc3p4MDZFN2hSLW04NkxXeTJuM092dS1iRUsteFpPOFNMeDFRQlVlQS05ZW9DXzVRWDNUeEhScXJEOWNwNG12SVFPY0xoV2lTSTNMUWVOVmJlR0MxTUtYZHFqV2szekVaSVhjcC1sem5qR0NtWkx1Zk94VWFQV1I3NTFVUjI2TU0xU1VqY1g4ZGo4RzU1TzF3QkQ0Q0xYNDY4X05SYnFmNEZsZU5Fd1N5V0NzcHJkcGMzNUx1bzRsN2dyWlF0WDh5cjhqd2VzR2xRcUEzc3YxMVNiZHB0ejNhaE1vQ2tjYVFtak9mc2VrTlM0ZFXSAZQDQVVfeXFMT19GaXU0d215eGtqMlV1R29IQW8tZTQ1T0p0T25CX00zMGNtOGRwNlJpR2NqMzBPbW5zanA5OWtXaWZVMlNCS0dMTzRZV29KYWxTWlB2UkVOZlFNdXBOc2RmUWhaUnUxcVZ0eEEtNS03T2Q0Sl9Vd3VQOGZXS1hSeTg0WjNtQ3BRYUVYOGl4M2xRa1ZncmFHcm1CR1RmbTNhM3V2enBpR1FsWDcwenlHNnN3M2pnNTUyT2FwUWxBRmlWT0VKUjZaamFKZmN2bnZIMEp0VXZyR2Q0LVRiSEpJcFZIX2pDeXFScThFVnRITmNvYlBPVkI2ek82UzJiOTJZdFg1a1FrMi1KaE5mYVFzUjZyQ1VDcWlMUEttbVpBLTdHLTBRTVBQTXlOaWluUHkxeG4tQjloemN6ZXQ5U00xWjBQZTV3S1E2LXpSRDljQ0FxWjhjdEFINWtPNURkY0ZUMW1lNEF0RW9iYnR6TEpuZ0xRNWxKaEhSMTU2QVNPQW1OV05jeS1WbnBHRHlfX2gwektXcDc?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-08T08:43:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:20.996702+00:00",
+  "updated_at": "2026-12-09T06:53:20.997086+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:20.996706+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

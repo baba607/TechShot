@@ -1,0 +1,31 @@
+{
+  "id": "20261209-openai-is-giving-chatgpt-dots-their-own-email-addr",
+  "title": "OpenAI is giving ChatGPT Dots their own email addresses - Android Authority",
+  "summary": "OpenAI is giving ChatGPT Dots their own email addresses&nbsp;&nbsp;Android Authority",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15bWpDNE9tVHFMYzJXRUk0cjdOZUdRYUZpWXktQks4ZV9oOE5YZTg5RVhMaTdvaC1URzFkX1lJQ1ZTdjBGUjU5S3o4TGNndjcwTDVFdVowNFBRR2FwcTc0d1VQVjFCejF4UFlycXhIc0NGMTliVWo0?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-09T04:18:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:21.017546+00:00",
+  "updated_at": "2026-12-09T06:53:21.017856+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:21.017550+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

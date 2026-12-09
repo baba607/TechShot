@@ -1,0 +1,31 @@
+{
+  "id": "20261209-openai-launches-chatgpt-for-real-estate-with-partn",
+  "title": "OpenAI launches ChatGPT for Real Estate with partner tools for staging and closings - RuntimeWire",
+  "summary": "OpenAI launches ChatGPT for Real Estate with partner tools for staging and closings&nbsp;&nbsp;RuntimeWire",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTVuczB3S0tEN2F1WFpPTnJ6alNBcUk5Tmp3bHhVTjJ6VXdsN3hoSjhiM0VQSUpVdGRmd09vNFh4Mm9TY0Z1R1FkSEx5dGx5VTlKcUd6SjFrNFYxZzV3eFl5azlNcEtrdmVJSlZYM1RQZTM3b3o3YUxSMDdNbGFrcE53R3BDVWFMLW8wSDgtRXV6YW03MThSb1lsN2xKTkVBdGNCeUd0OW1jdw?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-08T20:43:03+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:21.163477+00:00",
+  "updated_at": "2026-12-09T06:53:21.163780+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:21.163480+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

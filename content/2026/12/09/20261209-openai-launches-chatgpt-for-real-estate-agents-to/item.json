@@ -1,0 +1,31 @@
+{
+  "id": "20261209-openai-launches-chatgpt-for-real-estate-agents-to",
+  "title": "OpenAI launches ChatGPT for real estate agents to simplify property deals - Inshorts",
+  "summary": "OpenAI launches ChatGPT for real estate agents to simplify property deals&nbsp;&nbsp;Inshorts",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnk1UzdocGVraG1pdUdrMFphR0U5ekg0NXdlRXpTLWhpUUtRc2E2YnJLMmZsaWFDN3VTa3VoVTlQMjc2d2UwaEFxS1VyRHRUYUFfV29qZ2R5Qk1wdWRVdE5jV2tzSEZxS0RjN3J6Tll6QVJudlhqRGVqekM3Um1jVGdPNkxEa2djakVDMU9mZ3l5NlRTS19meHBEZXVQX2V3VVdSZFFkaDhfRDlrWUFDMTFVZTJQNHc?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-09T06:40:14+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:21.007261+00:00",
+  "updated_at": "2026-12-09T06:53:21.007601+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:21.007265+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261209-i-used-gemini-and-chatgpt-to-organize-my-holiday-t",
+  "title": "I used Gemini and ChatGPT to organize my holiday travels; here's which one worked better - Android Police",
+  "summary": "I used Gemini and ChatGPT to organize my holiday travels; here's which one worked better&nbsp;&nbsp;Android Police",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjV4YUpuNWtwQlJ3ZnI0TFczVG5sSGR0MjlCbmcza1pYRUxEeW5mOUMyMlloQy05UUJWQWNXVUNFRDFicVplTWZfU2p2RU1fd3E4OWZYWXRNR29YQjY0SS1xR3FKOVhkemM4bHZzc0J6Q0FqU3RvWmxLdU5YNU1pVmNkQ1BzY1hEdHRDT21BZUFGSFJUS0s4LU9WdTdZZkVOVTRHaHFhcDdaMk1aRHA4QXVRclRkOFdT?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-08T11:00:10+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:20.986452+00:00",
+  "updated_at": "2026-12-09T06:53:20.986789+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:20.986456+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

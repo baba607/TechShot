@@ -1,0 +1,31 @@
+{
+  "id": "20261209-openai-s-3bn-chatgpt-ad-run-rate-came-from-a-singl",
+  "title": "OpenAI's $3bn ChatGPT ad run rate came from a single Cyber Monday - PPC Land",
+  "summary": "OpenAI's $3bn ChatGPT ad run rate came from a single Cyber Monday&nbsp;&nbsp;PPC Land",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGhXcVQxQ0lrMnJ1emlBa1VuMDJWMXUyNmJXd2Q4ZmdQeWUxdGtBMWhBUk1HYjBrV25yMUxVYS00WUdpbklmb3hGczNYeUJhdk5lN0dpYzdSMmdSZHRESUQ1dG5HZWRhMW9uRVdBQk1yMXJWZUVKRXBMV0FzT0IwWlBfZlplNTJI?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-08T21:07:10+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-09T06:53:21.173539+00:00",
+  "updated_at": "2026-12-09T06:53:21.173828+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T06:53:21.173543+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
