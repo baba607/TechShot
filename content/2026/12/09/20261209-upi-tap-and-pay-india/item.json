@@ -1,0 +1,42 @@
+{
+  "id": "20261209-upi-tap-and-pay-india",
+  "title": "UPI Tap And Pay India",
+  "summary": "UPI Tap and Pay me NFC phone compatible machine se tap hota hai; paanch hazaar rupaye tak bina PIN ho sakta hai, zyada par PIN lagega, lekin har phone app aur dukaan par support abhi zaroori nahi.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Gadgets Now — NPCI Tap-to-Pay for UPI",
+      "url": "https://gadgetsnow.indiatimes.com/tech-news/npci-introduces-tap-to-pay-for-upi-limits-offline-mode-and-my-upi-dashboard-explained/amp_articleshow/134047384.cms",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Indian Hot Deal — UPI Tap and Pay guide",
+      "url": "https://indianhotdeal.com/upi-tap-and-pay/",
+      "date": "2026-12-09"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-09T00:29:27.764758+00:00",
+  "updated_at": "2026-12-09T00:29:27.766052+00:00",
+  "history": [
+    {
+      "at": "2026-12-09T00:29:27.764767+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-09T00:29:27.765515+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (9 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-09T00:29:27.766044+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
