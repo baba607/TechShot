@@ -1,0 +1,42 @@
+{
+  "id": "20261210-wifi-slow-router-jagah-india",
+  "title": "WiFi Slow Router Jagah India",
+  "summary": "WiFi slow ho to router ki jagah sabse pehle check karo: beech me unchi khuli jagah, deewar/metal/microwave se door; paas me 5 GHz tez, door ke kamre me 2.4 GHz zyada range deta hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "University of the Incarnate Word — Internet Connectivity Troubleshooting",
+      "url": "https://help.uiw.edu/support/solutions/articles/17000169295-internet-connectivity-troubleshooting",
+      "date": "2026-01-16"
+    },
+    {
+      "name": "Duke OIT — Home and Wireless Network Tips",
+      "url": "https://oit.duke.edu/help/articles/kb0032708/",
+      "date": "2026-12-10"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-10T00:28:46.565758+00:00",
+  "updated_at": "2026-12-10T00:28:46.566630+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T00:28:46.565774+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-10T00:28:46.566282+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (10 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-10T00:28:46.566624+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
