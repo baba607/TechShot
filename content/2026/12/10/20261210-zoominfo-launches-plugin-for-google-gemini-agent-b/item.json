@@ -1,0 +1,31 @@
+{
+  "id": "20261210-zoominfo-launches-plugin-for-google-gemini-agent-b",
+  "title": "ZoomInfo launches plugin for Google Gemini agent By Investing.com - Investing.com India",
+  "summary": "ZoomInfo launches plugin for Google Gemini agent By Investing.com&nbsp;&nbsp;Investing.com India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZE50WTNvZXNRdVBNUFlvdEJXR0lmbEg1LWVlNlFTbTNDekU2cW9HRUY3RVk4T1BhOHh4REhZRVdnckduNXJBamZqZ0llaFdYampKMXZ3c3VMUU1ZNmlWYU5EMm9qUFhQTHF3Wk5hMVZJT19KU3VyRllVSS01R0ZTbE5jTTZ2ck01MXhXcUN0UkVlMnMzeDVyVkZsbmNsR1JFa0x5cTc3c09IcGNzMGc?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-09T14:56:57+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-10T10:33:47.178333+00:00",
+  "updated_at": "2026-12-10T10:33:47.178664+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T10:33:47.178337+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

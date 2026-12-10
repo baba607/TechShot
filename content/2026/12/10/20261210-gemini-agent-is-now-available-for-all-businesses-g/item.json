@@ -1,0 +1,31 @@
+{
+  "id": "20261210-gemini-agent-is-now-available-for-all-businesses-g",
+  "title": "Gemini agent is now available for all businesses globally: Google CEO Sundar Pichai highlights 5 key poin - The Times of India",
+  "summary": "Gemini agent is now available for all businesses globally: Google CEO Sundar Pichai highlights 5 key poin&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNaDQwYWJ5Nlp4U3VoVFZlVk82R1dUREJzbjJNcmRxazJ4cTJqOWJ4WnR3UndMQUp1WHFlalpKUlJnMW4yWDJTYVBOaFBibEJJS2NSZmF3bHBVRlhQczRxeWRRWml4WXhnemlZVFpiUURSbC1vVHlOV2hkNFJVMmsyMmgzeHR6MzZNZ0czZGlnQkliU2M4ZTRuamZzcllxSldfMWpTMEdCMlZ5U1E1UXlTN0NvVTJWMFB1aXNMLWNpS2N5elA3aG5KRmVKWXBFdnBKbDNBTHN1NV9uS2tNY1RfbXhFekJudnp2UlZ6RlJzb0dRNEFlTVdGYzhjQTZXcnp0dEF0YUxRVUxpMjA5eTMtSXZ3RzJIbVUt0gGeAkFVX3lxTE4zU1ozY0RRcmpGcUxpRGdOaWNIc1ltVUUybG5WTEN4MUx5Qzh4Y2RONUY1TnU1ckFiQ3J2NlExZmZQYVlKVTduNDFzQzZLc2o0cENwLU1zQVNCMGlPVnVKckNFQXZ6MmVORTJNY3V1NVRVQ1dKdmRBZm02cEpNZHVodEdfVHE1UkVpdzdoRjNZOHQyZ1VWYkxITGgyd2RDa1QxMFpqVlFFdHF3SWI5dkhCNDVFOUtlOEc5RTRydWlTUEZhTEFjX01WMFNaY0RHa3FCUmVOVTNleTRSajJMSTJWcTc3LVRKcGNFcm1lZ2YzNkN6SjhmTGY0RE5xTTVBN2VycmNJdEt0OGYwSUxvdDlzSWwwcU1zdnFJR0l1YlE?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-09T14:44:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-10T10:33:47.141826+00:00",
+  "updated_at": "2026-12-10T10:33:47.142182+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T10:33:47.141830+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

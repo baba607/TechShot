@@ -1,0 +1,31 @@
+{
+  "id": "20261210-google-launches-global-rollout-of-gemini-ai-agent",
+  "title": "Google Launches Global Rollout of Gemini AI Agent for Enterprises - ForkLog",
+  "summary": "Google Launches Global Rollout of Gemini AI Agent for Enterprises&nbsp;&nbsp;ForkLog",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYV9MZEdHeld6cGhhZTdoVF90cnpxRkNRWDlHVmFGUzRUbjVRR1pDa1FJRlNRWTQxUGlsQVp6eU9wcEV0Y1loZUFNRHJsUWM4d3phV2VJOE5NaWhkSTJDZFdtalhRNXRyWjIzbU5oVVgyaXVCTURBSml3RlhaSlRqb2Q5TGVnd21sT0pCM0JKcEJfVWM?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-09T16:28:16+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-10T10:33:47.169132+00:00",
+  "updated_at": "2026-12-10T10:33:47.169443+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T10:33:47.169136+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

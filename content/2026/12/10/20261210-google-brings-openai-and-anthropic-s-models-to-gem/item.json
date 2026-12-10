@@ -1,0 +1,31 @@
+{
+  "id": "20261210-google-brings-openai-and-anthropic-s-models-to-gem",
+  "title": "Google Brings OpenAI and Anthropic’s Models to Gemini Agent - Analytics India Magazine",
+  "summary": "Google Brings OpenAI and Anthropic’s Models to Gemini Agent&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0d2akdCSzR3cEwtb3lkOHJwa2pGcnBFaVdCaUZ0LXV1QlYwTXNLZlZDWjlVUDU3RGFiMTNMZzFRYjg5Qk1RMGZRRkhxMG1UcG0zcGIxUk9YdDBaNE9jNzA5ZnhRLTV1Y0pEeXlQSWhnaThDYm91QU4tUDRXUUZLd0JaOWwwMTlCNk1WVTBYVHlSV09rclFjQmVkVVA?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-10T06:02:30+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-10T10:33:47.123486+00:00",
+  "updated_at": "2026-12-10T10:33:47.123821+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T10:33:47.123490+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

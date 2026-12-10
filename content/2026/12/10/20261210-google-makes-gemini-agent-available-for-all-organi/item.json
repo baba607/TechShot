@@ -1,0 +1,31 @@
+{
+  "id": "20261210-google-makes-gemini-agent-available-for-all-organi",
+  "title": "Google makes Gemini agent available for all organisations: All you need to know about it - The Times of India",
+  "summary": "Google makes Gemini agent available for all organisations: All you need to know about it&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOGgzVDZrcFMxZ3V3cXQ3ck5lcnBmNDVXOTVnbzFBdHQzZFpYeHFDd1lOVm1TRjNaRkgtS3ItRV91c29IX3Rod0NiRjlhNGduVVJWeGdUZi1pYktiRE8tVVZGSWZzQmtoOXo5a0ExNmRrUDBXcHc1T0NCdkVaLTE1RktOSEhqWEprVVFUenRHZ2R6S3JaOHZaRV9YWmRMb0pma2FFazBoRURVZTV5dmNIMmIyVDB6YmVRcTJvRENmMGI3djJRRnNhQm9tWml1RE12TDBYTjZkTXJ6NlRNeFN1dTNoWElyei13ZEc2MmxLRHY3cTR0QlFlbnVIM2ZYVFnSAYQCQVVfeXFMTklTSmNFQzc2M1RIS3JWUVRRT3JGS19mNHlKQnlKR0FTbDRsZVdTTngtUXV2VDd0aUZmV2RtaHlWNVpqTl8zTXQ5a1pBR3pTMXNfRjM2RzhmbHFaV1VPYU14V3JjQUp5ZUh6NFhvSy1EVUxNNkJ3RnUzUlJOTHpMZXRsRkw5c0RvdkdHNnB4cUpSQ3V2c0ZyN1JuRUpiZzVYdEpVMVlta3RtVGVrMTRJVGVoTlRJeVh2N1p6M0VoaVFnR0QtcEp1ODdDNWlyRnBvNE9Cal9Qc2R2TlhheTVlTTcxZTVjLXRVOUZQQjk3OVpFU0RCenBlV0YxVGNGRGt3bkFsTnI?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-09T14:50:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-10T10:33:47.132589+00:00",
+  "updated_at": "2026-12-10T10:33:47.132951+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T10:33:47.132594+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

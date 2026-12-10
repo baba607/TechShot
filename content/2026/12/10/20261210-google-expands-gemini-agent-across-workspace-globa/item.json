@@ -1,0 +1,31 @@
+{
+  "id": "20261210-google-expands-gemini-agent-across-workspace-globa",
+  "title": "Google expands Gemini agent across Workspace globally, with more model choice - The Indian Express",
+  "summary": "Google expands Gemini agent across Workspace globally, with more model choice&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa25IeEU0Y0hFcVotOHEwaFlJR3dUd1lFbXpNQ2llTk5zeVU3UnNab1dEdUlsc2pmYmlsbXVLN0dNQmFBdV9UMW9nN1U5ZWY0U2FONnE3MW9nT293Zkd0SW9vZi1uX0o3ZmU2cTFwcENPRk51N3ZiUndQaTlEZ21DendFb09pd3g2ck1TNjRzeDN6RUdnOWs5OTE2TTlPS2ZiRVZsRENDZ2UxeGVQLW9CdVlvWWF3b2FXdEIzTDRFUF9MalHSAcoBQVVfeXFMTUJCOWwySndfZEFGdnl0UlJTdU5WOUE3clg4Q3J6RXg2eEZieEREaEdINnJQTnYtTENsWFdnT3MySVZENnNWcS1kSFVFMEl5Z2xMdG5pWlVVWVotRW4wMWIweHhHV0g5ckhlRHUtTnhaWjdoaGw1bDdMOThDN3dqaXZURlREb2pQbmVVZnJBcWRURUY4TFNFaHdhRzFySHp4VmdfMUJBX2lEaFBIZlVUb3pwVWN3d19PZnBhdkFJb3N2bFRKdlY2YXN2dw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-09T14:30:38+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-10T10:33:47.151003+00:00",
+  "updated_at": "2026-12-10T10:33:47.151332+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T10:33:47.151006+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
