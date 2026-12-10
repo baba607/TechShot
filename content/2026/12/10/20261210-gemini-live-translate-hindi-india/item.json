@@ -1,0 +1,42 @@
+{
+  "id": "20261210-gemini-live-translate-hindi-india",
+  "title": "Gemini Live Translate Hindi India",
+  "summary": "Google ka Gemini 4 Live Translate 70 se zyada bhashao me boli hui baat live dusri bhasha me sunata hai, English-Hindi natural phrasing ke saath; Google Translate app me Android/iOS par rollout ho raha hai, kisi bhi headphone ke saath.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Google Blog — Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Times of India — Google launches Gemini 4 Live and Translate",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-gemini-4-live-and-translate-ceo-sundar-pichai-highlights-faster-ai-conversations/articleshow/136409301.cms",
+      "date": "2026-12-03"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-10T00:28:42.822278+00:00",
+  "updated_at": "2026-12-10T00:28:42.823503+00:00",
+  "history": [
+    {
+      "at": "2026-12-10T00:28:42.822295+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-10T00:28:42.823098+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (10 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-10T00:28:42.823497+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
