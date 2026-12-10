@@ -15,9 +15,9 @@
       "date": "2026-12-03"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-10T00:28:42.822278+00:00",
-  "updated_at": "2026-12-10T00:38:40.805664+00:00",
+  "updated_at": "2026-12-10T18:43:42.885853+00:00",
   "history": [
     {
       "at": "2026-12-10T00:28:42.822295+00:00",
@@ -54,7 +54,203 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-10 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-10T18:43:42.885847+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ai1gitlRYV0z4GLKW2TdZKt\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "Hg8vs16bXsk",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/Hg8vs16bXsk"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Gemini Live Translate Hindi India",
+      "related_keywords": [
+        "Google Translate",
+        "English Suno Hindi Samjho",
+        "Gemini Live Translate kyun",
+        "Live Translate 70",
+        "baat live dusri bhasha",
+        "boli hui baat live",
+        "hui baat live dusri",
+        "update karke Live Translate",
+        "karke Live Translate option",
+        "Live Translate option check",
+        "Live Translate sattar",
+        "App update karke Live"
+      ],
+      "search_terms": [
+        "gemini live translate hindi india",
+        "gemini live translate kyun",
+        "google translate",
+        "english suno hindi samjho",
+        "live translate 70",
+        "baat live dusri bhasha",
+        "boli hui baat live",
+        "hui baat live dusri",
+        "update karke live translate"
+      ],
+      "entities": [
+        "Gemini 4 Live Translate 70",
+        "Google Translate",
+        "English Suno Hindi Samjho",
+        "Google ka Gemini 4 Live",
+        "Translate app me Android iOS",
+        "Android iOS par rollout"
+      ],
+      "key_points": [
+        "Google ka Gemini chaar Live Translate sattar se zyada bhashao me boli hui baat turant dusri bhasha me suna sakta hai",
+        "English se Hindi jaise mushkil jode par bhi roz wali natural bhasha ka daava hai",
+        "Ye Google Translate app me Android aur iPhone par dheere dheere aa raha hai, kisi bhi headphone ke saath",
+        "App update karke Live Translate option check karo"
+      ],
+      "content_terms": [
+        "translate",
+        "live",
+        "gemini",
+        "google",
+        "kyun",
+        "sach",
+        "jaano",
+        "galti",
+        "bacho",
+        "paisa",
+        "bachega",
+        "bhasha",
+        "app",
+        "english",
+        "bhashao",
+        "boli",
+        "hui",
+        "baat",
+        "dusri",
+        "natural",
+        "android",
+        "raha",
+        "kisi",
+        "headphone",
+        "suno",
+        "samjho",
+        "70",
+        "sunata",
+        "english-hindi",
+        "phrasing",
+        "ios",
+        "rollout",
+        "dheere",
+        "sattar",
+        "turant",
+        "suna",
+        "sakta",
+        "jaise",
+        "mushkil",
+        "jode",
+        "roz",
+        "daava",
+        "iphone",
+        "aa",
+        "karke",
+        "option",
+        "check"
+      ],
+      "sources": [
+        "Google Blog",
+        "Times of India"
+      ]
+    },
+    "main_keyword": "Gemini Live Translate Hindi India",
+    "related_keywords": [
+      "Google Translate",
+      "English Suno Hindi Samjho",
+      "Gemini Live Translate kyun",
+      "Live Translate 70",
+      "baat live dusri bhasha",
+      "boli hui baat live",
+      "hui baat live dusri",
+      "update karke Live Translate",
+      "karke Live Translate option",
+      "Live Translate option check",
+      "Live Translate sattar",
+      "App update karke Live"
+    ],
+    "search_terms": [
+      "gemini live translate hindi india",
+      "gemini live translate kyun",
+      "google translate",
+      "english suno hindi samjho",
+      "live translate 70",
+      "baat live dusri bhasha",
+      "boli hui baat live",
+      "hui baat live dusri",
+      "update karke live translate"
+    ],
+    "youtube": {
+      "title": "Gemini Live Translate Hindi India | Gemini 4 Live Translate 70, Google Translate, English Suno",
+      "description": "Gemini Live Translate Hindi India: Google ka Gemini 4 Live Translate 70 se zyada bhashao me boli hui baat live dusri bhasha me sunata hai, English-Hindi natural phrasing ke saath; Google Translate app me Android/iOS par rollout ho raha hai, kisi bhi headphone ke saath.\nIs video me Google Translate, English Suno Hindi Samjho, Gemini Live Translate kyun, Live Translate 70, baat live dusri bhasha par detail hai.\nTopics: gemini live translate hindi india, gemini live translate kyun, google translate, english suno hindi samjho, live translate 70, baat live dusri bhasha.\nSources: Google Blog, Times of India.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#GeminiLiveTranslateHindiIndia #Gemini4LiveTranslate70 #EnglishSunoHindiSamjho #TranslateAppAndroidIOs",
+      "tags": [
+        "gemini live translate hindi india",
+        "google translate",
+        "english suno hindi samjho",
+        "gemini live translate kyun",
+        "live translate 70",
+        "baat live dusri bhasha",
+        "boli hui baat live",
+        "hui baat live dusri",
+        "update karke live translate",
+        "karke live translate option",
+        "live translate option check",
+        "live translate sattar",
+        "app update karke live",
+        "gemini 4 live translate 70",
+        "google ka gemini 4 live"
+      ],
+      "hashtags": [
+        "#GeminiLiveTranslateHindiIndia",
+        "#Gemini4LiveTranslate70",
+        "#EnglishSunoHindiSamjho",
+        "#TranslateAppAndroidIOs"
+      ]
+    },
+    "instagram": {
+      "caption": "Gemini Live Translate Hindi India\n\nGemini Live Translate kyun? Sach jaano, galti se bacho, paisa bachega!\n\n• Google ka Gemini chaar Live Translate sattar se zyada bhashao me boli hui baat turant dusri bhasha me suna sakta hai\n\n• English se Hindi jaise mushkil jode par bhi roz wali natural bhasha ka daava hai\n\n• Ye Google Translate app me Android aur iPhone par dheere dheere aa raha hai, kisi bhi headphone ke saath\n\nAapka pick kaunsa hai? Comment me batao.\n\n#GeminiLiveTranslateHindiIndia #Gemini4LiveTranslate70 #GoogleTranslate #EnglishSunoHindiSamjho #GoogleGemini4Live #TranslateAppAndroidIOs #AndroidIOsRollout #GeminiLiveTranslateKyun #BaatLiveDusriBhasha #BoliHuiBaatLive",
+      "hashtags": [
+        "#GeminiLiveTranslateHindiIndia",
+        "#Gemini4LiveTranslate70",
+        "#GoogleTranslate",
+        "#EnglishSunoHindiSamjho",
+        "#GoogleGemini4Live",
+        "#TranslateAppAndroidIOs",
+        "#AndroidIOsRollout",
+        "#GeminiLiveTranslateKyun",
+        "#BaatLiveDusriBhasha",
+        "#BoliHuiBaatLive"
+      ]
+    },
+    "facebook": {
+      "description": "Gemini Live Translate Hindi India — Google ka Gemini 4 Live Translate 70 se zyada bhashao me boli hui baat live dusri bhasha me sunata hai, English-Hindi natural phrasing ke saath; Google Translate app me Android/iOS par rollout ho raha hai, kisi bhi headphone ke saath.\n\nEnglish se Hindi jaise mushkil jode par bhi roz wali natural bhasha ka daava hai Ye Google Translate app me Android aur iPhone par dheere dheere aa raha hai, kisi bhi headphone ke saath\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#GeminiLiveTranslateHindiIndia #GoogleTranslate #GoogleGemini4Live #Gemini4LiveTranslate70 #EnglishSunoHindiSamjho",
+      "hashtags": [
+        "#GeminiLiveTranslateHindiIndia",
+        "#GoogleTranslate",
+        "#GoogleGemini4Live",
+        "#Gemini4LiveTranslate70",
+        "#EnglishSunoHindiSamjho"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-10T18:43:40.813939+00:00"
+  }
 }
