@@ -15,9 +15,9 @@
       "date": "2026-12-09"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-09T00:29:27.764758+00:00",
-  "updated_at": "2026-12-09T01:11:17.547106+00:00",
+  "updated_at": "2026-12-10T04:26:24.838020+00:00",
   "history": [
     {
       "at": "2026-12-09T00:29:27.764767+00:00",
@@ -54,7 +54,193 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-09 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-10T04:26:24.838014+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A5nvievdL3Ejec6kUyKPmiN\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "nu_OJJux2ek",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/nu_OJJux2ek"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "UPI Tap And Pay India",
+      "related_keywords": [
+        "Qr Bina Upi Payment",
+        "UPI payment kyun",
+        "Phone tap",
+        "NFC phone compatible machine",
+        "lekin har phone app",
+        "tak bina PIN payment",
+        "Sach jaano",
+        "paisa bachega",
+        "support abhi zaroori",
+        "PIN lagega",
+        "suvidha abhi mile",
+        "amount hamesha dhyaan"
+      ],
+      "search_terms": [
+        "upi tap and pay india",
+        "phone tap se upi payment kyun",
+        "upi tap and pay india price",
+        "qr bina upi payment price",
+        "qr bina upi payment",
+        "upi payment kyun",
+        "phone tap",
+        "nfc phone compatible machine",
+        "lekin har phone app",
+        "tak bina pin payment",
+        "sach jaano",
+        "paisa bachega"
+      ],
+      "entities": [
+        "Qr Bina Upi Payment"
+      ],
+      "key_points": [
+        "UPI Tap and Pay me NFC wala phone compatible machine se chhoota hai",
+        "Paanch hazaar rupaye tak bina PIN payment ho sakta hai, zyada par PIN lagega",
+        "Har phone, app aur dukaan par ye suvidha abhi mile, ye zaroori nahi",
+        "Pehle app aur machine par support check karo, amount hamesha dhyaan se dekho"
+      ],
+      "content_terms": [
+        "upi",
+        "tap",
+        "pay",
+        "phone",
+        "payment",
+        "bina",
+        "pin",
+        "kyun",
+        "sach",
+        "jaano",
+        "galti",
+        "bacho",
+        "paisa",
+        "bachega",
+        "machine",
+        "app",
+        "nfc",
+        "compatible",
+        "tak",
+        "sakta",
+        "lagega",
+        "har",
+        "dukaan",
+        "support",
+        "abhi",
+        "zaroori",
+        "qr",
+        "lekin",
+        "chhoota",
+        "suvidha",
+        "mile",
+        "pehle",
+        "check",
+        "amount",
+        "hamesha",
+        "dhyaan"
+      ],
+      "sources": [
+        "Gadgets Now",
+        "Indian Hot Deal"
+      ]
+    },
+    "main_keyword": "UPI Tap And Pay India",
+    "related_keywords": [
+      "Qr Bina Upi Payment",
+      "UPI payment kyun",
+      "Phone tap",
+      "NFC phone compatible machine",
+      "lekin har phone app",
+      "tak bina PIN payment",
+      "Sach jaano",
+      "paisa bachega",
+      "support abhi zaroori",
+      "PIN lagega",
+      "suvidha abhi mile",
+      "amount hamesha dhyaan"
+    ],
+    "search_terms": [
+      "upi tap and pay india",
+      "phone tap se upi payment kyun",
+      "upi tap and pay india price",
+      "qr bina upi payment price",
+      "qr bina upi payment",
+      "upi payment kyun",
+      "phone tap",
+      "nfc phone compatible machine",
+      "lekin har phone app",
+      "tak bina pin payment",
+      "sach jaano",
+      "paisa bachega"
+    ],
+    "youtube": {
+      "title": "UPI Tap And Pay India | Qr Bina Upi Payment, UPI payment kyun, Phone tap",
+      "description": "UPI Tap And Pay India: UPI Tap and Pay me NFC phone compatible machine se tap hota hai; paanch hazaar rupaye tak bina PIN ho sakta hai, zyada par PIN lagega, lekin har phone app aur dukaan par support abhi zaroori nahi.\nIs video me Qr Bina Upi Payment, UPI payment kyun, Phone tap, NFC phone compatible machine, lekin har phone app par detail hai.\nTopics: upi tap and pay india, phone tap se upi payment kyun, upi tap and pay india price, qr bina upi payment price, qr bina upi payment, upi payment kyun.\nSources: Gadgets Now, Indian Hot Deal.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#UpiTapPayIndia #QrBinaUpiPayment #PhoneTap #LekinHarPhoneApp",
+      "tags": [
+        "upi tap and pay india",
+        "qr bina upi payment",
+        "upi payment kyun",
+        "phone tap",
+        "nfc phone compatible machine",
+        "lekin har phone app",
+        "tak bina pin payment",
+        "sach jaano",
+        "paisa bachega",
+        "support abhi zaroori",
+        "pin lagega",
+        "suvidha abhi mile",
+        "amount hamesha dhyaan",
+        "phone tap se upi payment kyun",
+        "upi tap and pay india price"
+      ],
+      "hashtags": [
+        "#UpiTapPayIndia",
+        "#QrBinaUpiPayment",
+        "#PhoneTap",
+        "#LekinHarPhoneApp"
+      ]
+    },
+    "instagram": {
+      "caption": "UPI Tap And Pay India\n\nPhone tap se UPI payment kyun? Sach jaano, galti se bacho, paisa bachega!\n\n• UPI Tap and Pay me NFC wala phone compatible machine se chhoota hai\n\n• Paanch hazaar rupaye tak bina PIN payment ho sakta hai, zyada par PIN lagega\n\n• Har phone, app aur dukaan par ye suvidha abhi mile, ye zaroori nahi\n\nAapka pick kaunsa hai? Comment me batao.\n\n#UpiTapPayIndia #QrBinaUpiPayment #UpiPaymentKyun #PhoneTap #NfcPhoneCompatibleMachine #LekinHarPhoneApp #TakBinaPinPayment #SachJaano #PaisaBachega #SupportAbhiZaroori",
+      "hashtags": [
+        "#UpiTapPayIndia",
+        "#QrBinaUpiPayment",
+        "#UpiPaymentKyun",
+        "#PhoneTap",
+        "#NfcPhoneCompatibleMachine",
+        "#LekinHarPhoneApp",
+        "#TakBinaPinPayment",
+        "#SachJaano",
+        "#PaisaBachega",
+        "#SupportAbhiZaroori"
+      ]
+    },
+    "facebook": {
+      "description": "UPI Tap And Pay India — UPI Tap and Pay me NFC phone compatible machine se tap hota hai; paanch hazaar rupaye tak bina PIN ho sakta hai, zyada par PIN lagega, lekin har phone app aur dukaan par support abhi zaroori nahi.\n\nPaanch hazaar rupaye tak bina PIN payment ho sakta hai, zyada par PIN lagega Har phone, app aur dukaan par ye suvidha abhi mile, ye zaroori nahi\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#UpiTapPayIndia #UpiPaymentKyun #NfcPhoneCompatibleMachine #QrBinaUpiPayment #PhoneTap",
+      "hashtags": [
+        "#UpiTapPayIndia",
+        "#UpiPaymentKyun",
+        "#NfcPhoneCompatibleMachine",
+        "#QrBinaUpiPayment",
+        "#PhoneTap"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-10T04:26:23.331886+00:00"
+  }
 }
