@@ -15,9 +15,9 @@
       "date": "2026-12-10"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-11T00:35:00+00:00",
-  "updated_at": "2026-12-11T00:44:45.277342+00:00",
+  "updated_at": "2026-12-11T19:58:38.670769+00:00",
   "history": [
     {
       "at": "2026-12-11T00:35:00+00:00",
@@ -54,6 +54,206 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-11 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-11T19:58:38.670761+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
-  ]
+  ],
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "SynthID Detector AI Photo Check India",
+      "related_keywords": [
+        "OpenAI Apple HeyGen",
+        "AI photo asli ya",
+        "Synthid Detector Check Source",
+        "photo asli ya nakli",
+        "Edit History Nishan Na",
+        "History Nishan Na Mile",
+        "nishan na milna asli",
+        "lekin nishan na milna",
+        "na milna asli hone",
+        "Apple HeyGen partner nishan",
+        "HeyGen partner nishan pehchane",
+        "C2PA Content Credentials"
+      ],
+      "search_terms": [
+        "synthid detector ai photo check india",
+        "ai photo asli ya nakli",
+        "openai apple heygen",
+        "ai photo asli ya",
+        "synthid detector check source",
+        "photo asli ya nakli",
+        "edit history nishan na",
+        "history nishan na mile",
+        "nishan na milna asli",
+        "lekin nishan na milna"
+      ],
+      "entities": [
+        "OpenAI Apple HeyGen",
+        "AI photo asli ya nakli",
+        "C2PA Content Credentials bhi check"
+      ],
+      "key_points": [
+        "Google ka SynthID Detector ab photo, video aur audio me chhupa watermark ke saath C2PA Content Credentials bhi check karega",
+        "Isse pata chal sakta hai file ka source aur edit history",
+        "OpenAI, Apple aur HeyGen partner ke nishan bhi pehchane jayenge",
+        "Lekin nishan na mile to photo pakka asli hai, ye mat samjho",
+        "Shak wali photo share se pehle source dekho"
+      ],
+      "content_terms": [
+        "photo",
+        "synthid",
+        "ai",
+        "detector",
+        "check",
+        "asli",
+        "nishan",
+        "ya",
+        "nakli",
+        "na",
+        "source",
+        "sach",
+        "jaano",
+        "galti",
+        "bacho",
+        "paisa",
+        "bachega",
+        "edit",
+        "history",
+        "mile",
+        "google",
+        "audio",
+        "watermark",
+        "c2pa",
+        "content",
+        "credential",
+        "openai",
+        "apple",
+        "heygen",
+        "partner",
+        "pehchane",
+        "lekin",
+        "pakka",
+        "karta",
+        "jate",
+        "milna",
+        "hone",
+        "saboot",
+        "chhupa",
+        "karega",
+        "isse",
+        "pata",
+        "chal",
+        "sakta",
+        "file",
+        "jayenge",
+        "samjho",
+        "shak",
+        "share",
+        "pehle"
+      ],
+      "sources": [
+        "Google Blog",
+        "Crypto Briefing"
+      ]
+    },
+    "main_keyword": "SynthID Detector AI Photo Check India",
+    "related_keywords": [
+      "OpenAI Apple HeyGen",
+      "AI photo asli ya",
+      "Synthid Detector Check Source",
+      "photo asli ya nakli",
+      "Edit History Nishan Na",
+      "History Nishan Na Mile",
+      "nishan na milna asli",
+      "lekin nishan na milna",
+      "na milna asli hone",
+      "Apple HeyGen partner nishan",
+      "HeyGen partner nishan pehchane",
+      "C2PA Content Credentials"
+    ],
+    "search_terms": [
+      "synthid detector ai photo check india",
+      "ai photo asli ya nakli",
+      "openai apple heygen",
+      "ai photo asli ya",
+      "synthid detector check source",
+      "photo asli ya nakli",
+      "edit history nishan na",
+      "history nishan na mile",
+      "nishan na milna asli",
+      "lekin nishan na milna"
+    ],
+    "youtube": {
+      "title": "SynthID Detector AI Photo Check India | OpenAI Apple HeyGen, AI photo asli ya nakli, C2PA Content",
+      "description": "SynthID Detector AI Photo Check India: Google ka SynthID Detector ab photo video audio me SynthID watermark ke saath C2PA Content Credentials bhi check karta hai; OpenAI Apple HeyGen partner nishan pehchane jate hain, lekin nishan na milna asli hone ka pakka saboot nahi.\nIs video me OpenAI Apple HeyGen, AI photo asli ya, Synthid Detector Check Source, photo asli ya nakli, Edit History Nishan Na par detail hai.\nTopics: synthid detector ai photo check india, ai photo asli ya nakli, openai apple heygen, ai photo asli ya, synthid detector check source, photo asli ya nakli.\nSources: Google Blog, Crypto Briefing.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#SynthIdDetectorAIPhotoCheckIndia #AIPhotoAsliYaNakli #EditHistoryNishanNa #NishanNaMilnaAsli",
+      "tags": [
+        "synthid detector ai photo check india",
+        "openai apple heygen",
+        "ai photo asli ya",
+        "synthid detector check source",
+        "photo asli ya nakli",
+        "edit history nishan na",
+        "history nishan na mile",
+        "nishan na milna asli",
+        "lekin nishan na milna",
+        "na milna asli hone",
+        "apple heygen partner nishan",
+        "heygen partner nishan pehchane",
+        "c2pa content credentials",
+        "ai photo asli ya nakli",
+        "c2pa content credentials bhi check"
+      ],
+      "hashtags": [
+        "#SynthIdDetectorAIPhotoCheckIndia",
+        "#AIPhotoAsliYaNakli",
+        "#EditHistoryNishanNa",
+        "#NishanNaMilnaAsli"
+      ]
+    },
+    "instagram": {
+      "caption": "SynthID Detector AI Photo Check India\n\nAI photo asli ya nakli? Sach jaano, galti se bacho, paisa bachega!\n\n• Google ka SynthID Detector ab photo, video aur audio me chhupa watermark ke saath C2PA Content Credentials bhi check karega\n\n• Isse pata chal sakta hai file ka source aur edit history\n\n• OpenAI, Apple aur HeyGen partner ke nishan bhi pehchane jayenge\n\nAapka pick kaunsa hai? Comment me batao.\n\n#SynthIdDetectorAIPhotoCheckIndia #AIPhotoAsliYaNakli #SynthidDetectorCheckSource #EditHistoryNishanNa #HistoryNishanNaMile #NishanNaMilnaAsli #LekinNishanNaMilna #NaMilnaAsliHone #AppleHeyGenPartnerNishan #HeyGenPartnerNishanPehchane",
+      "hashtags": [
+        "#SynthIdDetectorAIPhotoCheckIndia",
+        "#AIPhotoAsliYaNakli",
+        "#SynthidDetectorCheckSource",
+        "#EditHistoryNishanNa",
+        "#HistoryNishanNaMile",
+        "#NishanNaMilnaAsli",
+        "#LekinNishanNaMilna",
+        "#NaMilnaAsliHone",
+        "#AppleHeyGenPartnerNishan",
+        "#HeyGenPartnerNishanPehchane"
+      ]
+    },
+    "facebook": {
+      "description": "SynthID Detector AI Photo Check India — Google ka SynthID Detector ab photo video audio me SynthID watermark ke saath C2PA Content Credentials bhi check karta hai; OpenAI Apple HeyGen partner nishan pehchane jate hain, lekin nishan na milna asli hone ka pakka saboot nahi.\n\nIsse pata chal sakta hai file ka source aur edit history OpenAI, Apple aur HeyGen partner ke nishan bhi pehchane jayenge\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#SynthIdDetectorAIPhotoCheckIndia #SynthidDetectorCheckSource #HistoryNishanNaMile #AIPhotoAsliYaNakli #EditHistoryNishanNa",
+      "hashtags": [
+        "#SynthIdDetectorAIPhotoCheckIndia",
+        "#SynthidDetectorCheckSource",
+        "#HistoryNishanNaMile",
+        "#AIPhotoAsliYaNakli",
+        "#EditHistoryNishanNa"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-11T19:58:36.531269+00:00"
+  },
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AUnb0bD_jwxkf9GYmU8tqpe\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "d-NpJUVVF7s",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/d-NpJUVVF7s"
+    }
+  }
 }
