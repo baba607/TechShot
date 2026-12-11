@@ -15,9 +15,9 @@
       "date": "2026-12-10"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-10T00:28:46.565758+00:00",
-  "updated_at": "2026-12-10T00:38:40.807002+00:00",
+  "updated_at": "2026-12-11T01:50:38.542823+00:00",
   "history": [
     {
       "at": "2026-12-10T00:28:46.565774+00:00",
@@ -54,7 +54,205 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-10 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-11T01:50:38.542816+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AuUp4SnV4lXplGW2uOEsZKV\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "WJTGt0RyJEg",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/WJTGt0RyJEg"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "WiFi Slow Router Jagah India",
+      "related_keywords": [
+        "WiFi slow kyun",
+        "unchi khuli jagah",
+        "Sach jaano",
+        "paisa bachega",
+        "GHz tez",
+        "deewar metal microwave",
+        "phir slow kamre",
+        "gigahertz band tez chalega",
+        "Pehle router",
+        "pehle check",
+        "range deta",
+        "door tak jayega"
+      ],
+      "search_terms": [
+        "wifi slow router jagah india",
+        "wifi slow kyun",
+        "wifi slow router jagah kaise karein",
+        "wifi slow router jagah fix",
+        "unchi khuli jagah",
+        "sach jaano",
+        "paisa bachega",
+        "ghz tez",
+        "deewar metal microwave",
+        "phir slow kamre",
+        "gigahertz band tez chalega"
+      ],
+      "entities": [
+        "WIFI Slow Kyun Hai",
+        "WiFi slow kyun",
+        "paas me 5 GHz tez",
+        "GHz zyada range deta"
+      ],
+      "key_points": [
+        "Router ko kone, almari ya zameen par mat rakho; ghar ke beech me unchi khuli jagah par rakho",
+        "Deewar, metal aur microwave signal ko kamzor kar sakte hain",
+        "Paas baithe ho to paanch gigahertz band tez chalega, door wale kamre me do point chaar gigahertz zyada door tak jayega",
+        "Pehle router ke paas aur phir slow kamre me speed test karke farq dekho"
+      ],
+      "content_terms": [
+        "slow",
+        "wifi",
+        "jagah",
+        "router",
+        "kyun",
+        "door",
+        "sach",
+        "jaano",
+        "galti",
+        "bacho",
+        "paisa",
+        "bachega",
+        "paas",
+        "ghz",
+        "kamre",
+        "pehle",
+        "beech",
+        "unchi",
+        "khuli",
+        "deewar",
+        "metal",
+        "microwave",
+        "tez",
+        "check",
+        "2.4",
+        "range",
+        "deta",
+        "rakho",
+        "gigahertz",
+        "kone",
+        "almari",
+        "ya",
+        "zameen",
+        "ghar",
+        "signal",
+        "kamzor",
+        "sakte",
+        "baithe",
+        "band",
+        "chalega",
+        "point",
+        "tak",
+        "jayega",
+        "phir",
+        "speed",
+        "karke",
+        "farq"
+      ],
+      "sources": [
+        "University of the Incarnate Word",
+        "Duke OIT"
+      ]
+    },
+    "main_keyword": "WiFi Slow Router Jagah India",
+    "related_keywords": [
+      "WiFi slow kyun",
+      "unchi khuli jagah",
+      "Sach jaano",
+      "paisa bachega",
+      "GHz tez",
+      "deewar metal microwave",
+      "phir slow kamre",
+      "gigahertz band tez chalega",
+      "Pehle router",
+      "pehle check",
+      "range deta",
+      "door tak jayega"
+    ],
+    "search_terms": [
+      "wifi slow router jagah india",
+      "wifi slow kyun",
+      "wifi slow router jagah kaise karein",
+      "wifi slow router jagah fix",
+      "unchi khuli jagah",
+      "sach jaano",
+      "paisa bachega",
+      "ghz tez",
+      "deewar metal microwave",
+      "phir slow kamre",
+      "gigahertz band tez chalega"
+    ],
+    "youtube": {
+      "title": "WiFi Slow Router Jagah India | WIFI Slow Kyun Hai, WiFi slow kyun, paas me 5 GHz tez",
+      "description": "WiFi Slow Router Jagah India: WiFi slow ho to router ki jagah sabse pehle check karo: beech me unchi khuli jagah, deewar/metal/microwave se door; paas me 5 GHz tez, door ke kamre me 2.4 GHz zyada range deta hai.\nIs video me WiFi slow kyun, unchi khuli jagah, Sach jaano, paisa bachega, GHz tez par detail hai.\nTopics: wifi slow router jagah india, wifi slow kyun, wifi slow router jagah kaise karein, wifi slow router jagah fix, unchi khuli jagah, sach jaano.\nSources: University of the Incarnate Word, Duke OIT.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#WiFiSlowRouterJagahIndia #WIFISlowKyun #GHzRangeDeta #SachJaano",
+      "tags": [
+        "wifi slow router jagah india",
+        "wifi slow kyun",
+        "unchi khuli jagah",
+        "sach jaano",
+        "paisa bachega",
+        "ghz tez",
+        "deewar metal microwave",
+        "phir slow kamre",
+        "gigahertz band tez chalega",
+        "pehle router",
+        "pehle check",
+        "range deta",
+        "door tak jayega",
+        "wifi slow router jagah kaise karein",
+        "wifi slow router jagah fix"
+      ],
+      "hashtags": [
+        "#WiFiSlowRouterJagahIndia",
+        "#WIFISlowKyun",
+        "#GHzRangeDeta",
+        "#SachJaano"
+      ]
+    },
+    "instagram": {
+      "caption": "WiFi Slow Router Jagah India\n\nWiFi slow kyun? Sach jaano, galti se bacho, paisa bachega!\n\n• Router ko kone, almari ya zameen par mat rakho; ghar ke beech me unchi khuli jagah par rakho\n\n• Deewar, metal aur microwave signal ko kamzor kar sakte hain\n\n• Paas baithe ho to paanch gigahertz band tez chalega, door wale kamre me do point chaar gigahertz zyada door tak jayega\n\nAapka pick kaunsa hai? Comment me batao.\n\n#WiFiSlowRouterJagahIndia #WIFISlowKyun #Paas5GHzTez #GHzRangeDeta #UnchiKhuliJagah #SachJaano #PaisaBachega #DeewarMetalMicrowave #PhirSlowKamre #GigahertzBandTezChalega",
+      "hashtags": [
+        "#WiFiSlowRouterJagahIndia",
+        "#WIFISlowKyun",
+        "#Paas5GHzTez",
+        "#GHzRangeDeta",
+        "#UnchiKhuliJagah",
+        "#SachJaano",
+        "#PaisaBachega",
+        "#DeewarMetalMicrowave",
+        "#PhirSlowKamre",
+        "#GigahertzBandTezChalega"
+      ]
+    },
+    "facebook": {
+      "description": "WiFi Slow Router Jagah India — WiFi slow ho to router ki jagah sabse pehle check karo: beech me unchi khuli jagah, deewar/metal/microwave se door; paas me 5 GHz tez, door ke kamre me 2.4 GHz zyada range deta hai.\n\nDeewar, metal aur microwave signal ko kamzor kar sakte hain Paas baithe ho to paanch gigahertz band tez chalega, door wale kamre me do point chaar gigahertz zyada door tak jayega\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#WiFiSlowRouterJagahIndia #Paas5GHzTez #UnchiKhuliJagah #WIFISlowKyun #GHzRangeDeta",
+      "hashtags": [
+        "#WiFiSlowRouterJagahIndia",
+        "#Paas5GHzTez",
+        "#UnchiKhuliJagah",
+        "#WIFISlowKyun",
+        "#GHzRangeDeta"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-11T01:50:36.092350+00:00"
+  }
 }
