@@ -1,0 +1,31 @@
+{
+  "id": "20261211-bigcommerce-enables-direct-checkout-in-google-ai-s",
+  "title": "BigCommerce enables direct checkout in Google AI Search and Gemini By Investing.com - Investing.com India",
+  "summary": "BigCommerce enables direct checkout in Google AI Search and Gemini By Investing.com&nbsp;&nbsp;Investing.com India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUDdMcS1RM2RDMFVTV2trdkpVOV9YX3lqZDNnOU9IWl8zZC00dnFXazdzTmhLbW9aODhSWDZiMnhGUDF2b3NJRHhQZkl1VlhSU2d3MTg0WG1KVGZ2cFZZVXZDeXpKOHBvcGpCcGozbzBOdjg1dVpqOVFScTFaSDVHUjQtSHFlbmhkWGwyS3puQWxCTXpEU250ZHVSWmRfNlJlbzlWTnBRaEVKLVZSNUxwVTdDZWJOTGh1ZTd6MkthRmJXa2t2dWc?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-10T23:28:34+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.895442+00:00",
+  "updated_at": "2026-12-11T11:39:03.895826+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.895447+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

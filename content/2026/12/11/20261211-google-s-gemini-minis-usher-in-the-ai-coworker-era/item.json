@@ -1,0 +1,31 @@
+{
+  "id": "20261211-google-s-gemini-minis-usher-in-the-ai-coworker-era",
+  "title": "Google’s Gemini Minis Usher in the AI Coworker Era - varindia",
+  "summary": "Google’s Gemini Minis Usher in the AI Coworker Era&nbsp;&nbsp;varindia",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUpXZXJ2eVRkTERuQ1NTc2hBOERVUkJNb0VPQ2hHZ3kxemN4aVdHdUNjcnlrbTBCWGRvb1h2UVdhUm43LWpoR2VlVDhEcDd4VmxMdkhsZWVhY2wyWVlYX0IzN1N4WnZZVDNwX28yUVllQkhvUzBCNlVYZ3B5VkhjZ1c3dHJmd1pzMVVqMEgyeC1DZw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-10T21:20:31+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.866699+00:00",
+  "updated_at": "2026-12-11T11:39:03.867107+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.866704+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

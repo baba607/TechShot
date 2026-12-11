@@ -1,0 +1,31 @@
+{
+  "id": "20261211-openai-reveals-how-much-electricity-and-water-chat",
+  "title": "OpenAI Reveals How Much Electricity and Water ChatGPT Uses - Analytics India Magazine",
+  "summary": "OpenAI Reveals How Much Electricity and Water ChatGPT Uses&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVFMdnNfQzEyY0lTd254YTVHb3FXazRCOXR1eU03S0p2QVRNM3RYMVdfTXJsd1lLRk5fZ3JpUGdub2xrcnkwN3NGM2dvSEdGb0NQcU5oUmltb1BlYUx0UkdOVkp1aEFHVHdac0k0R2lZcHJkS1YtYncwMmo4dEdZcFZlbFdPUzZqcHRlX3UyV1NXREc0MGU5cHJkZWc?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-10T05:54:44+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.953511+00:00",
+  "updated_at": "2026-12-11T11:39:03.953908+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.953516+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

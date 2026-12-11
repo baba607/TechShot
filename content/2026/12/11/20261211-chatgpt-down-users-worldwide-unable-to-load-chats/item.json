@@ -1,0 +1,31 @@
+{
+  "id": "20261211-chatgpt-down-users-worldwide-unable-to-load-chats",
+  "title": "ChatGPT down: Users worldwide unable to load chats, Projects; OpenAI says it has 'identified the cause', - The Times of India",
+  "summary": "ChatGPT down: Users worldwide unable to load chats, Projects; OpenAI says it has 'identified the cause',&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPQTFlMkdIamt1YUtnU09pSlVMVjRncjJwOVdXQW9RTVNVU241RThiYVJpeFZzZTllWmRlMkVuRnQ2dExQZjJReHZCSVBMcEUxVHF0c010REtqU0YtRE1LNi1veW1zMFdIdm5wOTFCTlh1Q2FnVGp0V2ZUTlJWbmRhQ1dCakU3SlF3WDlQVEhMMFIyenRsSE1vcEp2TUNrbFlkc2pDbk1KMmg0Snh1NXMxeF9WQUlrMkpUcmktSi16N3hXUXRhRVY4aVB4VzE5V080MkFCckpYeDlUdE5vd0dFOF9FaDVpT0NWc0l1dzN3U0JPMFNaZjJUS3oxb3RFSk1UOEowbWtGS2g2UE45OElqUDl2R3RjbEdJYlNQaW13a19ud9IBpwJBVV95cUxOMW94TWtSb3dTTTdtem1rUFRjZHh2Q0hxMVJoQ0FzVmNNVVc3ZFZOd1VfRk9hRW8xUXZ6eWs3T1AtSkMtSmFocS1vTTh5dWllUXhuX2ZYemtHSV9VZ0xVdnJaR3FPbVI2MTNsd2tZN05wRXl4UkRBcWhfaC1NWkZSbnVGcm14RC1aODRBWDJqbkhvWEJEcW95T1ltWU1EZFdiYnA2NjhGTUFRUjFHQmd2LWpmMFNrVWNrT25PbExxWmpfQ3NsUDN1RFJQVFBhQU1xcTE1aFJNM1VnemRNZEtYbGlEaFl4MWg1c0lXd1VpSEZVYWZmUWxzSkY2MlNmQmZuTlk3dm9ibVkxNURFSGJkX1lqUnMxZ3dQQ3NwaGJGN2FuVjF2OEVB?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-10T10:22:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.938854+00:00",
+  "updated_at": "2026-12-11T11:39:03.939215+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.938859+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

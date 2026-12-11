@@ -1,0 +1,31 @@
+{
+  "id": "20261211-chatgpt-s-energy-bill-openai-shares-how-much-one-q",
+  "title": "ChatGPT's energy bill: OpenAI shares how much one query uses - YourStory.com",
+  "summary": "ChatGPT's energy bill: OpenAI shares how much one query uses&nbsp;&nbsp;YourStory.comOpenAI estimates typical ChatGPT query uses 0.33 watt-hours of electricity&nbsp;&nbsp;Indian Television Dot ComHow much water and power does ChatGPT use? OpenAI’s new report breaks it down&nbsp;&nbsp;ThePrint",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OaG1zSEtlbTY4TWdlRzRoRTJVNmpGVFBPazFTYk0tRG1KWnJ1MzNtaVpCdFV6b1lZa1RMSHc0UVJ4aW0wWjZBRTVGQUNDZ0ZsdmlWRE1UNlhOVGlrWU9qV2wzOUhhRjNaV3lHcEVVOExsemVlampseVR3RllQbGc?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-10T09:54:30+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.924393+00:00",
+  "updated_at": "2026-12-11T11:39:03.924755+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.924398+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

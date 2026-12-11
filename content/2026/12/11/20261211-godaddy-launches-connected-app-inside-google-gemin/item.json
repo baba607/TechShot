@@ -1,0 +1,31 @@
+{
+  "id": "20261211-godaddy-launches-connected-app-inside-google-gemin",
+  "title": "GoDaddy launches connected app inside Google Gemini for domains By Investing.com - Investing.com India",
+  "summary": "GoDaddy launches connected app inside Google Gemini for domains By Investing.com&nbsp;&nbsp;Investing.com India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3pQVUlrWDhTTEZBUVV4Z0ExM2MwZHNGYUF1bUFDUnczU1NMUmFuVlRBaWo1Y0YyQkt3MzduUWxwX0Q3SWhmODhBQWlNYzUzV1N0aEhHd2EtZGo4LUZ5WF9MODU5TWRJZXNuUVlUNzFrZ3JSVFhwNjc3VFJfdTFIYk5KaDhuTHlvVWlMM25ISDhBSndULUIxWFBwZS02UWx0Mldjb0RKQ2NSaEdFLUhXTUN4TVVURklrSXNPV0pLLUFEQQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-10T21:33:02+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.881037+00:00",
+  "updated_at": "2026-12-11T11:39:03.881395+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.881042+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

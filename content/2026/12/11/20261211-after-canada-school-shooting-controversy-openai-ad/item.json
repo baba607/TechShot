@@ -1,0 +1,31 @@
+{
+  "id": "20261211-after-canada-school-shooting-controversy-openai-ad",
+  "title": "After Canada school shooting controversy, OpenAI adds new ChatGPT safeguards against violent conversation - The Times of India",
+  "summary": "After Canada school shooting controversy, OpenAI adds new ChatGPT safeguards against violent conversation&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZzk4a0kyOHdwemF1WS04X0dyVVZKdEV0RXBuZUNHQkIzN0J4bXZ1RXUtalVxYkpuVTh2bWRYNFpuVjJPMURDNm8zNUE4aHVQUHJ4MVNpNHUtOWt2MEtyWExKX2dUbVNlZ24wTzE1VDQyU01PS0dMUWlMLTZid3R4LUYtWGJrTHhwUGtuOHlJMUlLd1hOdVJmVUhBd0RSOWM1aTlMekwtWjQ4UFZDdmI0V3MtMjZZRlI1LUJIcGI0c3RlSG4zSW9aeC0xVl9TV0hYZUxvSkUxOEZtSDNETFE4WThSSnVQdFc0UWkyMDRVcXNtbEV4Nm5OanU0U2tocWF0enpzT0Fudmc2M2FXbXJyTEN4eU9FVzTSAZwCQVVfeXFMTzdsV2RGcWFiX1hZSER4SWFvTW5PeGRCZmNIRWM2WUR1S1F4S3lkLVRIV09reXRmem5PNlQ3ZXU4OTNxZVNoX2ZKSkZrc1NhQVpKU1JYQ0JVOEdHLWl3S0w5RVBoSS0wV0cxSmNFQlhjTDlEZzRfbmtCLVFpSDI0NDlJSEdxS1cwY183ZU84eFlJdlZRTFhyRzBOZzhtZC1Id1Y2Q2FUanN2QWFVX2M1UWFCRlhCdEd0bGIzMXFvOGtNZXBKQTlaVVJzU0d2OHVkQjRQeXAzT1lMRndTbWhBX1ZhaVAyUUh5V2dGbzdkYjh1aWo4TWVzYlo1eTJERHE3RjZwdW9Pd0pGamQtSG9vcGVFMUJJcDJydS1XcnA?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-10T11:35:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.909862+00:00",
+  "updated_at": "2026-12-11T11:39:03.910225+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.909867+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

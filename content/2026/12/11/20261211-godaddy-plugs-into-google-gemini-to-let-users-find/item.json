@@ -1,0 +1,31 @@
+{
+  "id": "20261211-godaddy-plugs-into-google-gemini-to-let-users-find",
+  "title": "GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains - Analytics India Magazine",
+  "summary": "GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd21sdGlyeEJNcnV2UHFfaWd5TV8yS21SQUc5MVpfS0s1SmZiS2RrYUFrZnE1d05JeHhQdWFnWFVDZkEwMXFMNmszUWthMVJKUEx4RW5pZGdCTlFQU1lJRTRqSV9uLTNtTDByTlBqS1BDQ0lDYi1kSE5qR21iYlFIS1Q5YU40eDdsRHJ5QUktdHRILVJjb1BMdzc3ZG9VVFRrZlRDSHJnZ2poZkVULUE?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-11T08:37:09+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-11T11:39:03.836844+00:00",
+  "updated_at": "2026-12-11T11:39:03.837225+00:00",
+  "history": [
+    {
+      "at": "2026-12-11T11:39:03.836849+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
