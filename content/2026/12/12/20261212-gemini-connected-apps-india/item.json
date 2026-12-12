@@ -1,0 +1,41 @@
+{
+  "id": "20261212-gemini-connected-apps-india",
+  "title": "Gemini Connected Apps India",
+  "summary": "Google Gemini me ab 70 se zyada connected apps hain; Any.do se to-do aur calendar, ReadAI se meeting recap, GoDaddy se domain check jaise kaam ek hi chat se ho sakte hain, settings me connect karke ya @ mention karke.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Google Blog — Hand off more to-dos with new connected apps in Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "LetsDataScience — Google adds new connected apps to Gemini",
+      "url": "https://letsdatascience.com/news/google-adds-new-connected-apps-to-gemini-and-previews-apple-6452582a",
+      "date": "2026-12-11"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-12T00:29:43.966380+00:00",
+  "updated_at": "2026-12-12T00:29:43.966380+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research queue / evergreen seed."
+    },
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (12 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
