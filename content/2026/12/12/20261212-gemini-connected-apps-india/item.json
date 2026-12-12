@@ -15,9 +15,9 @@
       "date": "2026-12-11"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-12T00:29:43.966380+00:00",
-  "updated_at": "2026-12-12T01:11:23.691241+00:00",
+  "updated_at": "2026-12-12T18:45:07.011227+00:00",
   "history": [
     {
       "at": "2026-12-12T00:29:43.966380+00:00",
@@ -54,6 +54,197 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-12 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-12T18:45:07.011221+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
-  ]
+  ],
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Gemini Connected Apps India",
+      "related_keywords": [
+        "Google Gemini",
+        "Sattar apps Gemini",
+        "ne naye connected apps",
+        "naye connected apps jode",
+        "meeting recap Gemini chat",
+        "karke ya mention karke",
+        "Google ne naye connected",
+        "jud gaye",
+        "sach jaano",
+        "paisa bachega",
+        "connect karke ya",
+        "domain check jaise"
+      ],
+      "search_terms": [
+        "gemini connected apps india",
+        "google gemini",
+        "sattar apps gemini",
+        "ne naye connected apps",
+        "naye connected apps jode",
+        "meeting recap gemini chat",
+        "karke ya mention karke",
+        "google ne naye connected",
+        "jud gaye"
+      ],
+      "entities": [
+        "Google Gemini"
+      ],
+      "key_points": [
+        "Google ne naye connected apps jode hain, jisse to-do list, calendar aur meeting recap Gemini chat se mil sakta hai",
+        "Domain naam khaali hai ya nahi, ye chat me check ho sakta hai",
+        "App jodne ke liye Gemini settings me connect karo, ya chat me naam likh do",
+        "Har app har account me abhi mile, ye pakka nahi"
+      ],
+      "content_terms": [
+        "gemini",
+        "apps",
+        "connected",
+        "chat",
+        "sattar",
+        "jud",
+        "gaye",
+        "sach",
+        "jaano",
+        "galti",
+        "bacho",
+        "paisa",
+        "bachega",
+        "karke",
+        "ya",
+        "google",
+        "to-do",
+        "calendar",
+        "meeting",
+        "recap",
+        "domain",
+        "check",
+        "setting",
+        "connect",
+        "70",
+        "any",
+        "readai",
+        "godaddy",
+        "jaise",
+        "hi",
+        "sakte",
+        "mention",
+        "sakta",
+        "app",
+        "har",
+        "ne",
+        "naye",
+        "jode",
+        "jisse",
+        "list",
+        "mil",
+        "khaali",
+        "jodne",
+        "likh",
+        "account",
+        "abhi",
+        "mile",
+        "pakka"
+      ],
+      "sources": [
+        "Google Blog",
+        "LetsDataScience"
+      ]
+    },
+    "main_keyword": "Gemini Connected Apps India",
+    "related_keywords": [
+      "Google Gemini",
+      "Sattar apps Gemini",
+      "ne naye connected apps",
+      "naye connected apps jode",
+      "meeting recap Gemini chat",
+      "karke ya mention karke",
+      "Google ne naye connected",
+      "jud gaye",
+      "sach jaano",
+      "paisa bachega",
+      "connect karke ya",
+      "domain check jaise"
+    ],
+    "search_terms": [
+      "gemini connected apps india",
+      "google gemini",
+      "sattar apps gemini",
+      "ne naye connected apps",
+      "naye connected apps jode",
+      "meeting recap gemini chat",
+      "karke ya mention karke",
+      "google ne naye connected",
+      "jud gaye"
+    ],
+    "youtube": {
+      "title": "Gemini Connected Apps India | Google Gemini, Sattar apps Gemini, ne naye connected apps",
+      "description": "Gemini Connected Apps India: Google Gemini me ab 70 se zyada connected apps hain; Any.do se to-do aur calendar, ReadAI se meeting recap, GoDaddy se domain check jaise kaam ek hi chat se ho sakte hain, settings me connect karke ya @ mention karke.\nIs video me Google Gemini, Sattar apps Gemini, ne naye connected apps, naye connected apps jode, meeting recap Gemini chat par detail hai.\nTopics: gemini connected apps india, google gemini, sattar apps gemini, ne naye connected apps, naye connected apps jode, meeting recap gemini chat.\nSources: Google Blog, LetsDataScience.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#GeminiConnectedAppsIndia #GoogleGemini #NeNayeConnectedApps #MeetingRecapGeminiChat",
+      "tags": [
+        "gemini connected apps india",
+        "google gemini",
+        "sattar apps gemini",
+        "ne naye connected apps",
+        "naye connected apps jode",
+        "meeting recap gemini chat",
+        "karke ya mention karke",
+        "google ne naye connected",
+        "jud gaye",
+        "sach jaano",
+        "paisa bachega",
+        "connect karke ya",
+        "domain check jaise"
+      ],
+      "hashtags": [
+        "#GeminiConnectedAppsIndia",
+        "#GoogleGemini",
+        "#NeNayeConnectedApps",
+        "#MeetingRecapGeminiChat"
+      ]
+    },
+    "instagram": {
+      "caption": "Gemini Connected Apps India\n\nSattar apps Gemini se jud gaye, sach jaano, galti se bacho, paisa bachega!\n\n• Google ne naye connected apps jode hain, jisse to-do list, calendar aur meeting recap Gemini chat se mil sakta hai\n\n• Domain naam khaali hai ya nahi, ye chat me check ho sakta hai\n\n• App jodne ke liye Gemini settings me connect karo, ya chat me naam likh do\n\nAapka pick kaunsa hai? Comment me batao.\n\n#GeminiConnectedAppsIndia #GoogleGemini #SattarAppsGemini #NeNayeConnectedApps #NayeConnectedAppsJode #MeetingRecapGeminiChat #KarkeYaMentionKarke #GoogleNeNayeConnected #JudGaye #SachJaano",
+      "hashtags": [
+        "#GeminiConnectedAppsIndia",
+        "#GoogleGemini",
+        "#SattarAppsGemini",
+        "#NeNayeConnectedApps",
+        "#NayeConnectedAppsJode",
+        "#MeetingRecapGeminiChat",
+        "#KarkeYaMentionKarke",
+        "#GoogleNeNayeConnected",
+        "#JudGaye",
+        "#SachJaano"
+      ]
+    },
+    "facebook": {
+      "description": "Gemini Connected Apps India — Google Gemini me ab 70 se zyada connected apps hain; Any.do se to-do aur calendar, ReadAI se meeting recap, GoDaddy se domain check jaise kaam ek hi chat se ho sakte hain, settings me connect karke ya @ mention karke.\n\nDomain naam khaali hai ya nahi, ye chat me check ho sakta hai App jodne ke liye Gemini settings me connect karo, ya chat me naam likh do\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#GeminiConnectedAppsIndia #SattarAppsGemini #NayeConnectedAppsJode #GoogleGemini #NeNayeConnectedApps",
+      "hashtags": [
+        "#GeminiConnectedAppsIndia",
+        "#SattarAppsGemini",
+        "#NayeConnectedAppsJode",
+        "#GoogleGemini",
+        "#NeNayeConnectedApps"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-12T18:45:04.751697+00:00"
+  },
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Aj7KX_zCSuQo06kt65tIT-m\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "_bDWVbOitIY",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/_bDWVbOitIY"
+    }
+  }
 }
