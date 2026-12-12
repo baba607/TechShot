@@ -15,9 +15,9 @@
       "date": "2026-12-12"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-12T00:29:43.966380+00:00",
-  "updated_at": "2026-12-12T01:11:23.708832+00:00",
+  "updated_at": "2026-12-12T01:47:06.254204+00:00",
   "history": [
     {
       "at": "2026-12-12T00:29:43.966380+00:00",
@@ -54,6 +54,194 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-12 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-12T01:47:06.254196+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
-  ]
+  ],
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Camera Megapixel Sach India",
+      "related_keywords": [
+        "matlab hamesha behtar photo",
+        "sach jaano",
+        "photo saaf aati",
+        "crop ya badi print",
+        "photo tay karte",
+        "paisa bachega",
+        "bada crop ya print",
+        "asal photo sample zaroor",
+        "roshni pakadta",
+        "bada sensor",
+        "Phone lete waqt sensor",
+        "lete waqt sensor size"
+      ],
+      "search_terms": [
+        "camera megapixel sach india",
+        "matlab hamesha behtar photo",
+        "sach jaano",
+        "photo saaf aati",
+        "crop ya badi print",
+        "photo tay karte",
+        "paisa bachega",
+        "bada crop ya print",
+        "asal photo sample zaroor"
+      ],
+      "entities": [],
+      "key_points": [
+        "Megapixel sirf photo ke chhote hisso ki ginti batata hai, roshni kitni mili ye nahi",
+        "Bada sensor zyada roshni pakadta hai, isliye raat aur kam roshni me photo zyada saaf aati hai",
+        "Zyada megapixel tab kaam aata hai jab photo ko bada crop ya print karna ho",
+        "Phone lete waqt sensor size, stabilisation aur asal photo sample zaroor dekho"
+      ],
+      "content_terms": [
+        "megapixel",
+        "sach",
+        "camera",
+        "photo",
+        "roshni",
+        "hamesha",
+        "jaano",
+        "galti",
+        "bacho",
+        "paisa",
+        "bachega",
+        "bada",
+        "sensor",
+        "pakadta",
+        "isliye",
+        "raat",
+        "saaf",
+        "aati",
+        "crop",
+        "ya",
+        "print",
+        "aata",
+        "200mp",
+        "matlab",
+        "behtar",
+        "badi",
+        "ois",
+        "aperture",
+        "software",
+        "tay",
+        "karte",
+        "chhote",
+        "hisso",
+        "ginti",
+        "batata",
+        "kitni",
+        "mili",
+        "tab",
+        "jab",
+        "phone",
+        "lete",
+        "waqt",
+        "size",
+        "stabilisation",
+        "asal",
+        "sample",
+        "zaroor"
+      ],
+      "sources": [
+        "Gadgets Now",
+        "IEEE Spectrum"
+      ]
+    },
+    "main_keyword": "Camera Megapixel Sach India",
+    "related_keywords": [
+      "matlab hamesha behtar photo",
+      "sach jaano",
+      "photo saaf aati",
+      "crop ya badi print",
+      "photo tay karte",
+      "paisa bachega",
+      "bada crop ya print",
+      "asal photo sample zaroor",
+      "roshni pakadta",
+      "bada sensor",
+      "Phone lete waqt sensor",
+      "lete waqt sensor size"
+    ],
+    "search_terms": [
+      "camera megapixel sach india",
+      "matlab hamesha behtar photo",
+      "sach jaano",
+      "photo saaf aati",
+      "crop ya badi print",
+      "photo tay karte",
+      "paisa bachega",
+      "bada crop ya print",
+      "asal photo sample zaroor"
+    ],
+    "youtube": {
+      "title": "Camera Megapixel Sach India | matlab hamesha behtar photo, sach jaano, photo saaf aati",
+      "description": "Camera Megapixel Sach India: Zyada megapixel ka matlab hamesha behtar photo nahi; bada sensor zyada roshni pakadta hai isliye raat aur kam roshni me photo saaf aati hai, megapixel zyada crop ya badi print me kaam aata hai, aur OIS, aperture aur software bhi photo tay karte hain.\nIs video me matlab hamesha behtar photo, sach jaano, photo saaf aati, crop ya badi print, photo tay karte par detail hai.\nTopics: camera megapixel sach india, matlab hamesha behtar photo, sach jaano, photo saaf aati, crop ya badi print, photo tay karte.\nSources: Gadgets Now, IEEE Spectrum.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#CameraMegapixelSachIndia #MatlabHameshaBehtarPhoto #PhotoSaafAati #PhotoTayKarte",
+      "tags": [
+        "camera megapixel sach india",
+        "matlab hamesha behtar photo",
+        "sach jaano",
+        "photo saaf aati",
+        "crop ya badi print",
+        "photo tay karte",
+        "paisa bachega",
+        "bada crop ya print",
+        "asal photo sample zaroor",
+        "roshni pakadta",
+        "bada sensor",
+        "phone lete waqt sensor",
+        "lete waqt sensor size"
+      ],
+      "hashtags": [
+        "#CameraMegapixelSachIndia",
+        "#MatlabHameshaBehtarPhoto",
+        "#PhotoSaafAati",
+        "#PhotoTayKarte"
+      ]
+    },
+    "instagram": {
+      "caption": "Camera Megapixel Sach India\n\nDo sau megapixel camera sach me best, sach jaano, galti se bacho, paisa bachega!\n\n• Megapixel sirf photo ke chhote hisso ki ginti batata hai, roshni kitni mili ye nahi\n\n• Bada sensor zyada roshni pakadta hai, isliye raat aur kam roshni me photo zyada saaf aati hai\n\n• Zyada megapixel tab kaam aata hai jab photo ko bada crop ya print karna ho\n\nAapka pick kaunsa hai? Comment me batao.\n\n#CameraMegapixelSachIndia #MatlabHameshaBehtarPhoto #SachJaano #PhotoSaafAati #CropYaBadiPrint #PhotoTayKarte #PaisaBachega #BadaCropYaPrint #AsalPhotoSampleZaroor #RoshniPakadta",
+      "hashtags": [
+        "#CameraMegapixelSachIndia",
+        "#MatlabHameshaBehtarPhoto",
+        "#SachJaano",
+        "#PhotoSaafAati",
+        "#CropYaBadiPrint",
+        "#PhotoTayKarte",
+        "#PaisaBachega",
+        "#BadaCropYaPrint",
+        "#AsalPhotoSampleZaroor",
+        "#RoshniPakadta"
+      ]
+    },
+    "facebook": {
+      "description": "Camera Megapixel Sach India — Zyada megapixel ka matlab hamesha behtar photo nahi; bada sensor zyada roshni pakadta hai isliye raat aur kam roshni me photo saaf aati hai, megapixel zyada crop ya badi print me kaam aata hai, aur OIS, aperture aur software bhi photo tay karte hain.\n\nBada sensor zyada roshni pakadta hai, isliye raat aur kam roshni me photo zyada saaf aati hai Zyada megapixel tab kaam aata hai jab photo ko bada crop ya print karna ho\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#CameraMegapixelSachIndia #SachJaano #CropYaBadiPrint #MatlabHameshaBehtarPhoto #PhotoSaafAati",
+      "hashtags": [
+        "#CameraMegapixelSachIndia",
+        "#SachJaano",
+        "#CropYaBadiPrint",
+        "#MatlabHameshaBehtarPhoto",
+        "#PhotoSaafAati"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-12T01:47:04.154189+00:00"
+  },
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AgRKpFaFDh0puLQJ4Cum027\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "1yLrcRE_-No",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/1yLrcRE_-No"
+    }
+  }
 }
