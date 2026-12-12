@@ -1,0 +1,41 @@
+{
+  "id": "20261212-chatgpt-bijli-paani-sach-india",
+  "title": "ChatGPT Bijli Paani Sach India",
+  "summary": "OpenAI ki December 2026 study ke hisaab se ek aam ChatGPT query lagbhag 15 second TV jitni bijli leti hai, jabki average query lagbhag 2 minute TV jitni; data centre me seedha paani kharch til ke daane jitna bataya gaya, lekin bade sawalon ka kharch zyada hota hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "OpenAI — Inference Water and Energy Use",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Business Standard — ChatGPT queries water OpenAI study",
+      "url": "https://www.business-standard.com/technology/tech-news/30-million-chatgpt-queries-equal-one-shower-s-worth-of-water-says-openai-126121000134_1.html",
+      "date": "2026-12-10"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-12T00:29:43.966380+00:00",
+  "updated_at": "2026-12-12T00:29:43.966380+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research queue / evergreen seed."
+    },
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (12 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
