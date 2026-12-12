@@ -15,9 +15,9 @@
       "date": "2026-12-10"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-12T00:29:43.966380+00:00",
-  "updated_at": "2026-12-12T01:11:23.699785+00:00",
+  "updated_at": "2026-12-12T06:41:55.935915+00:00",
   "history": [
     {
       "at": "2026-12-12T00:29:43.966380+00:00",
@@ -54,6 +54,215 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success + audio check pass 2026-12-12 (duration/volume/silence measured, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-12T06:41:55.935909+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
-  ]
+  ],
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "ChatGPT Bijli Paani Sach India",
+      "related_keywords": [
+        "Sawal Kitni Bijli",
+        "lagbhag 15 second TV",
+        "ChatGPT query lagbhag 15",
+        "lagbhag 2 minute TV",
+        "ChatGPT sawal kitni",
+        "second TV jitni bijli",
+        "TV jitni bijli leti",
+        "kitni bijli khata",
+        "query lagbhag 15 second",
+        "aam ChatGPT query lagbhag",
+        "query lagbhag 2 minute",
+        "seedha paani kharch til"
+      ],
+      "search_terms": [
+        "chatgpt bijli paani sach india",
+        "sawal kitni bijli",
+        "lagbhag 15 second tv",
+        "chatgpt query lagbhag 15",
+        "lagbhag 2 minute tv",
+        "chatgpt sawal kitni",
+        "second tv jitni bijli",
+        "tv jitni bijli leti",
+        "kitni bijli khata"
+      ],
+      "entities": [
+        "Sawal Kitni Bijli",
+        "lagbhag 15 second TV jitni",
+        "query lagbhag 15 second TV",
+        "lagbhag 2 minute TV jitni",
+        "aam ChatGPT query lagbhag 15",
+        "ChatGPT query lagbhag 15 second",
+        "query lagbhag 2 minute TV",
+        "second TV jitni bijli leti",
+        "average query lagbhag 2 minute",
+        "sawal lagbhag pandrah second TV",
+        "second TV chalane jitni bijli"
+      ],
+      "key_points": [
+        "OpenAI ki study kehti hai, aam sawal lagbhag pandrah second TV chalane jitni bijli leta hai",
+        "Lekin average sawal lagbhag do minute TV jitna kharch karta hai, kyunki bade aur mushkil sawal zyada taakat lete hain",
+        "Data centre me paani kharch til ke daane jitna bataya gaya hai",
+        "Matlab har sawal sasta nahi, kaam jitna bada, kharch utna zyada"
+      ],
+      "content_terms": [
+        "bijli",
+        "chatgpt",
+        "sach",
+        "paani",
+        "sawal",
+        "kitni",
+        "kharch",
+        "lagbhag",
+        "tv",
+        "jitni",
+        "jitna",
+        "khata",
+        "jaano",
+        "galti",
+        "bacho",
+        "paisa",
+        "bachega",
+        "query",
+        "openai",
+        "study",
+        "aam",
+        "second",
+        "average",
+        "minute",
+        "data",
+        "centre",
+        "til",
+        "daane",
+        "bataya",
+        "gaya",
+        "lekin",
+        "bade",
+        "december",
+        "2026",
+        "hisaab",
+        "15",
+        "leti",
+        "jabki",
+        "seedha",
+        "sawalon",
+        "kehti",
+        "pandrah",
+        "chalane",
+        "leta",
+        "karta",
+        "kyunki",
+        "mushkil",
+        "taakat",
+        "lete",
+        "matlab",
+        "har",
+        "sasta",
+        "bada",
+        "utna"
+      ],
+      "sources": [
+        "OpenAI",
+        "Business Standard"
+      ]
+    },
+    "main_keyword": "ChatGPT Bijli Paani Sach India",
+    "related_keywords": [
+      "Sawal Kitni Bijli",
+      "lagbhag 15 second TV",
+      "ChatGPT query lagbhag 15",
+      "lagbhag 2 minute TV",
+      "ChatGPT sawal kitni",
+      "second TV jitni bijli",
+      "TV jitni bijli leti",
+      "kitni bijli khata",
+      "query lagbhag 15 second",
+      "aam ChatGPT query lagbhag",
+      "query lagbhag 2 minute",
+      "seedha paani kharch til"
+    ],
+    "search_terms": [
+      "chatgpt bijli paani sach india",
+      "sawal kitni bijli",
+      "lagbhag 15 second tv",
+      "chatgpt query lagbhag 15",
+      "lagbhag 2 minute tv",
+      "chatgpt sawal kitni",
+      "second tv jitni bijli",
+      "tv jitni bijli leti",
+      "kitni bijli khata"
+    ],
+    "youtube": {
+      "title": "ChatGPT Bijli Paani Sach India | Sawal Kitni Bijli, lagbhag 15 second TV jitni, query lagbhag 15",
+      "description": "ChatGPT Bijli Paani Sach India: OpenAI ki December 2026 study ke hisaab se ek aam ChatGPT query lagbhag 15 second TV jitni bijli leti hai, jabki average query lagbhag 2 minute TV jitni; data centre me seedha paani kharch til ke daane jitna bataya gaya, lekin bade sawalon ka kharch zyada hota hai.\nIs video me Sawal Kitni Bijli, lagbhag 15 second TV, ChatGPT query lagbhag 15, lagbhag 2 minute TV, ChatGPT sawal kitni par detail hai.\nTopics: chatgpt bijli paani sach india, sawal kitni bijli, lagbhag 15 second tv, chatgpt query lagbhag 15, lagbhag 2 minute tv, chatgpt sawal kitni.\nSources: OpenAI, Business Standard.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#ChatGptBijliPaaniSachIndia #SawalKitniBijli #QueryLagbhag15SecondTV #AamChatGptQueryLagbhag15",
+      "tags": [
+        "chatgpt bijli paani sach india",
+        "sawal kitni bijli",
+        "lagbhag 15 second tv",
+        "chatgpt query lagbhag 15",
+        "lagbhag 2 minute tv",
+        "chatgpt sawal kitni",
+        "second tv jitni bijli",
+        "tv jitni bijli leti",
+        "kitni bijli khata",
+        "query lagbhag 15 second",
+        "aam chatgpt query lagbhag",
+        "query lagbhag 2 minute",
+        "seedha paani kharch til",
+        "lagbhag 15 second tv jitni",
+        "query lagbhag 15 second tv"
+      ],
+      "hashtags": [
+        "#ChatGptBijliPaaniSachIndia",
+        "#SawalKitniBijli",
+        "#QueryLagbhag15SecondTV",
+        "#AamChatGptQueryLagbhag15"
+      ]
+    },
+    "instagram": {
+      "caption": "ChatGPT Bijli Paani Sach India\n\nEk ChatGPT sawal kitni bijli khata hai, sach jaano, galti se bacho, paisa bachega!\n\n• OpenAI ki study kehti hai, aam sawal lagbhag pandrah second TV chalane jitni bijli leta hai\n\n• Lekin average sawal lagbhag do minute TV jitna kharch karta hai, kyunki bade aur mushkil sawal zyada taakat lete hain\n\n• Data centre me paani kharch til ke daane jitna bataya gaya hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#ChatGptBijliPaaniSachIndia #SawalKitniBijli #Lagbhag15SecondTVJitni #QueryLagbhag15SecondTV #Lagbhag2MinuteTVJitni #AamChatGptQueryLagbhag15 #ChatGptQueryLagbhag15Second #QueryLagbhag2MinuteTV #SecondTVJitniBijliLeti #AverageQueryLagbhag2Minute",
+      "hashtags": [
+        "#ChatGptBijliPaaniSachIndia",
+        "#SawalKitniBijli",
+        "#Lagbhag15SecondTVJitni",
+        "#QueryLagbhag15SecondTV",
+        "#Lagbhag2MinuteTVJitni",
+        "#AamChatGptQueryLagbhag15",
+        "#ChatGptQueryLagbhag15Second",
+        "#QueryLagbhag2MinuteTV",
+        "#SecondTVJitniBijliLeti",
+        "#AverageQueryLagbhag2Minute"
+      ]
+    },
+    "facebook": {
+      "description": "ChatGPT Bijli Paani Sach India — OpenAI ki December 2026 study ke hisaab se ek aam ChatGPT query lagbhag 15 second TV jitni bijli leti hai, jabki average query lagbhag 2 minute TV jitni; data centre me seedha paani kharch til ke daane jitna bataya gaya, lekin bade sawalon ka kharch zyada hota hai.\n\nLekin average sawal lagbhag do minute TV jitna kharch karta hai, kyunki bade aur mushkil sawal zyada taakat lete hain Data centre me paani kharch til ke daane jitna bataya gaya hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#ChatGptBijliPaaniSachIndia #Lagbhag15SecondTVJitni #Lagbhag2MinuteTVJitni #SawalKitniBijli #QueryLagbhag15SecondTV",
+      "hashtags": [
+        "#ChatGptBijliPaaniSachIndia",
+        "#Lagbhag15SecondTVJitni",
+        "#Lagbhag2MinuteTVJitni",
+        "#SawalKitniBijli",
+        "#QueryLagbhag15SecondTV"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-12T06:41:53.905274+00:00"
+  },
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ASex3nCpnqMgLxbW-zgGsQ-\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "g8tXC-JTrLg",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/g8tXC-JTrLg"
+    }
+  }
 }
