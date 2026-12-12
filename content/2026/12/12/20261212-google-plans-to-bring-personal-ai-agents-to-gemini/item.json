@@ -1,0 +1,31 @@
+{
+  "id": "20261212-google-plans-to-bring-personal-ai-agents-to-gemini",
+  "title": "Google plans to bring personal AI agents to Gemini users as competition with ChatGPT grows - Tech Edition",
+  "summary": "Google plans to bring personal AI agents to Gemini users as competition with ChatGPT grows&nbsp;&nbsp;Tech Edition",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzUzNnBxbDFwbi1UYVlXaUJ1dGNJa2Nsd0F3VEx4Nks1dlIyY1F3eDBKRVI3dXJVNnZUemoyVlpOMnZiNmwyWk5YVU9oOUMxZW5sbFFITTVaSGF2clNOdGtUbXBJMGp0SUh4NmFzcXRNZTJsa003ZW5iZ0pPNGgyUkZod0p6cUo3Q2gzUm1rNk40LXNxYWN2WWJ4d0x6X1Fna1h2WUhqU0ltUHpldjRseEs4UEk?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-11T17:00:46+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-12T11:54:14.112632+00:00",
+  "updated_at": "2026-12-12T11:54:14.112959+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T11:54:14.112637+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261212-trump-orders-federal-cybersecurity-review-amid-ris",
+  "title": "Trump orders federal cybersecurity review amid rise in AI-powered cyberattacks - India Today",
+  "summary": "Trump orders federal cybersecurity review amid rise in AI-powered cyberattacks&nbsp;&nbsp;India Today",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWG0xRTRGenVkcDdNa2I1QkhDeFhfbmJmaUtBNmlQanVmMzduTC0zUTh1LTZURzBGdVNFYWRSQ09hVHdENEtaUmpRWnRkRWpLS3V1LUotckttRGtELXpjVlFTS0FzOEp5cFpiWlpiT0lkVElSZmRVVmo3dDE4NXliZVZ1MWJvQmVVdTBZTmtuY2U0NTVEejRoV29RaG9lMTBJOHphcWpXZzlEczF0aDJFSnRROTdZd1VQbU9BWGRmWk9TcnNvbml6X2xPWktpSmZHWVpYUnNZeUNJLWFQSTVQZ2Z1Z9IB4wFBVV95cUxNWG0xRTRGenVkcDdNa2I1QkhDeFhfbmJmaUtBNmlQanVmMzduTC0zUTh1LTZURzBGdVNFYWRSQ09hVHdENEtaUmpRWnRkRWpLS3V1LUotckttRGtELXpjVlFTS0FzOEp5cFpiWlpiT0lkVElSZmRVVmo3dDE4NXliZVZ1MWJvQmVVdTBZTmtuY2U0NTVEejRoV29RaG9lMTBJOHphcWpXZzlEczF0aDJFSnRROTdZd1VQbU9BWGRmWk9TcnNvbml6X2xPWktpSmZHWVpYUnNZeUNJLWFQSTVQZ2Z1Zw?oc=5",
+      "name": "Google News — Tech",
+      "date": "2026-12-12T10:28:30+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-12T11:54:14.082792+00:00",
+  "updated_at": "2026-12-12T11:54:14.083103+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T11:54:14.082796+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

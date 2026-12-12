@@ -1,0 +1,31 @@
+{
+  "id": "20261212-cybersecurity-gaps-expose-weak-links-across-india",
+  "title": "Cybersecurity gaps expose weak links across India's automotive supply chain - ET Auto",
+  "summary": "Cybersecurity gaps expose weak links across India's automotive supply chain&nbsp;&nbsp;ET Auto",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVExMkNHSlNaZmdFeFBzMWRmRHhQZ3hVRzd0M2NBVWZQWThtZUt4U0pYUS1kOS1LRGdCZS1fNl9DTmg2R096eEQtLWlCVXBVVmUzUzJpdk8zVkVfSldlU003QnR3T2dldzVDRTA1RjljUHRDb1ljb3QwVkVua2hWNmJaYWNUTGJTajhTVm9ZRGhHcWdOU2tmR1R4bnlncHVzaURGNG9qbGNkamJrXzJTTjN0bUNNUmJiRzhPeG5MZmdCb0V1cTYyWDVXb0hZVGYxcXJDd3YyZURQQk9kQUFUMtIB5gFBVV95cUxQR1dWMV9rOXR4RWcwOWRJR18zUENEd0dibjFxQjFzR280bllvSzZ5TGRXVDVfaGtzTlVFMV9tdlZZVUpEVVl3QzhNTGVYaklHNnVqX09RVS1ld0lnZEtmbTVZVF9vQk1WYjgzamRfMDlDU3A0dV9VbFNudnRtSnh1dDFIR28wQy1pc3hMWm04YUNkblFMaHA0S0p3elpLNXlsSktTekc0Z3NwM2FiU3V2dXRDRXFKZnlCX3FQejNzVFFKcXU3dzBRR1MtVklTaFJfSDN2bWFHaTlSeVc1akRhbHNvVTVDUQ?oc=5",
+      "name": "Google News — Tech",
+      "date": "2026-12-12T08:06:32+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-12T11:54:14.062379+00:00",
+  "updated_at": "2026-12-12T11:54:14.062728+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T11:54:14.062382+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

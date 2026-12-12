@@ -1,0 +1,31 @@
+{
+  "id": "20261212-how-much-electricity-and-water-does-chatgpt-use-op",
+  "title": "How much electricity and water does ChatGPT use? OpenAI study reveals the numbers - The Indian Express",
+  "summary": "How much electricity and water does ChatGPT use? OpenAI study reveals the numbers&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRjRDZW0xUVpndEpEamFCZ05yV2o3ZDNMOElPalpBWVp1NDhtQkE4LVdJaEhmQWQ4VkNPNTFtVzNZOG9WcGJ6UFFNUEZScW5PTExIN0JWZkhGWU1qZElJamRzclJ6WlhnT25LZmJ6WW95TUZOci11NjBDbjVFcWJPTHEzWldBRkNnU3NyT1BSNmdQTWQ1OXRDdWdWODJrNlNzSFJzejhsRWxpN2NyQk5jeHdvbjE2SllTTzJOR1VuOHphSWPSAcoBQVVfeXFMUFJRM0VkendxZEp2dVJyZWV2aTcwMzU2TW5mSmNVU2FJaEcyWHFYMkF5d19PbXNoVDhXaDVGQzVFX29UeVVKVWZOdFdoU2VGTnFlLTNVMmt1ZHVHZXRKc1hSZXRDS2ZFZUJhZ05aM3VpOE5iY25DdDd4ZldMQjFhZ3ViQ3dzakpKLUVRamJMRUNqTll0Z2NITGtNSlN4c2YyS2FWRTRnZFdFaU80NjVCbmVGMVBWUU9leEJpcXNJQ2cteHVON3BHR3dzUQ?oc=5",
+      "name": "Google News — AI",
+      "date": "2026-12-12T08:21:41+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-12T11:54:14.041743+00:00",
+  "updated_at": "2026-12-12T11:54:14.042249+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T11:54:14.041750+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
