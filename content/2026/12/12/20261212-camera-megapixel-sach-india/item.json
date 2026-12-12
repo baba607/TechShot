@@ -1,0 +1,41 @@
+{
+  "id": "20261212-camera-megapixel-sach-india",
+  "title": "Camera Megapixel Sach India",
+  "summary": "Zyada megapixel ka matlab hamesha behtar photo nahi; bada sensor zyada roshni pakadta hai isliye raat aur kam roshni me photo saaf aati hai, megapixel zyada crop ya badi print me kaam aata hai, aur OIS, aperture aur software bhi photo tay karte hain.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Gadgets Now — How to pick the best camera phone",
+      "url": "https://gadgetsnow.indiatimes.com/how-to/how-to-pick-the-best-camera-phone-things-you-must-check/amp_articleshow/132808726.cms",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "IEEE Spectrum — Pixels: Size Matters",
+      "url": "https://spectrum.ieee.org/pixels-size-matters",
+      "date": "2026-12-12"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-12T00:29:43.966380+00:00",
+  "updated_at": "2026-12-12T00:29:43.966380+00:00",
+  "history": [
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research queue / evergreen seed."
+    },
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (12 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-12T00:29:43.966380+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
