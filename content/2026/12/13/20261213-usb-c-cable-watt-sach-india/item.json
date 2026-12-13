@@ -15,9 +15,9 @@
       "date": "2026-12-13"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-13T00:29:58.807832+00:00",
-  "updated_at": "2026-12-13T00:59:54.472326+00:00",
+  "updated_at": "2026-12-13T18:12:27.479491+00:00",
   "history": [
     {
       "at": "2026-12-13T00:29:58.807838+00:00",
@@ -54,7 +54,198 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success run 108 + audio check pass 2026-12-13 (33.0s, mean -17.2dB, no long silence, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-13T18:12:27.479485+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Aq9VrlnsmW86bqyhm-fd_gd\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "--1OdzE6z1A",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/--1OdzE6z1A"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "USB-C Cable Watt Sach India",
+      "related_keywords": [
+        "Har USB",
+        "ya 240 watt rating",
+        "cable aksar 60 watt",
+        "Har USB-C cable",
+        "aam cable aksar 60",
+        "aksar 60 watt tak",
+        "watt tak simit rehti",
+        "sach jaano",
+        "watt tak charging deti",
+        "paisa bachega",
+        "Gbps rating alag",
+        "tez data transfer"
+      ],
+      "search_terms": [
+        "usb-c cable watt sach india",
+        "har usb",
+        "ya 240 watt rating",
+        "cable aksar 60 watt",
+        "har usb-c cable",
+        "aam cable aksar 60",
+        "aksar 60 watt tak",
+        "watt tak simit rehti",
+        "sach jaano"
+      ],
+      "entities": [
+        "Har USB",
+        "aam cable aksar 60 watt",
+        "cable aksar 60 watt tak",
+        "aksar 60 watt tak simit",
+        "ya 240 watt rating"
+      ],
+      "key_points": [
+        "Aam cable aksar sirf saath watt tak charging deti hai, chahe charger sau watt ka hi kyun na ho",
+        "Laptop ke liye sau ya do sau chaalis watt rating wali cable dekho, aur packet par watt zaroor padho",
+        "Data speed alag cheez hai, isliye tez transfer chahiye to Gbps rating bhi check karo",
+        "Sahi cable se charging aur transfer dono tez honge"
+      ],
+      "content_terms": [
+        "cable",
+        "watt",
+        "usb-c",
+        "sach",
+        "har",
+        "jaisi",
+        "rating",
+        "jaano",
+        "paisa",
+        "bachega",
+        "tez",
+        "transfer",
+        "aam",
+        "aksar",
+        "tak",
+        "laptop",
+        "ya",
+        "data",
+        "gbps",
+        "alag",
+        "check",
+        "60",
+        "simit",
+        "rehti",
+        "100",
+        "240",
+        "charging",
+        "deti",
+        "chahe",
+        "charger",
+        "hi",
+        "kyun",
+        "na",
+        "chaali",
+        "packet",
+        "zaroor",
+        "padho",
+        "speed",
+        "cheez",
+        "isliye",
+        "sahi",
+        "dono",
+        "honge"
+      ],
+      "sources": [
+        "RSQ",
+        "FaultNote"
+      ]
+    },
+    "main_keyword": "USB-C Cable Watt Sach India",
+    "related_keywords": [
+      "Har USB",
+      "ya 240 watt rating",
+      "cable aksar 60 watt",
+      "Har USB-C cable",
+      "aam cable aksar 60",
+      "aksar 60 watt tak",
+      "watt tak simit rehti",
+      "sach jaano",
+      "watt tak charging deti",
+      "paisa bachega",
+      "Gbps rating alag",
+      "tez data transfer"
+    ],
+    "search_terms": [
+      "usb-c cable watt sach india",
+      "har usb",
+      "ya 240 watt rating",
+      "cable aksar 60 watt",
+      "har usb-c cable",
+      "aam cable aksar 60",
+      "aksar 60 watt tak",
+      "watt tak simit rehti",
+      "sach jaano"
+    ],
+    "youtube": {
+      "title": "USB-C Cable Watt Sach India | Har USB, aam cable aksar 60 watt, cable aksar 60 watt tak",
+      "description": "USB-C Cable Watt Sach India: Har USB-C cable ek jaisi nahi hoti; aam cable aksar 60 watt tak simit rehti hai, laptop ke liye 100 ya 240 watt rating dekho, aur tez data transfer ke liye Gbps rating alag se check karo.\nIs video me Har USB, ya 240 watt rating, cable aksar 60 watt, Har USB-C cable, aam cable aksar 60 par detail hai.\nTopics: usb-c cable watt sach india, har usb, ya 240 watt rating, cable aksar 60 watt, har usb-c cable, aam cable aksar 60.\nSources: RSQ, FaultNote.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#USBCCableWattSachIndia #HarUSB #CableAksar60WattTak #Ya240WattRating",
+      "tags": [
+        "usb-c cable watt sach india",
+        "har usb",
+        "ya 240 watt rating",
+        "cable aksar 60 watt",
+        "har usb-c cable",
+        "aam cable aksar 60",
+        "aksar 60 watt tak",
+        "watt tak simit rehti",
+        "sach jaano",
+        "watt tak charging deti",
+        "paisa bachega",
+        "gbps rating alag",
+        "tez data transfer",
+        "aam cable aksar 60 watt",
+        "cable aksar 60 watt tak"
+      ],
+      "hashtags": [
+        "#USBCCableWattSachIndia",
+        "#HarUSB",
+        "#CableAksar60WattTak",
+        "#Ya240WattRating"
+      ]
+    },
+    "instagram": {
+      "caption": "USB-C Cable Watt Sach India\n\nHar USB-C cable ek jaisi nahi, sach jaano, paisa bachega!\n\n• Aam cable aksar sirf saath watt tak charging deti hai, chahe charger sau watt ka hi kyun na ho\n\n• Laptop ke liye sau ya do sau chaalis watt rating wali cable dekho, aur packet par watt zaroor padho\n\n• Data speed alag cheez hai, isliye tez transfer chahiye to Gbps rating bhi check karo\n\nAapka pick kaunsa hai? Comment me batao.\n\n#USBCCableWattSachIndia #HarUSB #AamCableAksar60Watt #CableAksar60WattTak #Aksar60WattTakSimit #Ya240WattRating #HarUSBCCable #WattTakSimitRehti #SachJaano #WattTakChargingDeti",
+      "hashtags": [
+        "#USBCCableWattSachIndia",
+        "#HarUSB",
+        "#AamCableAksar60Watt",
+        "#CableAksar60WattTak",
+        "#Aksar60WattTakSimit",
+        "#Ya240WattRating",
+        "#HarUSBCCable",
+        "#WattTakSimitRehti",
+        "#SachJaano",
+        "#WattTakChargingDeti"
+      ]
+    },
+    "facebook": {
+      "description": "USB-C Cable Watt Sach India — Har USB-C cable ek jaisi nahi hoti; aam cable aksar 60 watt tak simit rehti hai, laptop ke liye 100 ya 240 watt rating dekho, aur tez data transfer ke liye Gbps rating alag se check karo.\n\nLaptop ke liye sau ya do sau chaalis watt rating wali cable dekho, aur packet par watt zaroor padho Data speed alag cheez hai, isliye tez transfer chahiye to Gbps rating bhi check karo\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#USBCCableWattSachIndia #AamCableAksar60Watt #Aksar60WattTakSimit #HarUSB #CableAksar60WattTak",
+      "hashtags": [
+        "#USBCCableWattSachIndia",
+        "#AamCableAksar60Watt",
+        "#Aksar60WattTakSimit",
+        "#HarUSB",
+        "#CableAksar60WattTak"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-13T18:12:25.757723+00:00"
+  }
 }
