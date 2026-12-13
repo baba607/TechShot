@@ -1,0 +1,31 @@
+{
+  "id": "20261213-openai-s-china-paradox-no-chatgpt-access-but-a-new",
+  "title": "OpenAI's China paradox: No ChatGPT access, but a new subsidiary for hardware - Telegraph India",
+  "summary": "OpenAI's China paradox: No ChatGPT access, but a new subsidiary for hardware&nbsp;&nbsp;Telegraph India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVIyc0JxQW9yMEpNRFBDenpnLTVlWjNSTUlQaFltcDFWVDhMVjB4a0Mzdm9tZ3dXNFBNci1vMUllYnEteDJTd2M0UFJyX0JjT1RRT2RXZVc3RWlfb2Uwd2dWbDh0Z2M5ZTROcHoydDdJVjltaEVib2Y0ZUhLM0lRcVQzSzdGRjA5WUdjT1V4OTF5eWRjWnN6S181Y3BTTmI1ck9uMmNrMVVjcFk2VlFGX25ZbEdScnpNa2VTV2ZEVdIBxAFBVV95cUxPYTFiMlpIeWMtbTFubFFiOURsSXNrT210X1BJdjExOUROM3J5SVdzdGxlZ245SnJ6eDJDd1B1VlVMTGE4ekJJLTU3Q21FXzlpbExzdF9HMERRYXJ1TFl2Y05kX0dvWDN2RUEyQWZ0WDBjeDh6RHEyRTJpenZFWlVOamU1UkNXRU9fbVc0eWRTMkVUTHI1aGJqNm00LXh5N2RQb2ZidkVkZi1JQnVfbUhQRUVlakZjY1gwWl9XeFdUbHB6eDAx?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-12T06:07:19+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-13T09:43:03.045963+00:00",
+  "updated_at": "2026-12-13T09:43:03.046347+00:00",
+  "history": [
+    {
+      "at": "2026-12-13T09:43:03.045967+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

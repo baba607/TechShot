@@ -1,0 +1,31 @@
+{
+  "id": "20261213-openai-will-not-reveal-hardware-device-in-2026-as",
+  "title": "OpenAI will not reveal hardware device in 2026 as planned: Report - The Indian Express",
+  "summary": "OpenAI will not reveal hardware device in 2026 as planned: Report&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMjRpT1dkT0N1M0p2dWYyckVaZ0EwRWpiNFBrdUYxRmZBVW1DQm1fRzZsNW9Qd21fY195bjQtc21sbGVHVDJpLUFKSEpVZTBzZTZrZkp6RFliLVJVbHFmcEM5dnVRd3ZSNE52WFYweWRWMms2MVZtdnNfYVdOZDFtaUNhWGZYekVQZnJnSEtTRkpXb08tT0dycERHa2Z1OEdYRlZ4cHY2dlhwV1V2NElEUzdEMFdyam9BYWpsT0hoNDRfdlBUSWU0QV9OS1gyTENJZlV0QW1qWTBrQWvSAeIBQVVfeXFMTVJOc2JsekQyVUF4SW9CUnhOU0Rfd2x3dEtVV1k3T3FGYUlTWm1WZFNGa3Q0cXdBa0JHYlBvX0lGNW45NkNsdVVwZC0wZl9YVXVXYmQzSU5nYldYd1p6Skw4ekJKNlJEaWhMcUg3ejNvWVAtUlZycERuRWxyZlV6UmJLTk1oUFh5dFhvNUlYY250RndYU29zMHdZc1hNeXpaNGJCNGpGbVRua0ZGVDV6Tjhwc2Y3Z0FYR0tXNlFpODF2WnprMnhJMmQtckJlaXdYekhxcUVaeWNWazluNmsyNXF6dw?oc=5",
+      "name": "Google News — AI",
+      "date": "2026-12-13T02:30:42+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-13T09:43:02.996707+00:00",
+  "updated_at": "2026-12-13T09:43:02.997213+00:00",
+  "history": [
+    {
+      "at": "2026-12-13T09:43:02.996712+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
