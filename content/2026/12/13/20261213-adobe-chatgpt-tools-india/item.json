@@ -15,9 +15,9 @@
       "date": "2026-12-10"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-13T00:29:58.804921+00:00",
-  "updated_at": "2026-12-13T00:59:54.471076+00:00",
+  "updated_at": "2026-12-13T05:20:12.267425+00:00",
   "history": [
     {
       "at": "2026-12-13T00:29:58.804938+00:00",
@@ -54,7 +54,192 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build success run 107 + audio check pass 2026-12-13 (35.7s, mean -17.7dB, no long silence, transcript order hook-items-CTA verified)"
+    },
+    {
+      "at": "2026-12-13T05:20:12.267415+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A9rLefClyuwPDQo-QFoqlPx\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "h_AjH4SLE6E",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/h_AjH4SLE6E"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Adobe ChatGPT Tools India",
+      "related_keywords": [
+        "Photoshop aa gaya",
+        "OpenAI ne partnership badhayi",
+        "photo video design PDF",
+        "banaye ya edit kiye",
+        "ya edit kiye ja",
+        "edit kiye ja sakte",
+        "sach jaano",
+        "PDF banaye ya edit",
+        "features plan",
+        "nirbhar honge",
+        "marketing tools",
+        "Marketing team campaign"
+      ],
+      "search_terms": [
+        "adobe chatgpt tools india",
+        "photoshop aa gaya",
+        "openai ne partnership badhayi",
+        "photo video design pdf",
+        "banaye ya edit kiye",
+        "ya edit kiye ja",
+        "edit kiye ja sakte",
+        "sach jaano",
+        "pdf banaye ya edit"
+      ],
+      "entities": [],
+      "key_points": [
+        "Adobe aur OpenAI ne partnership badhayi hai, taaki creative aur marketing tools ek hi chat me milein",
+        "Photoshop, Firefly, Premiere, Acrobat aur Express se photo, video, design aur PDF banaye ya edit kiye ja sakte hain",
+        "Marketing team campaign aur audience ka kaam bhi ChatGPT se dekh sakegi",
+        "Dhyaan rahe, kuch features plan aur access par nirbhar honge"
+      ],
+      "content_terms": [
+        "chatgpt",
+        "tool",
+        "adobe",
+        "photoshop",
+        "aa",
+        "gaya",
+        "aasaan",
+        "sach",
+        "jaano",
+        "openai",
+        "ne",
+        "partnership",
+        "badhayi",
+        "firefly",
+        "premiere",
+        "acrobat",
+        "expres",
+        "photo",
+        "design",
+        "pdf",
+        "chat",
+        "banaye",
+        "ya",
+        "edit",
+        "kiye",
+        "ja",
+        "sakte",
+        "feature",
+        "plan",
+        "acces",
+        "nirbhar",
+        "honge",
+        "milte",
+        "marketing",
+        "taaki",
+        "creative",
+        "hi",
+        "milein",
+        "team",
+        "campaign",
+        "audience",
+        "dekh",
+        "sakegi",
+        "dhyaan",
+        "rahe"
+      ],
+      "sources": [
+        "Storyboard18",
+        "Futurum Group"
+      ]
+    },
+    "main_keyword": "Adobe ChatGPT Tools India",
+    "related_keywords": [
+      "Photoshop aa gaya",
+      "OpenAI ne partnership badhayi",
+      "photo video design PDF",
+      "banaye ya edit kiye",
+      "ya edit kiye ja",
+      "edit kiye ja sakte",
+      "sach jaano",
+      "PDF banaye ya edit",
+      "features plan",
+      "nirbhar honge",
+      "marketing tools",
+      "Marketing team campaign"
+    ],
+    "search_terms": [
+      "adobe chatgpt tools india",
+      "photoshop aa gaya",
+      "openai ne partnership badhayi",
+      "photo video design pdf",
+      "banaye ya edit kiye",
+      "ya edit kiye ja",
+      "edit kiye ja sakte",
+      "sach jaano",
+      "pdf banaye ya edit"
+    ],
+    "youtube": {
+      "title": "Adobe ChatGPT Tools India | Photoshop aa gaya, OpenAI ne partnership badhayi, photo video design PDF",
+      "description": "Adobe ChatGPT Tools India: Adobe aur OpenAI ne partnership badhayi; Photoshop, Firefly, Premiere, Acrobat aur Express ke tools ChatGPT me milte hain, photo video design PDF ek chat me banaye ya edit kiye ja sakte hain, kuch features plan aur access par nirbhar honge.\nIs video me Photoshop aa gaya, OpenAI ne partnership badhayi, photo video design PDF, banaye ya edit kiye, ya edit kiye ja par detail hai.\nTopics: adobe chatgpt tools india, photoshop aa gaya, openai ne partnership badhayi, photo video design pdf, banaye ya edit kiye, ya edit kiye ja.\nSources: Storyboard18, Futurum Group.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#AdobeChatGptToolsIndia #PhotoshopAaGaya #PhotoVideoDesignPdf #YaEditKiyeJa",
+      "tags": [
+        "adobe chatgpt tools india",
+        "photoshop aa gaya",
+        "openai ne partnership badhayi",
+        "photo video design pdf",
+        "banaye ya edit kiye",
+        "ya edit kiye ja",
+        "edit kiye ja sakte",
+        "sach jaano",
+        "pdf banaye ya edit",
+        "features plan",
+        "nirbhar honge",
+        "marketing tools",
+        "marketing team campaign"
+      ],
+      "hashtags": [
+        "#AdobeChatGptToolsIndia",
+        "#PhotoshopAaGaya",
+        "#PhotoVideoDesignPdf",
+        "#YaEditKiyeJa"
+      ]
+    },
+    "instagram": {
+      "caption": "Adobe ChatGPT Tools India\n\nChatGPT me Photoshop aa gaya, 5 tools se kaam aasaan, sach jaano!\n\n• Adobe aur OpenAI ne partnership badhayi hai, taaki creative aur marketing tools ek hi chat me milein\n\n• Photoshop, Firefly, Premiere, Acrobat aur Express se photo, video, design aur PDF banaye ya edit kiye ja sakte hain\n\n• Marketing team campaign aur audience ka kaam bhi ChatGPT se dekh sakegi\n\nAapka pick kaunsa hai? Comment me batao.\n\n#AdobeChatGptToolsIndia #PhotoshopAaGaya #OpenAINePartnershipBadhayi #PhotoVideoDesignPdf #BanayeYaEditKiye #YaEditKiyeJa #EditKiyeJaSakte #SachJaano #PdfBanayeYaEdit #FeaturesPlan",
+      "hashtags": [
+        "#AdobeChatGptToolsIndia",
+        "#PhotoshopAaGaya",
+        "#OpenAINePartnershipBadhayi",
+        "#PhotoVideoDesignPdf",
+        "#BanayeYaEditKiye",
+        "#YaEditKiyeJa",
+        "#EditKiyeJaSakte",
+        "#SachJaano",
+        "#PdfBanayeYaEdit",
+        "#FeaturesPlan"
+      ]
+    },
+    "facebook": {
+      "description": "Adobe ChatGPT Tools India — Adobe aur OpenAI ne partnership badhayi; Photoshop, Firefly, Premiere, Acrobat aur Express ke tools ChatGPT me milte hain, photo video design PDF ek chat me banaye ya edit kiye ja sakte hain, kuch features plan aur access par nirbhar honge.\n\nPhotoshop, Firefly, Premiere, Acrobat aur Express se photo, video, design aur PDF banaye ya edit kiye ja sakte hain Marketing team campaign aur audience ka kaam bhi ChatGPT se dekh sakegi\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#AdobeChatGptToolsIndia #OpenAINePartnershipBadhayi #BanayeYaEditKiye #PhotoshopAaGaya #PhotoVideoDesignPdf",
+      "hashtags": [
+        "#AdobeChatGptToolsIndia",
+        "#OpenAINePartnershipBadhayi",
+        "#BanayeYaEditKiye",
+        "#PhotoshopAaGaya",
+        "#PhotoVideoDesignPdf"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-13T05:20:10.053710+00:00"
+  }
 }
