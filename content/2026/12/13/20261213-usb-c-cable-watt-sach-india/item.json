@@ -1,0 +1,42 @@
+{
+  "id": "20261213-usb-c-cable-watt-sach-india",
+  "title": "USB-C Cable Watt Sach India",
+  "summary": "Har USB-C cable ek jaisi nahi hoti; aam cable aksar 60 watt tak simit rehti hai, laptop ke liye 100 ya 240 watt rating dekho, aur tez data transfer ke liye Gbps rating alag se check karo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "RSQ — USB-C Cables power and data limits",
+      "url": "https://rsq.kr/tech/usb-c-cables-power-and-data-limits/",
+      "date": "2026-11-18"
+    },
+    {
+      "name": "FaultNote — How to choose a USB-C cable",
+      "url": "https://faultnote.com/en/learn/comparisons/usb-c-cable-data-rate-wattage-video-choice/",
+      "date": "2026-12-13"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-13T00:29:58.807832+00:00",
+  "updated_at": "2026-12-13T00:29:58.808286+00:00",
+  "history": [
+    {
+      "at": "2026-12-13T00:29:58.807838+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-13T00:29:58.808074+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (13 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-13T00:29:58.808283+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
