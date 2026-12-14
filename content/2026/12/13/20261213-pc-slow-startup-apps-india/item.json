@@ -15,9 +15,9 @@
       "date": "2026-11-04"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-13T00:31:58.487553+00:00",
-  "updated_at": "2026-12-13T01:17:16.644204+00:00",
+  "updated_at": "2026-12-14T00:00:37.066926+00:00",
   "history": [
     {
       "at": "2026-12-13T00:31:58.487561+00:00",
@@ -54,7 +54,197 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #110 success (retry after #109 TTS fail); audio check pass 32.1s, no silence >0.8s, order hook-items-tip-CTA last"
+    },
+    {
+      "at": "2026-12-14T00:00:37.066919+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ApfRc39LejaGhIeqv6ZA38u\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "5DiDjaP6UDo",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/5DiDjaP6UDo"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "PC Slow Startup Apps India",
+      "related_keywords": [
+        "Settings Apps Startup",
+        "Task Manager",
+        "Windows 11 PC slow",
+        "PC slow start",
+        "badi wajah startup apps",
+        "gair-zaroori apps band",
+        "start tez",
+        "Aksar wajah woh apps",
+        "wajah woh apps hote",
+        "sach jaano",
+        "driver tools band",
+        "High impact pehle"
+      ],
+      "search_terms": [
+        "pc slow startup apps india",
+        "windows 11 pc slow",
+        "pc slow startup apps kaise karein",
+        "pc slow startup apps fix",
+        "settings apps startup",
+        "task manager",
+        "pc slow start",
+        "badi wajah startup apps",
+        "gair-zaroori apps band",
+        "start tez",
+        "aksar wajah woh apps"
+      ],
+      "entities": [
+        "Settings Apps Startup",
+        "Task Manager",
+        "Windows 11 PC slow",
+        "PC slow start ki badi"
+      ],
+      "key_points": [
+        "Aksar wajah woh apps hote hain jo Windows ke saath khud shuru ho jaate hain",
+        "Settings me Apps, phir Startup kholo aur jo app turant nahi chahiye use band kar do",
+        "Task Manager me Startup apps par High impact wale app pehle dekho",
+        "Antivirus aur zaroori driver tools band mat karo",
+        "Restart karke farq khud dekho"
+      ],
+      "content_terms": [
+        "apps",
+        "pc",
+        "slow",
+        "startup",
+        "setting",
+        "start",
+        "band",
+        "window",
+        "11",
+        "tez",
+        "sach",
+        "jaano",
+        "wajah",
+        "task",
+        "manager",
+        "high",
+        "impact",
+        "pehle",
+        "antiviru",
+        "driver",
+        "tool",
+        "badi",
+        "gair-zaroori",
+        "khud",
+        "app",
+        "aksar",
+        "woh",
+        "hote",
+        "shuru",
+        "jaate",
+        "phir",
+        "kholo",
+        "turant",
+        "use",
+        "zaroori",
+        "restart",
+        "karke",
+        "farq"
+      ],
+      "sources": [
+        "Windows Now",
+        "AppMaxx"
+      ]
+    },
+    "main_keyword": "PC Slow Startup Apps India",
+    "related_keywords": [
+      "Settings Apps Startup",
+      "Task Manager",
+      "Windows 11 PC slow",
+      "PC slow start",
+      "badi wajah startup apps",
+      "gair-zaroori apps band",
+      "start tez",
+      "Aksar wajah woh apps",
+      "wajah woh apps hote",
+      "sach jaano",
+      "driver tools band",
+      "High impact pehle"
+    ],
+    "search_terms": [
+      "pc slow startup apps india",
+      "windows 11 pc slow",
+      "pc slow startup apps kaise karein",
+      "pc slow startup apps fix",
+      "settings apps startup",
+      "task manager",
+      "pc slow start",
+      "badi wajah startup apps",
+      "gair-zaroori apps band",
+      "start tez",
+      "aksar wajah woh apps"
+    ],
+    "youtube": {
+      "title": "PC Slow Startup Apps India | Settings Apps Startup, Task Manager, Windows 11 PC slow",
+      "description": "PC Slow Startup Apps India: PC slow start ki badi wajah startup apps hain; Settings Apps Startup se gair-zaroori apps band karo, Task Manager me High impact pehle dekho, antivirus aur driver tools band mat karo.\nIs video me Settings Apps Startup, Task Manager, Windows 11 PC slow, PC slow start, badi wajah startup apps par detail hai.\nTopics: pc slow startup apps india, windows 11 pc slow, pc slow startup apps kaise karein, pc slow startup apps fix, settings apps startup, task manager.\nSources: Windows Now, AppMaxx.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#PCSlowStartupAppsIndia #SettingsAppsStartup #Windows11PCSlow #BadiWajahStartupApps",
+      "tags": [
+        "pc slow startup apps india",
+        "settings apps startup",
+        "task manager",
+        "windows 11 pc slow",
+        "pc slow start",
+        "badi wajah startup apps",
+        "gair-zaroori apps band",
+        "start tez",
+        "aksar wajah woh apps",
+        "wajah woh apps hote",
+        "sach jaano",
+        "driver tools band",
+        "high impact pehle",
+        "pc slow startup apps kaise karein",
+        "pc slow startup apps fix"
+      ],
+      "hashtags": [
+        "#PCSlowStartupAppsIndia",
+        "#SettingsAppsStartup",
+        "#Windows11PCSlow",
+        "#BadiWajahStartupApps"
+      ]
+    },
+    "instagram": {
+      "caption": "PC Slow Startup Apps India\n\nWindows 11 PC slow? 3 setting se start tez karo, sach jaano!\n\n• Aksar wajah woh apps hote hain jo Windows ke saath khud shuru ho jaate hain\n\n• Settings me Apps, phir Startup kholo aur jo app turant nahi chahiye use band kar do\n\n• Task Manager me Startup apps par High impact wale app pehle dekho\n\nAapka pick kaunsa hai? Comment me batao.\n\n#PCSlowStartupAppsIndia #SettingsAppsStartup #TaskManager #Windows11PCSlow #PCSlowStartBadi #BadiWajahStartupApps #GairZarooriAppsBand #StartTez #AksarWajahWohApps #WajahWohAppsHote",
+      "hashtags": [
+        "#PCSlowStartupAppsIndia",
+        "#SettingsAppsStartup",
+        "#TaskManager",
+        "#Windows11PCSlow",
+        "#PCSlowStartBadi",
+        "#BadiWajahStartupApps",
+        "#GairZarooriAppsBand",
+        "#StartTez",
+        "#AksarWajahWohApps",
+        "#WajahWohAppsHote"
+      ]
+    },
+    "facebook": {
+      "description": "PC Slow Startup Apps India — PC slow start ki badi wajah startup apps hain; Settings Apps Startup se gair-zaroori apps band karo, Task Manager me High impact pehle dekho, antivirus aur driver tools band mat karo.\n\nSettings me Apps, phir Startup kholo aur jo app turant nahi chahiye use band kar do Task Manager me Startup apps par High impact wale app pehle dekho\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#PCSlowStartupAppsIndia #TaskManager #PCSlowStartBadi #SettingsAppsStartup #Windows11PCSlow",
+      "hashtags": [
+        "#PCSlowStartupAppsIndia",
+        "#TaskManager",
+        "#PCSlowStartBadi",
+        "#SettingsAppsStartup",
+        "#Windows11PCSlow"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-14T00:00:35.528500+00:00"
+  }
 }
