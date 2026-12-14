@@ -1,0 +1,42 @@
+{
+  "id": "20261214-5g-band-check-india",
+  "title": "5G Band Check India",
+  "summary": "5G phone me Bharat ke liye n78 band sabse zaroori, Jio ke liye n28 bhi; n28 se indoor aur chhote sheher me signal behtar, official spec sheet me band list padho, dibbe par 5G kaafi nahi.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "iTechGuides — 5G Bands in India Explained n28 n78 Jio Airtel Vi",
+      "url": "https://www.itechguides.com/supported-5g-bands-in-india-n28-n78-airtel-jio-and-vi/",
+      "date": "2026-08-14"
+    },
+    {
+      "name": "AndroidPure — 5G Phones in India n78 n28 check",
+      "url": "https://www.androidpure.com/list-of-phones-that-support-5g-in-india/",
+      "date": "2026-11-20"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-14T00:31:07.128847+00:00",
+  "updated_at": "2026-12-14T00:31:07.129304+00:00",
+  "history": [
+    {
+      "at": "2026-12-14T00:31:07.128853+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-14T00:31:07.129085+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (14 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-14T00:31:07.129301+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
