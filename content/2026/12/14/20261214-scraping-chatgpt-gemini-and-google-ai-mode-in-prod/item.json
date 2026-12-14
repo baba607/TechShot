@@ -1,0 +1,31 @@
+{
+  "id": "20261214-scraping-chatgpt-gemini-and-google-ai-mode-in-prod",
+  "title": "Scraping ChatGPT, Gemini and Google AI Mode in Production: 30 Days of Success Rates - HackerNoon",
+  "summary": "Scraping ChatGPT, Gemini and Google AI Mode in Production: 30 Days of Success Rates&nbsp;&nbsp;HackerNoon",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaHhTTkFyTlpTMTl4STVvbzVNNG96MG5hUTc1UVNBbk1uU3FOdks1RTd2dG9tWW9sX0QtVDVuZmRQUWhUWjhZWENKamFnYVh1cTJ1VVI2dl92VUItQUktQWVkOXhTSjBKa2kwUEphUmx0d282dFpzSnE0bm1LdHZNU3JpSGdSVC02Ml9FdVE5NUhIRGZ5d3lQV1liR3Q4Wmh0UktXb3pfQQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-14T08:52:10+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-14T10:03:29.701264+00:00",
+  "updated_at": "2026-12-14T10:03:29.701660+00:00",
+  "history": [
+    {
+      "at": "2026-12-14T10:03:29.701269+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

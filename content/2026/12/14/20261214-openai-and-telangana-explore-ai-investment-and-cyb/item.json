@@ -1,0 +1,31 @@
+{
+  "id": "20261214-openai-and-telangana-explore-ai-investment-and-cyb",
+  "title": "OpenAI and Telangana Explore AI Investment and Cybersecurity Partnership - The 420.in",
+  "summary": "OpenAI and Telangana Explore AI Investment and Cybersecurity Partnership&nbsp;&nbsp;The 420.in",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZVJhbjRFdVdIY3FkQko1Rm5nUUdYcDZDQ2l0WURrYzgyaVIySEVDRkstMG1FdXVVaHQ4WmFwdlNJeUVXY3cxd0tKSklWc0xNMmVCNXdWcnppcVVZNTNUSVlQX3VReEdadnVlLQ?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-14T04:10:20+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-14T10:03:29.786614+00:00",
+  "updated_at": "2026-12-14T10:03:29.787060+00:00",
+  "history": [
+    {
+      "at": "2026-12-14T10:03:29.786619+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

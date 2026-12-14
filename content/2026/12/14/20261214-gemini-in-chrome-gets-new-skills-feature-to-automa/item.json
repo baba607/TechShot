@@ -1,0 +1,31 @@
+{
+  "id": "20261214-gemini-in-chrome-gets-new-skills-feature-to-automa",
+  "title": "Gemini in Chrome gets new ‘skills’ feature to automate tasks: Here’s how to create your own - The Indian Express",
+  "summary": "Gemini in Chrome gets new ‘skills’ feature to automate tasks: Here’s how to create your own&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYnVWNlh3YzVQZjhJN3QxX0xVYmpYTDdZaDNtQ2daUGd4ZFR3Z1NIQlZWVGE5VExpNi1fUDFpWGxpSDhaTU5xamZCSVQ2UlREZU1tMWM5TVNmbDJyRFlld29hOVRCaWJaS3E1QXhMa2k5MmxaeTMzdllNS0t5bk9VOEx3Ui16UTdrNzRxZ210UGpaMG9faGo4OVFON2x0a2ZITXgzRXgzS2F2NzMxLUFEZWRoRFR0VnhIUEtSeTBHdUY5WmfSAcoBQVVfeXFMUHB0SEJuakVUcGhYVjhJRXIwS3hhNHk0OVUtbW9nMjVPbTVtazdneTBRc3JpS2V0Vnp6bWpqamJxdXhWbmM5R3Y4elpJMUVkNmJjeDl4SzdVc0J3dUQ3NGEzaThycXJYenlLaXJPaGQ4MGlBN0tVUXpqbmtFTXduMWYwZWxfcmlUR3owX25zZzN4OW91aXM4SFNYSmdMTlVudHlzZmJ5THlPLVB4NFh2X2ExZlR6RGppdE5zR0hocldERktIOEV3TUpvUQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-14T08:23:39+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-14T10:03:29.650316+00:00",
+  "updated_at": "2026-12-14T10:03:29.650884+00:00",
+  "history": [
+    {
+      "at": "2026-12-14T10:03:29.650323+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

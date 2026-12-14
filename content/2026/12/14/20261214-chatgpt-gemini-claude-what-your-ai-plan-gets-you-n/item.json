@@ -1,0 +1,31 @@
+{
+  "id": "20261214-chatgpt-gemini-claude-what-your-ai-plan-gets-you-n",
+  "title": "ChatGPT, Gemini, Claude: What your AI plan gets you now - Notebookcheck",
+  "summary": "ChatGPT, Gemini, Claude: What your AI plan gets you now&nbsp;&nbsp;Notebookcheck",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGFGZ3c2MTdFSWVHX3FZMnhlWV9uSl9wUDFpNjllY0hQb2dhTElONXI1aFhsRGQ1MnRaVk8wUkFGTERmMy14Y2trUzFaNExLR1ZLWnBwNl9HanlRcmtHbDRQcEtfR2l2OG5IanN5cC1JcEIwYmlSWXZSZ21YS3h3T0doZkdHbUdBZWZGbl9aS3g1X3JBLThXUWNuNllRQQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-14T09:10:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-14T10:03:29.684309+00:00",
+  "updated_at": "2026-12-14T10:03:29.684691+00:00",
+  "history": [
+    {
+      "at": "2026-12-14T10:03:29.684314+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
