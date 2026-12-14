@@ -1,0 +1,42 @@
+{
+  "id": "20261214-iit-drone-hub-india",
+  "title": "IIT Drone Hub India",
+  "summary": "IIT Kanpur me Bharat ka pehla National Military Drone Technology Hub shuru hua, paanch sau crore shuruaati funding, sena DRDO startups researchers milkar desi drone aur counter drone technology, design testing certification ek jagah.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Business Standard — Rajnath Singh, UP CM launch military drone technology hub at IIT Kanpur",
+      "url": "https://www.business-standard.com/external-affairs-defence-security/news/rajnath-singh-up-cm-launch-military-drone-technology-hub-at-iit-kanpur-126121300568_1.html",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Tribune India — Rajnath Singh, Yogi Adityanath inaugurate India's first military drone technology hub at IIT-Kanpur",
+      "url": "https://www.tribuneindia.com/news/india/rajnath-singh-yogi-adityanath-inaugurate-indias-first-military-drone-technology-hub-at-iit-kanpur/",
+      "date": "2026-12-13"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-14T00:31:07.126592+00:00",
+  "updated_at": "2026-12-14T00:31:07.127727+00:00",
+  "history": [
+    {
+      "at": "2026-12-14T00:31:07.126607+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-14T00:31:07.127342+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (14 Dec morning prep; variety pick, scan draft absent)."
+    },
+    {
+      "at": "2026-12-14T00:31:07.127721+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
