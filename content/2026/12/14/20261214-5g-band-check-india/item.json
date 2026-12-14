@@ -15,9 +15,9 @@
       "date": "2026-11-20"
     }
   ],
-  "status": "SCRIPT_READY",
+  "status": "APPROVED",
   "created_at": "2026-12-14T00:31:07.128847+00:00",
-  "updated_at": "2026-12-14T00:31:07.129304+00:00",
+  "updated_at": "2026-12-14T00:57:02.376043+00:00",
   "history": [
     {
       "at": "2026-12-14T00:31:07.128853+00:00",
@@ -36,6 +36,24 @@
       "from": "VERIFIED",
       "to": "SCRIPT_READY",
       "note": "Script written — ready to build."
+    },
+    {
+      "at": "2026-12-14T00:57:02.375295+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "CI build #113 success + audio check pass 2026-12-14 (33.1s, mean -16.6dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-14T00:57:02.375763+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "CI build #113 success + audio check pass 2026-12-14 (33.1s, mean -16.6dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-14T00:57:02.376039+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "CI build #113 success + audio check pass 2026-12-14 (33.1s, mean -16.6dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
     }
   ],
   "publish": {}
