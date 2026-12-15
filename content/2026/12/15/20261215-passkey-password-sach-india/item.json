@@ -1,0 +1,42 @@
+{
+  "id": "20261215-passkey-password-sach-india",
+  "title": "Passkey Password Sach India",
+  "summary": "Passkey fingerprint face screen lock se login, secret key phone me, website ke paas public key, nakli website par passkey kaam nahi karegi isliye phishing se suraksha, Google account me on karo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Google for Developers — Passkeys",
+      "url": "https://developers.google.com/identity/passkeys/",
+      "date": "2026-11-13"
+    },
+    {
+      "name": "Google Safety Centre — Passkey simple secure sign-in",
+      "url": "https://safety.google/intl/en-GB_ca/safety/authentication/passkey/",
+      "date": "2026-12-15"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-15T00:30:05.365233+00:00",
+  "updated_at": "2026-12-15T00:30:05.365233+00:00",
+  "history": [
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (15 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (15 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
