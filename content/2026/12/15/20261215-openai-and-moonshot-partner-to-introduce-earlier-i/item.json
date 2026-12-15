@@ -1,0 +1,31 @@
+{
+  "id": "20261215-openai-and-moonshot-partner-to-introduce-earlier-i",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+  "score": 9.5,
+  "sources": [
+    {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "name": "OpenAI News",
+      "date": "2026-12-09T18:00:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-15T16:07:32.016401+00:00",
+  "updated_at": "2026-12-15T16:07:32.016805+00:00",
+  "history": [
+    {
+      "at": "2026-12-15T16:07:32.016406+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 9.5) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

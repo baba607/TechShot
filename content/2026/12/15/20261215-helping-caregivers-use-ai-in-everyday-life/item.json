@@ -1,0 +1,31 @@
+{
+  "id": "20261215-helping-caregivers-use-ai-in-everyday-life",
+  "title": "Helping caregivers use AI in everyday life",
+  "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
+  "score": 9.5,
+  "sources": [
+    {
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+      "name": "OpenAI News",
+      "date": "2026-11-10T12:00:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-15T16:07:32.033610+00:00",
+  "updated_at": "2026-12-15T16:07:32.033965+00:00",
+  "history": [
+    {
+      "at": "2026-12-15T16:07:32.033615+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 9.5) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

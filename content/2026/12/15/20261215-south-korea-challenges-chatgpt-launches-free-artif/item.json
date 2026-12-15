@@ -1,0 +1,31 @@
+{
+  "id": "20261215-south-korea-challenges-chatgpt-launches-free-artif",
+  "title": "South Korea challenges ChatGPT, launches free artificial intelligence for citizens - dukagjini.com",
+  "summary": "South Korea challenges ChatGPT, launches free artificial intelligence for citizens&nbsp;&nbsp;dukagjini.com",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGUwbHdQOVFhSkY3UGdydTBfbWE0cldyR21tczJKdW1fQVR6U2QtYUxQZ0FlUU0wV25YVzltVVJwblo1aWszdE5LNUNSZFdrVVBBUXpXSjdOYy1LVzNURDVGc016ZUI3TWsyWllrREtDY0VlclF6bHV6cHlsaEZaa0RRS0JDXzMzUkotQ3lOcGhIbk5SLUI5XzE3dWtoUjhnUG8zejJZZjQtY3hjSVFV?oc=5",
+      "name": "Google News — AI",
+      "date": "2026-12-15T08:32:41+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-15T16:07:31.916171+00:00",
+  "updated_at": "2026-12-15T16:07:31.916702+00:00",
+  "history": [
+    {
+      "at": "2026-12-15T16:07:31.916178+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
