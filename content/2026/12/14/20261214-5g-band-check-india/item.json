@@ -15,9 +15,9 @@
       "date": "2026-11-20"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-14T00:31:07.128847+00:00",
-  "updated_at": "2026-12-14T00:57:02.376043+00:00",
+  "updated_at": "2026-12-15T05:30:31.954646+00:00",
   "history": [
     {
       "at": "2026-12-14T00:31:07.128853+00:00",
@@ -54,7 +54,193 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #113 success + audio check pass 2026-12-14 (33.1s, mean -16.6dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-15T05:30:31.954639+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A-OmDagaKipURDaPuFgDcpp\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "G1xsd6waGpM",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/G1xsd6waGpM"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "5G Band Check India",
+      "related_keywords": [
+        "5G phone liya",
+        "5G chala hi",
+        "5G kaafi",
+        "n78 band",
+        "band list padho",
+        "likha 5G",
+        "official spec sheet",
+        "en atthais band",
+        "en athhattar band",
+        "signal behtar mil sakta",
+        "chhote sheher",
+        "aaya phone"
+      ],
+      "search_terms": [
+        "5g band check india",
+        "5g phone liya, par 5g chala hi nahi",
+        "5g phone liya",
+        "5g chala hi",
+        "5g kaafi",
+        "n78 band",
+        "band list padho",
+        "likha 5g",
+        "official spec sheet",
+        "en atthais band"
+      ],
+      "entities": [
+        "5G phone liya",
+        "5G chala hi",
+        "5G phone me Bharat",
+        "n78 band sabse zaroori",
+        "dibbe par likha 5G kaafi",
+        "n28 se indoor"
+      ],
+      "key_points": [
+        "Bharat me en athhattar band sabse zaroori hai, Jio ke liye en atthais band bhi zaroor dekho",
+        "En atthais se ghar ke andar aur chhote sheher me signal behtar mil sakta hai",
+        "Phone ki official spec sheet me band list padho, sirf dibbe par likha 5G kaafi nahi",
+        "Bahar se aaya phone ho to ye check aur bhi zaroori hai"
+      ],
+      "content_terms": [
+        "5g",
+        "band",
+        "check",
+        "phone",
+        "liya",
+        "chala",
+        "hi",
+        "galti",
+        "bacho",
+        "zaroori",
+        "n28",
+        "bharat",
+        "jio",
+        "chhote",
+        "sheher",
+        "signal",
+        "behtar",
+        "spec",
+        "sheet",
+        "list",
+        "padho",
+        "dibbe",
+        "kaafi",
+        "en",
+        "n78",
+        "indoor",
+        "atthai",
+        "athhattar",
+        "zaroor",
+        "ghar",
+        "mil",
+        "sakta",
+        "likha",
+        "bahar",
+        "aaya"
+      ],
+      "sources": [
+        "iTechGuides",
+        "AndroidPure"
+      ]
+    },
+    "main_keyword": "5G Band Check India",
+    "related_keywords": [
+      "5G phone liya",
+      "5G chala hi",
+      "5G kaafi",
+      "n78 band",
+      "band list padho",
+      "likha 5G",
+      "official spec sheet",
+      "en atthais band",
+      "en athhattar band",
+      "signal behtar mil sakta",
+      "chhote sheher",
+      "aaya phone"
+    ],
+    "search_terms": [
+      "5g band check india",
+      "5g phone liya, par 5g chala hi nahi",
+      "5g phone liya",
+      "5g chala hi",
+      "5g kaafi",
+      "n78 band",
+      "band list padho",
+      "likha 5g",
+      "official spec sheet",
+      "en atthais band"
+    ],
+    "youtube": {
+      "title": "5G Band Check India | 5G phone liya, 5G chala hi, 5G phone me Bharat",
+      "description": "5G Band Check India: 5G phone me Bharat ke liye n78 band sabse zaroori, Jio ke liye n28 bhi; n28 se indoor aur chhote sheher me signal behtar, official spec sheet me band list padho, dibbe par 5G kaafi nahi.\nIs video me 5G phone liya, 5G chala hi, 5G kaafi, n78 band, band list padho par detail hai.\nTopics: 5g band check india, 5g phone liya, par 5g chala hi nahi, 5g phone liya, 5g chala hi, 5g kaafi, n78 band.\nSources: iTechGuides, AndroidPure.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#5gBandCheckIndia #5gPhoneLiya #5gPhoneBharat #BandListPadho",
+      "tags": [
+        "5g band check india",
+        "5g phone liya",
+        "5g chala hi",
+        "5g kaafi",
+        "n78 band",
+        "band list padho",
+        "likha 5g",
+        "official spec sheet",
+        "en atthais band",
+        "en athhattar band",
+        "signal behtar mil sakta",
+        "chhote sheher",
+        "aaya phone",
+        "5g phone liya, par 5g chala hi nahi",
+        "5g phone me bharat"
+      ],
+      "hashtags": [
+        "#5gBandCheckIndia",
+        "#5gPhoneLiya",
+        "#5gPhoneBharat",
+        "#BandListPadho"
+      ]
+    },
+    "instagram": {
+      "caption": "5G Band Check India\n\n5G phone liya, par 5G chala hi nahi? Band check karo, galti se bacho!\n\n• Bharat me en athhattar band sabse zaroori hai, Jio ke liye en atthais band bhi zaroor dekho\n\n• En atthais se ghar ke andar aur chhote sheher me signal behtar mil sakta hai\n\n• Phone ki official spec sheet me band list padho, sirf dibbe par likha 5G kaafi nahi\n\nAapka pick kaunsa hai? Comment me batao.\n\n#5gBandCheckIndia #5gPhoneLiya #5gChalaHi #5gPhoneBharat #DibbeLikha5gKaafi #BandListPadho #OfficialSpecSheet #EnAtthaisBand #EnAthhattarBand #SignalBehtarMilSakta",
+      "hashtags": [
+        "#5gBandCheckIndia",
+        "#5gPhoneLiya",
+        "#5gChalaHi",
+        "#5gPhoneBharat",
+        "#DibbeLikha5gKaafi",
+        "#BandListPadho",
+        "#OfficialSpecSheet",
+        "#EnAtthaisBand",
+        "#EnAthhattarBand",
+        "#SignalBehtarMilSakta"
+      ]
+    },
+    "facebook": {
+      "description": "5G Band Check India — 5G phone me Bharat ke liye n78 band sabse zaroori, Jio ke liye n28 bhi; n28 se indoor aur chhote sheher me signal behtar, official spec sheet me band list padho, dibbe par 5G kaafi nahi.\n\nEn atthais se ghar ke andar aur chhote sheher me signal behtar mil sakta hai Phone ki official spec sheet me band list padho, sirf dibbe par likha 5G kaafi nahi\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#5gBandCheckIndia #5gChalaHi #DibbeLikha5gKaafi #5gPhoneLiya #5gPhoneBharat",
+      "hashtags": [
+        "#5gBandCheckIndia",
+        "#5gChalaHi",
+        "#DibbeLikha5gKaafi",
+        "#5gPhoneLiya",
+        "#5gPhoneBharat"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-15T05:30:29.906688+00:00"
+  }
 }
