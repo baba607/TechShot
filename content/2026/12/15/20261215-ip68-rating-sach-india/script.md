@@ -8,10 +8,10 @@
 IP adsath sach: paani wali galti se phone bachega, paisa bachega, kyu dubana nahi chahiye?
 
 ## VOICEOVER SCRIPT (Roman Hindi)
-IP adsath sach: paani wali galti se phone bachega, paisa bachega, kyu dubana nahi chahiye? Pehla ank dhool ke liye hai, doosra paani ke liye. Adsath ka matlab hai company ke test me phone gehre paani me raha, par gehrai har company alag batati hai, koi dedh meter, koi chhe meter, tees minute tak. Samundar, pool aur garam paani is test me nahi aata. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
+IP adsath sach: paani wali galti se phone bachega, paisa bachega, kyu dubana nahi chahiye? Pehla ank dhool ke liye hai, doosra paani ke liye. Adsath ka matlab hai company ke test me phone gehre paani me raha, par gehrai har company alag batati hai, koi dedh meter, koi chhe meter, tees minute tak. Samundar, pool aur garam paani is test me nahi aata. Gira hua phone ho to rating kamzor pad sakti hai. Aisi hi Tech Updates ke liye Tech Shot ko follow karo!
 
 ## VOICEOVER SCRIPT (Devanagari)
-आईपी अड़सठ सच: पानी वाली गलती से फोन बचेगा, पैसा बचेगा, क्यों डुबाना नहीं चाहिए? पहला अंक धूल के लिए है, दूसरा पानी के लिए। अड़सठ का मतलब है कंपनी के टेस्ट में फोन गहरे पानी में रहा, पर गहराई हर कंपनी अलग बताती है, कोई डेढ़ मीटर, कोई छह मीटर, तीस मिनट तक। समुंदर, पूल और गरम पानी इस टेस्ट में नहीं आता। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
+आईपी अड़सठ सच: पानी वाली गलती से फोन बचेगा, पैसा बचेगा, क्यों डुबाना नहीं चाहिए? पहला अंक धूल के लिए है, दूसरा पानी के लिए। अड़सठ का मतलब है कंपनी के टेस्ट में फोन गहरे पानी में रहा, पर गहराई हर कंपनी अलग बताती है, कोई डेढ़ मीटर, कोई छह मीटर, तीस मिनट तक। समुंदर, पूल और गरम पानी इस टेस्ट में नहीं आता। गिरा हुआ फोन हो तो रेटिंग कमज़ोर पड़ सकती है। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को फॉलो करो!
 
 ## SCENE BREAKDOWN
 | Scene | Time | Visual | On-screen text |
