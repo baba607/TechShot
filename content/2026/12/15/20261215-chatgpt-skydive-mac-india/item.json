@@ -1,0 +1,42 @@
+{
+  "id": "20261215-chatgpt-skydive-mac-india",
+  "title": "ChatGPT Skydive Mac India",
+  "summary": "OpenAI Skydive ChatGPT Mac ko live screen dekh kar click type apps control karta hai, company ke hisaab se satrah guna tez, kaam gyarah se do minute, abhi Mac Pro aur Business Premium, Windows baad me.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "SiliconANGLE — OpenAI launches Skydive, faster real-time ChatGPT Mac",
+      "url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "FrameSignal — OpenAI Skydive lets ChatGPT work your Mac",
+      "url": "https://framesignal.com/stories/openai-skydive-chatgpt-runs-your-mac-by-voice-pro-business-users",
+      "date": "2026-12-14"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-15T00:30:05.365233+00:00",
+  "updated_at": "2026-12-15T00:30:05.365233+00:00",
+  "history": [
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (15 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (15 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
