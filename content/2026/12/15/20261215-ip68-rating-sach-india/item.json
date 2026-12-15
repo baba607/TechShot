@@ -1,0 +1,42 @@
+{
+  "id": "20261215-ip68-rating-sach-india",
+  "title": "IP68 Rating Sach India",
+  "summary": "IP68 pehla ank dhool doosra paani, gehrai company alag batati hai dedh ya chhe meter tees minute tak, samundar pool garam paani test me nahi, phone jaan bujh kar mat dubao.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "CircuitMind — IP67 vs IP68 vs IP69 phone water ratings",
+      "url": "https://www.circuitmind.site/2026/10/ip67-vs-ip68-vs-ip69-phone-water.html",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CircuitryWired — IP ratings explained IP68",
+      "url": "https://www.circuitrywired.com/ip-ratings-explained",
+      "date": "2026-10-01"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-15T00:30:05.365233+00:00",
+  "updated_at": "2026-12-15T00:30:05.365233+00:00",
+  "history": [
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (15 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (15 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-15T00:30:05.365233+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
