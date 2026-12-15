@@ -15,9 +15,9 @@
       "date": "2026-12-14"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-15T00:30:05.365233+00:00",
-  "updated_at": "2026-12-15T01:39:59.485057+00:00",
+  "updated_at": "2026-12-15T10:56:52.591240+00:00",
   "history": [
     {
       "at": "2026-12-15T00:30:05.365233+00:00",
@@ -54,7 +54,204 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #117 success + audio check pass 2026-12-15 (33.1s, mean -18.1dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words; first build #114 failed duration 28.92s, script lengthened to 85 words)"
+    },
+    {
+      "at": "2026-12-15T10:56:52.591235+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AUFC19mUo3GSjA6wWYZJQcX\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "Mk11IRjuJrM",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/Mk11IRjuJrM"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "ChatGPT Skydive Mac India",
+      "related_keywords": [
+        "OpenAI Skydive ChatGPT Mac",
+        "Mac Pro",
+        "Business Premium",
+        "guna tez Mac control",
+        "ChatGPT Skydive sach",
+        "type apps control karta",
+        "click type apps control",
+        "naya Skydive feature screen",
+        "time bachega",
+        "kyu khaas",
+        "abhi Mac",
+        "live screen dekh"
+      ],
+      "search_terms": [
+        "chatgpt skydive mac india",
+        "chatgpt skydive mac india price",
+        "openai skydive chatgpt mac price",
+        "mac pro price",
+        "business premium price",
+        "openai skydive chatgpt mac",
+        "mac pro",
+        "business premium",
+        "guna tez mac control",
+        "chatgpt skydive sach",
+        "type apps control karta",
+        "click type apps control"
+      ],
+      "entities": [
+        "OpenAI Skydive ChatGPT Mac",
+        "Mac Pro",
+        "Business Premium"
+      ],
+      "key_points": [
+        "OpenAI ka naya Skydive feature screen ko live dekhta hai, click karta hai, type karta hai aur apps me ghumta hai",
+        "Company kehti hai kaam gyarah minute se do minute tak aa sakta hai",
+        "Abhi ye sirf Mac par Pro aur Business Premium users ke liye hai, Windows baad me aayega",
+        "Mouse hilate hi control aapke paas wapas aa jata hai"
+      ],
+      "content_terms": [
+        "mac",
+        "skydive",
+        "chatgpt",
+        "control",
+        "guna",
+        "tez",
+        "sach",
+        "time",
+        "bachega",
+        "kyu",
+        "khaa",
+        "karta",
+        "minute",
+        "openai",
+        "live",
+        "screen",
+        "click",
+        "type",
+        "apps",
+        "company",
+        "gyarah",
+        "abhi",
+        "pro",
+        "busines",
+        "premium",
+        "window",
+        "baad",
+        "dekh",
+        "hisaab",
+        "aa",
+        "naya",
+        "feature",
+        "dekhta",
+        "ghumta",
+        "kehti",
+        "tak",
+        "sakta",
+        "user",
+        "aayega",
+        "mouse",
+        "hilate",
+        "hi",
+        "paas",
+        "wapa",
+        "jata"
+      ],
+      "sources": [
+        "SiliconANGLE",
+        "FrameSignal"
+      ]
+    },
+    "main_keyword": "ChatGPT Skydive Mac India",
+    "related_keywords": [
+      "OpenAI Skydive ChatGPT Mac",
+      "Mac Pro",
+      "Business Premium",
+      "guna tez Mac control",
+      "ChatGPT Skydive sach",
+      "type apps control karta",
+      "click type apps control",
+      "naya Skydive feature screen",
+      "time bachega",
+      "kyu khaas",
+      "abhi Mac",
+      "live screen dekh"
+    ],
+    "search_terms": [
+      "chatgpt skydive mac india",
+      "chatgpt skydive mac india price",
+      "openai skydive chatgpt mac price",
+      "mac pro price",
+      "business premium price",
+      "openai skydive chatgpt mac",
+      "mac pro",
+      "business premium",
+      "guna tez mac control",
+      "chatgpt skydive sach",
+      "type apps control karta",
+      "click type apps control"
+    ],
+    "youtube": {
+      "title": "ChatGPT Skydive Mac India | OpenAI Skydive ChatGPT Mac, Mac Pro, Business Premium",
+      "description": "ChatGPT Skydive Mac India: OpenAI Skydive ChatGPT Mac ko live screen dekh kar click type apps control karta hai, company ke hisaab se satrah guna tez, kaam gyarah se do minute, abhi Mac Pro aur Business Premium, Windows baad me.\nIs video me OpenAI Skydive ChatGPT Mac, Mac Pro, Business Premium, guna tez Mac control, ChatGPT Skydive sach par detail hai.\nTopics: chatgpt skydive mac india, chatgpt skydive mac india price, openai skydive chatgpt mac price, mac pro price, business premium price, openai skydive chatgpt mac.\nSources: SiliconANGLE, FrameSignal.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#ChatGptSkydiveMacIndia #MacPro #GunaTezMacControl #TypeAppsControlKarta",
+      "tags": [
+        "chatgpt skydive mac india",
+        "openai skydive chatgpt mac",
+        "mac pro",
+        "business premium",
+        "guna tez mac control",
+        "chatgpt skydive sach",
+        "type apps control karta",
+        "click type apps control",
+        "naya skydive feature screen",
+        "time bachega",
+        "kyu khaas",
+        "abhi mac",
+        "live screen dekh",
+        "chatgpt skydive mac india price",
+        "openai skydive chatgpt mac price"
+      ],
+      "hashtags": [
+        "#ChatGptSkydiveMacIndia",
+        "#MacPro",
+        "#GunaTezMacControl",
+        "#TypeAppsControlKarta"
+      ]
+    },
+    "instagram": {
+      "caption": "ChatGPT Skydive Mac India\n\nChatGPT Skydive sach: satrah guna tez Mac control, time bachega, kyu khaas hai?\n\n• OpenAI ka naya Skydive feature screen ko live dekhta hai, click karta hai, type karta hai aur apps me ghumta hai\n\n• Company kehti hai kaam gyarah minute se do minute tak aa sakta hai\n\n• Abhi ye sirf Mac par Pro aur Business Premium users ke liye hai, Windows baad me aayega\n\nAapka pick kaunsa hai? Comment me batao.\n\n#ChatGptSkydiveMacIndia #MacPro #BusinessPremium #GunaTezMacControl #ChatGptSkydiveSach #TypeAppsControlKarta #ClickTypeAppsControl #NayaSkydiveFeatureScreen #TimeBachega #KyuKhaas",
+      "hashtags": [
+        "#ChatGptSkydiveMacIndia",
+        "#MacPro",
+        "#BusinessPremium",
+        "#GunaTezMacControl",
+        "#ChatGptSkydiveSach",
+        "#TypeAppsControlKarta",
+        "#ClickTypeAppsControl",
+        "#NayaSkydiveFeatureScreen",
+        "#TimeBachega",
+        "#KyuKhaas"
+      ]
+    },
+    "facebook": {
+      "description": "ChatGPT Skydive Mac India — OpenAI Skydive ChatGPT Mac ko live screen dekh kar click type apps control karta hai, company ke hisaab se satrah guna tez, kaam gyarah se do minute, abhi Mac Pro aur Business Premium, Windows baad me.\n\nCompany kehti hai kaam gyarah minute se do minute tak aa sakta hai Abhi ye sirf Mac par Pro aur Business Premium users ke liye hai, Windows baad me aayega\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#ChatGptSkydiveMacIndia #BusinessPremium #ChatGptSkydiveSach #MacPro #GunaTezMacControl",
+      "hashtags": [
+        "#ChatGptSkydiveMacIndia",
+        "#BusinessPremium",
+        "#ChatGptSkydiveSach",
+        "#MacPro",
+        "#GunaTezMacControl"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-15T10:56:49.354848+00:00"
+  }
 }
