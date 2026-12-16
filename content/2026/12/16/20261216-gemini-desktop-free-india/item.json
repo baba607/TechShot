@@ -15,9 +15,9 @@
       "date": "2026-12-15"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-16T00:30:20.603626+00:00",
-  "updated_at": "2026-12-16T01:11:28.795067+00:00",
+  "updated_at": "2026-12-16T14:43:27.528100+00:00",
   "history": [
     {
       "at": "2026-12-16T00:30:20.603626+00:00",
@@ -54,7 +54,197 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #119 success + audio check pass 2026-12-16 (32.8s, mean -15.6dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-16T14:43:27.528094+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AuvTYsSAQFeZpd99tPy3VJl\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "Ym53OrSTo6k",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/Ym53OrSTo6k"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Gemini Desktop Free India",
+      "related_keywords": [
+        "Gemini Mac",
+        "English",
+        "Gemini Free Computer Chalayega",
+        "Screen Mouse Free India",
+        "Free Computer Chalayega Background",
+        "Alt G Mini Chat",
+        "Aaya Alt G Mini",
+        "Gemini sach",
+        "Mac computer use",
+        "Gemini background window",
+        "time bachega",
+        "kyu khaas"
+      ],
+      "search_terms": [
+        "gemini desktop free india",
+        "gemini desktop free india price",
+        "gemini mac price",
+        "gemini mac",
+        "gemini free computer chalayega",
+        "screen mouse free india",
+        "free computer chalayega background",
+        "alt g mini chat",
+        "aaya alt g mini",
+        "gemini sach"
+      ],
+      "entities": [
+        "Gemini Mac",
+        "English"
+      ],
+      "key_points": [
+        "Mac par computer use pehle paid plan me tha, ab free users ke liye khul gaya hai",
+        "Gemini background window me form bhar sakta hai, photo edit aur presentation bana sakta hai",
+        "Aapki screen aur mouse free rahenge, aap kaam karte raho",
+        "Ye English me India me bhi aa raha hai",
+        "Windows par Alt plus G dabate mini chat khul jayegi"
+      ],
+      "content_terms": [
+        "gemini",
+        "desktop",
+        "computer",
+        "chalayega",
+        "background",
+        "window",
+        "screen",
+        "mouse",
+        "alt",
+        "mini",
+        "chat",
+        "sach",
+        "time",
+        "bachega",
+        "kyu",
+        "khaa",
+        "mac",
+        "use",
+        "user",
+        "english",
+        "form",
+        "photo",
+        "presentation",
+        "aaya",
+        "khul",
+        "sakta",
+        "pehle",
+        "paid",
+        "plan",
+        "tha",
+        "gaya",
+        "bhar",
+        "edit",
+        "bana",
+        "rahenge",
+        "karte",
+        "raho",
+        "aa",
+        "raha",
+        "plus",
+        "dabate",
+        "jayegi"
+      ],
+      "sources": [
+        "Android Authority",
+        "The Decoder"
+      ]
+    },
+    "main_keyword": "Gemini Desktop Free India",
+    "related_keywords": [
+      "Gemini Mac",
+      "English",
+      "Gemini Free Computer Chalayega",
+      "Screen Mouse Free India",
+      "Free Computer Chalayega Background",
+      "Alt G Mini Chat",
+      "Aaya Alt G Mini",
+      "Gemini sach",
+      "Mac computer use",
+      "Gemini background window",
+      "time bachega",
+      "kyu khaas"
+    ],
+    "search_terms": [
+      "gemini desktop free india",
+      "gemini desktop free india price",
+      "gemini mac price",
+      "gemini mac",
+      "gemini free computer chalayega",
+      "screen mouse free india",
+      "free computer chalayega background",
+      "alt g mini chat",
+      "aaya alt g mini",
+      "gemini sach"
+    ],
+    "youtube": {
+      "title": "Gemini Desktop Free India | Gemini Mac, English, Gemini Free Computer Chalayega",
+      "description": "Gemini Desktop Free India: Gemini Mac computer use ab free users ke liye India me English me, background window me form photo presentation kaam, screen mouse free, Windows par Alt G mini chat.\nIs video me Gemini Mac, English, Gemini Free Computer Chalayega, Screen Mouse Free India, Free Computer Chalayega Background par detail hai.\nTopics: gemini desktop free india, gemini desktop free india price, gemini mac price, gemini mac, gemini free computer chalayega, screen mouse free india.\nSources: Android Authority, The Decoder.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#GeminiDesktopFreeIndia #GeminiMac #ScreenMouseFreeIndia #AltGMiniChat",
+      "tags": [
+        "gemini desktop free india",
+        "gemini mac",
+        "gemini free computer chalayega",
+        "screen mouse free india",
+        "free computer chalayega background",
+        "alt g mini chat",
+        "aaya alt g mini",
+        "gemini sach",
+        "mac computer use",
+        "gemini background window",
+        "time bachega",
+        "kyu khaas",
+        "gemini desktop free india price",
+        "gemini mac price",
+        "english"
+      ],
+      "hashtags": [
+        "#GeminiDesktopFreeIndia",
+        "#GeminiMac",
+        "#ScreenMouseFreeIndia",
+        "#AltGMiniChat"
+      ]
+    },
+    "instagram": {
+      "caption": "Gemini Desktop Free India\n\nGemini sach: free me computer chalayega, time bachega, India me kyu khaas hai?\n\n• Mac par computer use pehle paid plan me tha, ab free users ke liye khul gaya hai\n\n• Gemini background window me form bhar sakta hai, photo edit aur presentation bana sakta hai\n\n• Aapki screen aur mouse free rahenge, aap kaam karte raho\n\nAapka pick kaunsa hai? Comment me batao.\n\n#GeminiDesktopFreeIndia #GeminiMac #GeminiFreeComputerChalayega #ScreenMouseFreeIndia #FreeComputerChalayegaBackground #AltGMiniChat #AayaAltGMini #GeminiSach #MacComputerUse #GeminiBackgroundWindow",
+      "hashtags": [
+        "#GeminiDesktopFreeIndia",
+        "#GeminiMac",
+        "#GeminiFreeComputerChalayega",
+        "#ScreenMouseFreeIndia",
+        "#FreeComputerChalayegaBackground",
+        "#AltGMiniChat",
+        "#AayaAltGMini",
+        "#GeminiSach",
+        "#MacComputerUse",
+        "#GeminiBackgroundWindow"
+      ]
+    },
+    "facebook": {
+      "description": "Gemini Desktop Free India — Gemini Mac computer use ab free users ke liye India me English me, background window me form photo presentation kaam, screen mouse free, Windows par Alt G mini chat.\n\nGemini background window me form bhar sakta hai, photo edit aur presentation bana sakta hai Aapki screen aur mouse free rahenge, aap kaam karte raho\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#GeminiDesktopFreeIndia #GeminiFreeComputerChalayega #FreeComputerChalayegaBackground #GeminiMac #ScreenMouseFreeIndia",
+      "hashtags": [
+        "#GeminiDesktopFreeIndia",
+        "#GeminiFreeComputerChalayega",
+        "#FreeComputerChalayegaBackground",
+        "#GeminiMac",
+        "#ScreenMouseFreeIndia"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-16T14:43:24.832647+00:00"
+  }
 }
