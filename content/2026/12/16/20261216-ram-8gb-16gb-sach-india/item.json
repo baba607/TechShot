@@ -15,9 +15,9 @@
       "date": "2026-10-31"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-16T00:30:20.603626+00:00",
-  "updated_at": "2026-12-16T01:11:28.796463+00:00",
+  "updated_at": "2026-12-16T19:03:56.777305+00:00",
   "history": [
     {
       "at": "2026-12-16T00:30:20.603626+00:00",
@@ -54,7 +54,211 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #120 success + audio check pass 2026-12-16 (34.9s, mean -18.2dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-16T19:03:56.777297+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A0C4wbK_elsmXcBFdrU0cYb\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "UZcjyXkhKNU",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/UZcjyXkhKNU"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "RAM 8GB 16GB Sach India",
+      "related_keywords": [
+        "RAM Halka",
+        "GB multitasking",
+        "GB chal jayega",
+        "Ya 16GB RAM",
+        "Atakega 16GB Aaramdayak Slot",
+        "GB RAM browsing office",
+        "Aaramdayak Slot Pehle Poochho",
+        "RAM browsing office class",
+        "soldered RAM baad",
+        "Chalega Tab Khule",
+        "paisa phas sakta",
+        "isliye slot pehle check"
+      ],
+      "search_terms": [
+        "ram 8gb 16gb sach india",
+        "ram halka",
+        "gb multitasking",
+        "gb chal jayega",
+        "ya 16gb ram",
+        "atakega 16gb aaramdayak slot",
+        "gb ram browsing office",
+        "aaramdayak slot pehle poochho",
+        "ram browsing office class"
+      ],
+      "entities": [
+        "RAM Halka Kaam",
+        "Tab Khule To Atakega",
+        "GB RAM browsing office class",
+        "soldered RAM baad me upgrade",
+        "GB ki galti",
+        "RAM Halka",
+        "Kai patle laptop me RAM",
+        "patle laptop me RAM board",
+        "RAM board par chipki",
+        "GB multitasking",
+        "GB chal jayega"
+      ],
+      "key_points": [
+        "Browsing, online class aur halka office kaam hai to aath GB chal jayega",
+        "Par bahut tab, Excel file aur video call khule to laptop atakega",
+        "Solah GB zyadatar logo ke liye aaramdayak hai aur paanch saal chalega",
+        "Kai patle laptop me RAM board par chipki hoti hai, baad me badh nahi sakti",
+        "Kharidne se pehle khaali slot zaroor poochho"
+      ],
+      "content_terms": [
+        "ram",
+        "8gb",
+        "16gb",
+        "sach",
+        "gb",
+        "chalega",
+        "aaramdayak",
+        "slot",
+        "pehle",
+        "galti",
+        "paisa",
+        "phas",
+        "sakta",
+        "kyu",
+        "halka",
+        "tab",
+        "khule",
+        "atakega",
+        "poochho",
+        "browsing",
+        "office",
+        "clas",
+        "saal",
+        "baad",
+        "ya",
+        "multitasking",
+        "soldered",
+        "upgrade",
+        "isliye",
+        "check",
+        "laptop",
+        "online",
+        "chal",
+        "jayega",
+        "bahut",
+        "excel",
+        "file",
+        "call",
+        "zyadatar",
+        "logo",
+        "kai",
+        "patle",
+        "board",
+        "chipki",
+        "badh",
+        "sakti",
+        "kharidne",
+        "khaali",
+        "zaroor"
+      ],
+      "sources": [
+        "News18",
+        "Reboot"
+      ]
+    },
+    "main_keyword": "RAM 8GB 16GB Sach India",
+    "related_keywords": [
+      "RAM Halka",
+      "GB multitasking",
+      "GB chal jayega",
+      "Ya 16GB RAM",
+      "Atakega 16GB Aaramdayak Slot",
+      "GB RAM browsing office",
+      "Aaramdayak Slot Pehle Poochho",
+      "RAM browsing office class",
+      "soldered RAM baad",
+      "Chalega Tab Khule",
+      "paisa phas sakta",
+      "isliye slot pehle check"
+    ],
+    "search_terms": [
+      "ram 8gb 16gb sach india",
+      "ram halka",
+      "gb multitasking",
+      "gb chal jayega",
+      "ya 16gb ram",
+      "atakega 16gb aaramdayak slot",
+      "gb ram browsing office",
+      "aaramdayak slot pehle poochho",
+      "ram browsing office class"
+    ],
+    "youtube": {
+      "title": "RAM 8GB 16GB Sach India | RAM Halka Kaam, Tab Khule To Atakega, GB RAM browsing office class",
+      "description": "RAM 8GB 16GB Sach India: Aath GB RAM browsing office class ke liye chalega, solah GB multitasking aur paanch saal ke liye aaramdayak, soldered RAM baad me upgrade nahi hoti isliye slot pehle check karo.\nIs video me RAM Halka, GB multitasking, GB chal jayega, Ya 16GB RAM, Atakega 16GB Aaramdayak Slot par detail hai.\nTopics: ram 8gb 16gb sach india, ram halka, gb multitasking, gb chal jayega, ya 16gb ram, atakega 16gb aaramdayak slot.\nSources: News18, Reboot.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#RAM8gb16gbSachIndia #RAMHalka #GBRAMBrowsingOfficeClass #GBGalti",
+      "tags": [
+        "ram 8gb 16gb sach india",
+        "ram halka",
+        "gb multitasking",
+        "gb chal jayega",
+        "ya 16gb ram",
+        "atakega 16gb aaramdayak slot",
+        "gb ram browsing office",
+        "aaramdayak slot pehle poochho",
+        "ram browsing office class",
+        "soldered ram baad",
+        "chalega tab khule",
+        "paisa phas sakta",
+        "isliye slot pehle check",
+        "ram halka kaam",
+        "tab khule to atakega"
+      ],
+      "hashtags": [
+        "#RAM8gb16gbSachIndia",
+        "#RAMHalka",
+        "#GBRAMBrowsingOfficeClass",
+        "#GBGalti"
+      ]
+    },
+    "instagram": {
+      "caption": "RAM 8GB 16GB Sach India\n\nRAM sach: aath GB ki galti se paisa phas sakta hai, solah kyu lena chahiye?\n\n• Browsing, online class aur halka office kaam hai to aath GB chal jayega\n\n• Par bahut tab, Excel file aur video call khule to laptop atakega\n\n• Solah GB zyadatar logo ke liye aaramdayak hai aur paanch saal chalega\n\nAapka pick kaunsa hai? Comment me batao.\n\n#RAM8gb16gbSachIndia #RAMHalka #TabKhuleAtakega #GBRAMBrowsingOfficeClass #SolderedRAMBaadUpgrade #GBGalti #KaiPatleLaptopRAM #PatleLaptopRAMBoard #RAMBoardChipki #GBMultitasking",
+      "hashtags": [
+        "#RAM8gb16gbSachIndia",
+        "#RAMHalka",
+        "#TabKhuleAtakega",
+        "#GBRAMBrowsingOfficeClass",
+        "#SolderedRAMBaadUpgrade",
+        "#GBGalti",
+        "#KaiPatleLaptopRAM",
+        "#PatleLaptopRAMBoard",
+        "#RAMBoardChipki",
+        "#GBMultitasking"
+      ]
+    },
+    "facebook": {
+      "description": "RAM 8GB 16GB Sach India — Aath GB RAM browsing office class ke liye chalega, solah GB multitasking aur paanch saal ke liye aaramdayak, soldered RAM baad me upgrade nahi hoti isliye slot pehle check karo.\n\nPar bahut tab, Excel file aur video call khule to laptop atakega Solah GB zyadatar logo ke liye aaramdayak hai aur paanch saal chalega\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#RAM8gb16gbSachIndia #TabKhuleAtakega #SolderedRAMBaadUpgrade #RAMHalka #GBRAMBrowsingOfficeClass",
+      "hashtags": [
+        "#RAM8gb16gbSachIndia",
+        "#TabKhuleAtakega",
+        "#SolderedRAMBaadUpgrade",
+        "#RAMHalka",
+        "#GBRAMBrowsingOfficeClass"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-16T19:03:54.854372+00:00"
+  }
 }
