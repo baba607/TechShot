@@ -1,0 +1,42 @@
+{
+  "id": "20261216-ram-8gb-16gb-sach-india",
+  "title": "RAM 8GB 16GB Sach India",
+  "summary": "Aath GB RAM browsing office class ke liye chalega, solah GB multitasking aur paanch saal ke liye aaramdayak, soldered RAM baad me upgrade nahi hoti isliye slot pehle check karo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "News18 — How Much RAM And Storage Do You Really Need In A Laptop",
+      "url": "https://www.news18.com/tech/how-much-ram-storage-do-you-need-in-laptop-m-amz-10422027.html",
+      "date": "2026-11-23"
+    },
+    {
+      "name": "Reboot — 8GB vs 16GB RAM in 2026",
+      "url": "https://estore.reboot.co.in/blogs/news/8gb-vs-16gb-ram-how-much-ram-do-you-need-2026",
+      "date": "2026-10-31"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-16T00:30:20.603626+00:00",
+  "updated_at": "2026-12-16T00:30:20.603626+00:00",
+  "history": [
+    {
+      "at": "2026-12-16T00:30:20.603626+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (16 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-16T00:30:20.603626+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (16 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-16T00:30:20.603626+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
