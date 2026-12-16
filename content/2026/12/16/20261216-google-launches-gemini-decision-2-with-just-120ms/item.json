@@ -1,0 +1,31 @@
+{
+  "id": "20261216-google-launches-gemini-decision-2-with-just-120ms",
+  "title": "Google Launches Gemini Decision 2 With Just 120ms Latency - Analytics India Magazine",
+  "summary": "Google Launches Gemini Decision 2 With Just 120ms Latency&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZndQMG9HckV3cVRGbndlUlY4U3FPdTdmYk8ycmJhTDkxZzdBVlZzVU00STRFX3VicDlISnE1TFNGR3pQc3I3d0dleDVrOWZlNzJDeXVMRlJHVDhUalJieXVibnU5TU1yei1oZGo0cHZab1FMVW9OMXI0WDNZMGt2U25oRm9FY2FuYVZHRURmS3kwVUlfdERGUGJnMA?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-16T05:37:12+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-16T09:54:47.193525+00:00",
+  "updated_at": "2026-12-16T09:54:47.193925+00:00",
+  "history": [
+    {
+      "at": "2026-12-16T09:54:47.193529+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

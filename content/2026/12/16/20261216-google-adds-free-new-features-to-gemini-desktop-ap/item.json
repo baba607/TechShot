@@ -1,0 +1,31 @@
+{
+  "id": "20261216-google-adds-free-new-features-to-gemini-desktop-ap",
+  "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS - CNET",
+  "summary": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS&nbsp;&nbsp;CNET",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2w0QV9LcjU5QVRDUTBCZnk3QWszS0VFYjROT29xMWhLVHRiaTRUNjdWVHdIMGlQTmE2UW9fTDRPb1lSNTAzdkdvdjBQaXF6Qm5XNmJZeWxVSEVkUVhhaUJhblRDTmxVdFp3ck1MaTBHSEtIQ1FmZFY0Nnc0Sm9OVWxNWFVPeXpqcEpHbDVuakVqaE1OX3NnZjJqZm9aak50bXc?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-15T20:51:37+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-16T09:54:47.147074+00:00",
+  "updated_at": "2026-12-16T09:54:47.147641+00:00",
+  "history": [
+    {
+      "at": "2026-12-16T09:54:47.147084+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

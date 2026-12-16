@@ -1,0 +1,31 @@
+{
+  "id": "20261216-google-rolls-out-free-gemini-computer-use-on-mac-i",
+  "title": "Google Rolls Out Free Gemini Computer Use on Mac in Four Countries - Unite.AI",
+  "summary": "Google Rolls Out Free Gemini Computer Use on Mac in Four Countries&nbsp;&nbsp;Unite.AI",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXd3blBqc1NrM1N0NkFrYXBCT0xHYjFGRk1Ed3hpV0pldWlJX0RFYlNqaFNKVjM4cXZmMlZ0SlpvRkZvZHRzYW1SWFZIM2dEMnJwLTd0V0E2R0tNUmszelNadVpjQndLTm40QXFZam8tVFdkZDlNRkIya0EyOGQ1ekw3SXJpMWFDN0dtdXZDc2ZEQQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-15T19:40:07+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-16T09:54:47.263701+00:00",
+  "updated_at": "2026-12-16T09:54:47.264121+00:00",
+  "history": [
+    {
+      "at": "2026-12-16T09:54:47.263704+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

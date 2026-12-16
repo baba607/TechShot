@@ -1,0 +1,31 @@
+{
+  "id": "20261216-google-launches-new-gemini-agent-to-take-on-meta-s",
+  "title": "Google launches new Gemini agent to take on Meta’s Muse: Here’s what it can do - The Indian Express",
+  "summary": "Google launches new Gemini agent to take on Meta’s Muse: Here’s what it can do&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2h0QnlPSTcwTl9GVFczNmZoVVJKUjgxSmo3bUtVSlR6TjdTR2JjcTJGNEVqeGlOYlV6dU1SeDcybjc2NjV3UUUxNEhOWTdwTlo1VHpWNng5OV9MbjViSzRmemVXUU1iblBSdk9CSUR5NGhOM2lNVjZYWkszVUdhSlVvX2RZZ2JSZXo1dlFBT2NnMXdOMXhLZzNmcU1abm1PSWZ4SE56MHNuak9IaWZIYzRvUnFfOXc0Z0U3OUNTd3RWSnJSanBIYzVmU1BoZ9IB1AFBVV95cUxQRmhPUkRlZWFoR3VjUS1nSVBzbTRSelZXd3c0OUo1Y2JZTVg2NDZTenRPNXpLOERMZDVaSmcwcW5xRTZmVFVyZ254aFlFbklqdXVPeWZfQS0wNDdKVzZXVUdwaUhtY1NaZmVJWUZ0bjdNTUZ2UFpCNXJDcVhzdklmX19Jc0tORVV6b0Z0Yk5UcjVfbDl3Rk5VVDJ0cVg2elpnaVA3clVwMjBnMDJzUjRxUlQ4OU5ySDBCTExNeklxZDJmTE5MYzREZmtUempPSWpSX0x1Mg?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-16T03:20:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-16T09:54:47.207239+00:00",
+  "updated_at": "2026-12-16T09:54:47.207613+00:00",
+  "history": [
+    {
+      "at": "2026-12-16T09:54:47.207243+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
