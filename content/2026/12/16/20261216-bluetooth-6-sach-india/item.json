@@ -15,9 +15,9 @@
       "date": "2026-11-28"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-16T00:30:20.603626+00:00",
-  "updated_at": "2026-12-16T01:11:28.797640+00:00",
+  "updated_at": "2026-12-16T06:44:27.414754+00:00",
   "history": [
     {
       "at": "2026-12-16T00:30:20.603626+00:00",
@@ -54,7 +54,194 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #121 success + audio check pass 2026-12-16 (35.0s, mean -17.3dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-16T06:44:27.414747+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Acv0ZCa_xFWUnrDGu3Ab8mP\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "k9sPW8lhyQQ",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/k9sPW8lhyQQ"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Bluetooth 6 Sach India",
+      "related_keywords": [
+        "Bluetooth 6 Sach Awaaz",
+        "Sahi Naapega Delay Codec",
+        "Doori Sahi Naapega Delay",
+        "Codec Fit Battery",
+        "earbud lete time codec",
+        "lete time codec fit",
+        "fayda sahi doori naapna",
+        "asli fayda sahi doori",
+        "awaaz kyu",
+        "paisa barbaad",
+        "khoya earbud ya tracker",
+        "earbud ya tracker aasani"
+      ],
+      "search_terms": [
+        "bluetooth 6 sach india",
+        "bluetooth 6 sach awaaz",
+        "sahi naapega delay codec",
+        "doori sahi naapega delay",
+        "codec fit battery",
+        "earbud lete time codec",
+        "lete time codec fit",
+        "fayda sahi doori naapna",
+        "asli fayda sahi doori"
+      ],
+      "entities": [
+        "Bluetooth 6 Sach Awaaz"
+      ],
+      "key_points": [
+        "Sirf version badalne se awaaz me bada farak nahi aayega",
+        "Chhe ka kaam doori sahi naapna hai, khoya earbud ya tracker aasani se milega",
+        "Connection bheed wali jagah par stable reh sakta hai",
+        "Game me delay codec par nirbhar hai, Bluetooth number par nahi",
+        "Fayda tabhi milega jab phone aur earbud dono support karein"
+      ],
+      "content_terms": [
+        "bluetooth",
+        "sach",
+        "codec",
+        "awaaz",
+        "earbud",
+        "farak",
+        "sahi",
+        "doori",
+        "delay",
+        "fit",
+        "battery",
+        "galti",
+        "paisa",
+        "barbaad",
+        "kyu",
+        "badhegi",
+        "bada",
+        "fayda",
+        "naapna",
+        "stable",
+        "connection",
+        "nirbhar",
+        "lete",
+        "version",
+        "naapega",
+        "asli",
+        "time",
+        "badalne",
+        "aayega",
+        "khoya",
+        "ya",
+        "tracker",
+        "aasani",
+        "bheed",
+        "jagah",
+        "reh",
+        "sakta",
+        "game",
+        "number",
+        "tabhi",
+        "jab",
+        "phone",
+        "dono",
+        "support"
+      ],
+      "sources": [
+        "BestSounds",
+        "BluetoothMag"
+      ]
+    },
+    "main_keyword": "Bluetooth 6 Sach India",
+    "related_keywords": [
+      "Bluetooth 6 Sach Awaaz",
+      "Sahi Naapega Delay Codec",
+      "Doori Sahi Naapega Delay",
+      "Codec Fit Battery",
+      "earbud lete time codec",
+      "lete time codec fit",
+      "fayda sahi doori naapna",
+      "asli fayda sahi doori",
+      "awaaz kyu",
+      "paisa barbaad",
+      "khoya earbud ya tracker",
+      "earbud ya tracker aasani"
+    ],
+    "search_terms": [
+      "bluetooth 6 sach india",
+      "bluetooth 6 sach awaaz",
+      "sahi naapega delay codec",
+      "doori sahi naapega delay",
+      "codec fit battery",
+      "earbud lete time codec",
+      "lete time codec fit",
+      "fayda sahi doori naapna",
+      "asli fayda sahi doori"
+    ],
+    "youtube": {
+      "title": "Bluetooth 6 Sach India | Bluetooth 6 Sach Awaaz, Sahi Naapega Delay Codec, Doori Sahi Naapega Delay",
+      "description": "Bluetooth 6 Sach India: Bluetooth chhe se awaaz me bada farak nahi, asli fayda sahi doori naapna aur stable connection, delay codec par nirbhar hai, earbud lete time codec fit battery dekho sirf version nahi.\nIs video me Bluetooth 6 Sach Awaaz, Sahi Naapega Delay Codec, Doori Sahi Naapega Delay, Codec Fit Battery, earbud lete time codec par detail hai.\nTopics: bluetooth 6 sach india, bluetooth 6 sach awaaz, sahi naapega delay codec, doori sahi naapega delay, codec fit battery, earbud lete time codec.\nSources: BestSounds, BluetoothMag.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#Bluetooth6SachIndia #Bluetooth6SachAwaaz #DooriSahiNaapegaDelay #EarbudLeteTimeCodec",
+      "tags": [
+        "bluetooth 6 sach india",
+        "bluetooth 6 sach awaaz",
+        "sahi naapega delay codec",
+        "doori sahi naapega delay",
+        "codec fit battery",
+        "earbud lete time codec",
+        "lete time codec fit",
+        "fayda sahi doori naapna",
+        "asli fayda sahi doori",
+        "awaaz kyu",
+        "paisa barbaad",
+        "khoya earbud ya tracker",
+        "earbud ya tracker aasani"
+      ],
+      "hashtags": [
+        "#Bluetooth6SachIndia",
+        "#Bluetooth6SachAwaaz",
+        "#DooriSahiNaapegaDelay",
+        "#EarbudLeteTimeCodec"
+      ]
+    },
+    "instagram": {
+      "caption": "Bluetooth 6 Sach India\n\nBluetooth chhe sach: earbud ki galti se paisa barbaad, awaaz kyu nahi badhegi?\n\n• Sirf version badalne se awaaz me bada farak nahi aayega\n\n• Chhe ka kaam doori sahi naapna hai, khoya earbud ya tracker aasani se milega\n\n• Connection bheed wali jagah par stable reh sakta hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#Bluetooth6SachIndia #Bluetooth6SachAwaaz #SahiNaapegaDelayCodec #DooriSahiNaapegaDelay #CodecFitBattery #EarbudLeteTimeCodec #LeteTimeCodecFit #FaydaSahiDooriNaapna #AsliFaydaSahiDoori #AwaazKyu",
+      "hashtags": [
+        "#Bluetooth6SachIndia",
+        "#Bluetooth6SachAwaaz",
+        "#SahiNaapegaDelayCodec",
+        "#DooriSahiNaapegaDelay",
+        "#CodecFitBattery",
+        "#EarbudLeteTimeCodec",
+        "#LeteTimeCodecFit",
+        "#FaydaSahiDooriNaapna",
+        "#AsliFaydaSahiDoori",
+        "#AwaazKyu"
+      ]
+    },
+    "facebook": {
+      "description": "Bluetooth 6 Sach India — Bluetooth chhe se awaaz me bada farak nahi, asli fayda sahi doori naapna aur stable connection, delay codec par nirbhar hai, earbud lete time codec fit battery dekho sirf version nahi.\n\nChhe ka kaam doori sahi naapna hai, khoya earbud ya tracker aasani se milega Connection bheed wali jagah par stable reh sakta hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#Bluetooth6SachIndia #SahiNaapegaDelayCodec #CodecFitBattery #Bluetooth6SachAwaaz #DooriSahiNaapegaDelay",
+      "hashtags": [
+        "#Bluetooth6SachIndia",
+        "#SahiNaapegaDelayCodec",
+        "#CodecFitBattery",
+        "#Bluetooth6SachAwaaz",
+        "#DooriSahiNaapegaDelay"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-16T06:44:25.213072+00:00"
+  }
 }
