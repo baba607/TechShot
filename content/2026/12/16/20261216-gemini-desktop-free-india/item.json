@@ -1,0 +1,42 @@
+{
+  "id": "20261216-gemini-desktop-free-india",
+  "title": "Gemini Desktop Free India",
+  "summary": "Gemini Mac computer use ab free users ke liye India me English me, background window me form photo presentation kaam, screen mouse free, Windows par Alt G mini chat.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Android Authority — Google rolls out Gemini desktop updates for Mac and Windows",
+      "url": "https://mobile.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "The Decoder — Google opens background Computer Use to free Gemini Mac users",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "date": "2026-12-15"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-16T00:30:20.603626+00:00",
+  "updated_at": "2026-12-16T00:30:20.603626+00:00",
+  "history": [
+    {
+      "at": "2026-12-16T00:30:20.603626+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (16 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-16T00:30:20.603626+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (16 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-16T00:30:20.603626+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
