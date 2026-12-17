@@ -15,9 +15,9 @@
       "date": "2026-12-16"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-17T00:31:03.139020+00:00",
-  "updated_at": "2026-12-17T01:29:34.086818+00:00",
+  "updated_at": "2026-12-17T15:17:21.479563+00:00",
   "history": [
     {
       "at": "2026-12-17T00:31:03.139020+00:00",
@@ -54,7 +54,202 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #122 success + audio check pass 2026-12-17 (35.3s, mean -18.7dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-17T15:17:21.479549+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Am536XR80FcOqgQdZqf9Ei9\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "DX72e3ZXdhc",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/DX72e3ZXdhc"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Meta Muse India Launch Sach",
+      "related_keywords": [
+        "Meta Muse India aa",
+        "Muse India aa gaya",
+        "Iphone Whatsapp Android Jald",
+        "Whatsapp Android Jald Payment",
+        "Pehle Manzoori Free Tier",
+        "Manzoori Free Tier Paid",
+        "Free Tier Paid Plan",
+        "AI Agent Khana Ticket",
+        "Agent Khana Ticket Email",
+        "khana ticket email jaise",
+        "paisa kab lagega",
+        "pehle manzoori mangta"
+      ],
+      "search_terms": [
+        "meta muse india launch sach",
+        "meta muse india launch kaise karein",
+        "meta muse india launch fix",
+        "meta muse india aa",
+        "muse india aa gaya",
+        "iphone whatsapp android jald",
+        "whatsapp android jald payment",
+        "pehle manzoori free tier",
+        "manzoori free tier paid",
+        "free tier paid plan",
+        "ai agent khana ticket"
+      ],
+      "entities": [
+        "Whatsapp Par AI Agent Khana",
+        "AI Agent Khana Ticket Email"
+      ],
+      "key_points": [
+        "Muse sirf jawab nahi deta, khana order, ticket aur email jaise kaam karta hai",
+        "Abhi iPhone aur WhatsApp par hai, Android app jald aane wala hai",
+        "Swiggy, Zomato, Blinkit aur MakeMyTrip jaise Indian apps jude hain",
+        "Payment se pehle aapki manzoori mangta hai, bina haan paisa nahi katega",
+        "Free tier hai, zyada kaam ke liye paid plan bhi hai"
+      ],
+      "content_terms": [
+        "muse",
+        "meta",
+        "whatsapp",
+        "launch",
+        "sach",
+        "iphone",
+        "android",
+        "jald",
+        "khana",
+        "ticket",
+        "email",
+        "payment",
+        "pehle",
+        "manzoori",
+        "tier",
+        "paid",
+        "plan",
+        "paisa",
+        "aa",
+        "gaya",
+        "kaise",
+        "karega",
+        "kab",
+        "lagega",
+        "jaise",
+        "karta",
+        "mangta",
+        "ai",
+        "agent",
+        "aaya",
+        "jawab",
+        "deta",
+        "order",
+        "abhi",
+        "app",
+        "aane",
+        "swiggy",
+        "zomato",
+        "blinkit",
+        "makemytrip",
+        "apps",
+        "jude",
+        "bina",
+        "haan",
+        "katega"
+      ],
+      "sources": [
+        "Channel News Asia",
+        "Times Now"
+      ]
+    },
+    "main_keyword": "Meta Muse India Launch Sach",
+    "related_keywords": [
+      "Meta Muse India aa",
+      "Muse India aa gaya",
+      "Iphone Whatsapp Android Jald",
+      "Whatsapp Android Jald Payment",
+      "Pehle Manzoori Free Tier",
+      "Manzoori Free Tier Paid",
+      "Free Tier Paid Plan",
+      "AI Agent Khana Ticket",
+      "Agent Khana Ticket Email",
+      "khana ticket email jaise",
+      "paisa kab lagega",
+      "pehle manzoori mangta"
+    ],
+    "search_terms": [
+      "meta muse india launch sach",
+      "meta muse india launch kaise karein",
+      "meta muse india launch fix",
+      "meta muse india aa",
+      "muse india aa gaya",
+      "iphone whatsapp android jald",
+      "whatsapp android jald payment",
+      "pehle manzoori free tier",
+      "manzoori free tier paid",
+      "free tier paid plan",
+      "ai agent khana ticket"
+    ],
+    "youtube": {
+      "title": "Meta Muse India Launch Sach | Whatsapp Par AI Agent Khana, AI Agent Khana Ticket Email, Meta Muse",
+      "description": "Meta Muse India Launch Sach: Meta Muse India me iPhone aur WhatsApp par aaya, Android jald, khana ticket email jaise kaam karta hai, payment se pehle manzoori mangta hai, free tier aur paid plan hai.\nIs video me Meta Muse India aa, Muse India aa gaya, Iphone Whatsapp Android Jald, Whatsapp Android Jald Payment, Pehle Manzoori Free Tier par detail hai.\nTopics: meta muse india launch sach, meta muse india launch kaise karein, meta muse india launch fix, meta muse india aa, muse india aa gaya, iphone whatsapp android jald.\nSources: Channel News Asia, Times Now.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#MetaMuseIndiaLaunchSach #WhatsappAIAgentKhana #MetaMuseIndiaAa #IphoneWhatsappAndroidJald",
+      "tags": [
+        "meta muse india launch sach",
+        "meta muse india aa",
+        "muse india aa gaya",
+        "iphone whatsapp android jald",
+        "whatsapp android jald payment",
+        "pehle manzoori free tier",
+        "manzoori free tier paid",
+        "free tier paid plan",
+        "ai agent khana ticket",
+        "agent khana ticket email",
+        "khana ticket email jaise",
+        "paisa kab lagega",
+        "pehle manzoori mangta",
+        "meta muse india launch kaise karein",
+        "meta muse india launch fix"
+      ],
+      "hashtags": [
+        "#MetaMuseIndiaLaunchSach",
+        "#WhatsappAIAgentKhana",
+        "#MetaMuseIndiaAa",
+        "#IphoneWhatsappAndroidJald"
+      ]
+    },
+    "instagram": {
+      "caption": "Meta Muse India Launch Sach\n\nMeta Muse India aa gaya, WhatsApp par free kaam kaise karega, paisa kab lagega?\n\n• Muse sirf jawab nahi deta, khana order, ticket aur email jaise kaam karta hai\n\n• Abhi iPhone aur WhatsApp par hai, Android app jald aane wala hai\n\n• Swiggy, Zomato, Blinkit aur MakeMyTrip jaise Indian apps jude hain\n\nAapka pick kaunsa hai? Comment me batao.\n\n#MetaMuseIndiaLaunchSach #WhatsappAIAgentKhana #AIAgentKhanaTicketEmail #MetaMuseIndiaAa #MuseIndiaAaGaya #IphoneWhatsappAndroidJald #WhatsappAndroidJaldPayment #PehleManzooriFreeTier #ManzooriFreeTierPaid #FreeTierPaidPlan",
+      "hashtags": [
+        "#MetaMuseIndiaLaunchSach",
+        "#WhatsappAIAgentKhana",
+        "#AIAgentKhanaTicketEmail",
+        "#MetaMuseIndiaAa",
+        "#MuseIndiaAaGaya",
+        "#IphoneWhatsappAndroidJald",
+        "#WhatsappAndroidJaldPayment",
+        "#PehleManzooriFreeTier",
+        "#ManzooriFreeTierPaid",
+        "#FreeTierPaidPlan"
+      ]
+    },
+    "facebook": {
+      "description": "Meta Muse India Launch Sach — Meta Muse India me iPhone aur WhatsApp par aaya, Android jald, khana ticket email jaise kaam karta hai, payment se pehle manzoori mangta hai, free tier aur paid plan hai.\n\nAbhi iPhone aur WhatsApp par hai, Android app jald aane wala hai Swiggy, Zomato, Blinkit aur MakeMyTrip jaise Indian apps jude hain\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#MetaMuseIndiaLaunchSach #AIAgentKhanaTicketEmail #MuseIndiaAaGaya #WhatsappAIAgentKhana #MetaMuseIndiaAa",
+      "hashtags": [
+        "#MetaMuseIndiaLaunchSach",
+        "#AIAgentKhanaTicketEmail",
+        "#MuseIndiaAaGaya",
+        "#WhatsappAIAgentKhana",
+        "#MetaMuseIndiaAa"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-17T15:17:18.551353+00:00"
+  }
 }
