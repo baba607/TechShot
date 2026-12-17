@@ -1,0 +1,31 @@
+{
+  "id": "20261217-advancing-frontier-cyber-defense-with-gemini-titan",
+  "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+  "summary": "Advancing frontier cyber defense with Gemini Titanium&nbsp;&nbsp;blog.googleGoogle launches its most powerful cyber AI model as rival labs weigh hacking risks&nbsp;&nbsp;CNBCGemini Titanium: Frontier AI for Penetration Testing&nbsp;&nbsp;wiz.io",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-16T16:04:25+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-17T02:36:33.512909+00:00",
+  "updated_at": "2026-12-17T02:36:33.513320+00:00",
+  "history": [
+    {
+      "at": "2026-12-17T02:36:33.512914+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

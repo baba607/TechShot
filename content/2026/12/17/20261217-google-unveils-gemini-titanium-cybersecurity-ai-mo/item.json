@@ -1,0 +1,31 @@
+{
+  "id": "20261217-google-unveils-gemini-titanium-cybersecurity-ai-mo",
+  "title": "Google unveils Gemini Titanium cybersecurity AI model finding over 100 zero-days - TechGig",
+  "summary": "Google unveils Gemini Titanium cybersecurity AI model finding over 100 zero-days&nbsp;&nbsp;TechGig",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQWllX2licFUxSWlYdWI4X2tSSlp4ZVFvaVM4emNtZWR4RGlPZXdGZzhqRlpNbE5LQU1YeDBzVHJNanpsbUZDendZTldMVzYtY0E3ZDVzdVlYNzd0WHNoSFZURFdwTlAtRmN6UlBrQm9JVnRrY0RNTUZIbjlZeTdvR3lyNWRPTmU3TmptckRVTUlzMTNDdHl6b2lDOGZqN29NakhLV3VKVmZyUVo3RWgyZEkzSTVNRlN3T3pFZDgtMURkWWQ5RnZqc1RLb0JHYVZBVmNTR1F4Q21HOV9BNGZDNzZLN3RkdlVGSlVWYmVXWC1XTlNxbnfSAb8BQVVfeXFMT0ZGanpsdjRKb0gxREgwcVNTQmI2aFlCb196VkxZQVJZRkoxbWR4U0NMbUNodTJFWmdzRnJTbGczUEVkVDJIc0tMcXp3QTduU2Etb25kNld3NkNDOGhuLU41OWdxR1pjV2tmSjBnSkZXQVJWQWtLc0dQTk1kRzVqTy1PLWwwTXMzanlqVjh3dVp5QUpiNW5aWklsQkt5XzMxZk84TUUzcFdCdlVLa1k2VUdFaFVGb2pFMC1VdzNNZ3c?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-17T02:07:48+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-17T02:36:33.586893+00:00",
+  "updated_at": "2026-12-17T02:36:33.587301+00:00",
+  "history": [
+    {
+      "at": "2026-12-17T02:36:33.586898+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
