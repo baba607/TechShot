@@ -1,0 +1,42 @@
+{
+  "id": "20261217-battery-charge-limit-sach-india",
+  "title": "Battery Charge Limit Sach India",
+  "summary": "Assi percent charge limit se battery zyada samay full aur garam nahi rehti, Pixel me charging optimisation aur kuch Android phones me battery protection naam se milta hai, safar par pura charge karo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Google Pixel Help — Get the most life from your Pixel phone battery",
+      "url": "https://support.google.com/pixelphone/answer/6090612?hl=en-IN",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "AndroidAtlas — Android 16 Adaptive Charging and Battery Health Guide",
+      "url": "https://androidatlas.com/en/posts/adaptive_charging_android_2026/",
+      "date": "2026-12-07"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-17T00:31:03.139020+00:00",
+  "updated_at": "2026-12-17T00:31:03.139020+00:00",
+  "history": [
+    {
+      "at": "2026-12-17T00:31:03.139020+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (17 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-17T00:31:03.139020+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (17 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-17T00:31:03.139020+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
