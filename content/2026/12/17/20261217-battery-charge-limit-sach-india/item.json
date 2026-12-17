@@ -15,9 +15,9 @@
       "date": "2026-12-07"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-17T00:31:03.139020+00:00",
-  "updated_at": "2026-12-17T01:29:34.086818+00:00",
+  "updated_at": "2026-12-17T10:17:39.554391+00:00",
   "history": [
     {
       "at": "2026-12-17T00:31:03.139020+00:00",
@@ -54,7 +54,184 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #124 success + audio check pass 2026-12-17 (34.0s, mean -19.0dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words)"
+    },
+    {
+      "at": "2026-12-17T10:17:39.554385+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ApT3UOgy6tq9r-TPnEOBjbo\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "422INj339Kw",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/422INj339Kw"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Battery Charge Limit Sach India",
+      "related_keywords": [
+        "Assi percent charge limit",
+        "Phone battery galti",
+        "Bhar Plug Galti Pixel",
+        "Plug Galti Pixel Settings",
+        "Raat Bhar Plug Galti",
+        "Roko Raat Bhar Plug",
+        "Pura Charge",
+        "Battery Protection",
+        "charge karke raat bhar",
+        "limit band karke pura",
+        "karke raat bhar plug",
+        "Android phones"
+      ],
+      "search_terms": [
+        "battery charge limit sach india",
+        "assi percent charge limit",
+        "phone battery galti",
+        "bhar plug galti pixel",
+        "plug galti pixel settings",
+        "raat bhar plug galti",
+        "roko raat bhar plug",
+        "pura charge",
+        "battery protection"
+      ],
+      "entities": [],
+      "key_points": [
+        "Roz pura charge karke raat bhar plug me rakhna battery ko thakata hai",
+        "Assi percent limit se battery zyada samay garam aur full nahi rehti",
+        "Pixel me Settings, Battery, Battery health, Charging optimisation me ye milega",
+        "Samsung aur kuch Android phones me battery protection naam se hota hai",
+        "Safar wale din limit band karke pura charge aaram se kar lo"
+      ],
+      "content_terms": [
+        "battery",
+        "charge",
+        "limit",
+        "sach",
+        "assi",
+        "percent",
+        "phone",
+        "galti",
+        "pura",
+        "pixel",
+        "protection",
+        "safar",
+        "rokne",
+        "bachegi",
+        "raat",
+        "bhar",
+        "plug",
+        "setting",
+        "samay",
+        "full",
+        "garam",
+        "rehti",
+        "charging",
+        "optimisation",
+        "android",
+        "roko",
+        "milta",
+        "karke",
+        "roz",
+        "rakhna",
+        "thakata",
+        "health",
+        "samsung",
+        "band",
+        "aaram",
+        "lo"
+      ],
+      "sources": [
+        "Google Pixel Help",
+        "AndroidAtlas"
+      ]
+    },
+    "main_keyword": "Battery Charge Limit Sach India",
+    "related_keywords": [
+      "Assi percent charge limit",
+      "Phone battery galti",
+      "Bhar Plug Galti Pixel",
+      "Plug Galti Pixel Settings",
+      "Raat Bhar Plug Galti",
+      "Roko Raat Bhar Plug",
+      "Pura Charge",
+      "Battery Protection",
+      "charge karke raat bhar",
+      "limit band karke pura",
+      "karke raat bhar plug",
+      "Android phones"
+    ],
+    "search_terms": [
+      "battery charge limit sach india",
+      "assi percent charge limit",
+      "phone battery galti",
+      "bhar plug galti pixel",
+      "plug galti pixel settings",
+      "raat bhar plug galti",
+      "roko raat bhar plug",
+      "pura charge",
+      "battery protection"
+    ],
+    "youtube": {
+      "title": "Battery Charge Limit Sach India | Assi percent charge limit, Phone battery galti, Bhar Plug Galti",
+      "description": "Battery Charge Limit Sach India: Assi percent charge limit se battery zyada samay full aur garam nahi rehti, Pixel me charging optimisation aur kuch Android phones me battery protection naam se milta hai, safar par pura charge karo.\nIs video me Assi percent charge limit, Phone battery galti, Bhar Plug Galti Pixel, Plug Galti Pixel Settings, Raat Bhar Plug Galti par detail hai.\nTopics: battery charge limit sach india, assi percent charge limit, phone battery galti, bhar plug galti pixel, plug galti pixel settings, raat bhar plug galti.\nSources: Google Pixel Help, AndroidAtlas.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#BatteryChargeLimitSachIndia #AssiPercentChargeLimit #BharPlugGaltiPixel #RaatBharPlugGalti",
+      "tags": [
+        "battery charge limit sach india",
+        "assi percent charge limit",
+        "phone battery galti",
+        "bhar plug galti pixel",
+        "plug galti pixel settings",
+        "raat bhar plug galti",
+        "roko raat bhar plug",
+        "pura charge",
+        "battery protection",
+        "charge karke raat bhar",
+        "limit band karke pura",
+        "karke raat bhar plug",
+        "android phones"
+      ],
+      "hashtags": [
+        "#BatteryChargeLimitSachIndia",
+        "#AssiPercentChargeLimit",
+        "#BharPlugGaltiPixel",
+        "#RaatBharPlugGalti"
+      ]
+    },
+    "instagram": {
+      "caption": "Battery Charge Limit Sach India\n\nPhone battery galti: assi percent par rokne se battery sach me bachegi kya aapki?\n\n• Roz pura charge karke raat bhar plug me rakhna battery ko thakata hai\n\n• Assi percent limit se battery zyada samay garam aur full nahi rehti\n\n• Pixel me Settings, Battery, Battery health, Charging optimisation me ye milega\n\nAapka pick kaunsa hai? Comment me batao.\n\n#BatteryChargeLimitSachIndia #AssiPercentChargeLimit #PhoneBatteryGalti #BharPlugGaltiPixel #PlugGaltiPixelSettings #RaatBharPlugGalti #RokoRaatBharPlug #PuraCharge #BatteryProtection #ChargeKarkeRaatBhar",
+      "hashtags": [
+        "#BatteryChargeLimitSachIndia",
+        "#AssiPercentChargeLimit",
+        "#PhoneBatteryGalti",
+        "#BharPlugGaltiPixel",
+        "#PlugGaltiPixelSettings",
+        "#RaatBharPlugGalti",
+        "#RokoRaatBharPlug",
+        "#PuraCharge",
+        "#BatteryProtection",
+        "#ChargeKarkeRaatBhar"
+      ]
+    },
+    "facebook": {
+      "description": "Battery Charge Limit Sach India — Assi percent charge limit se battery zyada samay full aur garam nahi rehti, Pixel me charging optimisation aur kuch Android phones me battery protection naam se milta hai, safar par pura charge karo.\n\nAssi percent limit se battery zyada samay garam aur full nahi rehti Pixel me Settings, Battery, Battery health, Charging optimisation me ye milega\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#BatteryChargeLimitSachIndia #PhoneBatteryGalti #PlugGaltiPixelSettings #AssiPercentChargeLimit #BharPlugGaltiPixel",
+      "hashtags": [
+        "#BatteryChargeLimitSachIndia",
+        "#PhoneBatteryGalti",
+        "#PlugGaltiPixelSettings",
+        "#AssiPercentChargeLimit",
+        "#BharPlugGaltiPixel"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-17T10:17:38.023708+00:00"
+  }
 }
