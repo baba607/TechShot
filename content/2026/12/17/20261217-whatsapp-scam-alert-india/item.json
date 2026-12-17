@@ -1,0 +1,42 @@
+{
+  "id": "20261217-whatsapp-scam-alert-india",
+  "title": "WhatsApp Scam Alert India On Karo",
+  "summary": "WhatsApp Scam Alert India me SEBI ke saath aaya, anjaan sender ke shak wale message par chat rukti hai, sender ki jaankari dikhti hai, Settings Account Scam Alert se on karo.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Gadgets 360 — WhatsApp Launches Scam Alert Feature in India With SEBI",
+      "url": "https://www.gadgets360.com/apps/news/whatsapp-scam-alert-india-launch-sebi-partnership-how-to-enable-support-features-12433370",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "CNBC-TV18 — WhatsApp launches Scam Alert after working with SEBI",
+      "url": "https://www.cnbctv18.com/personal-finance/sebi-whatsapp-launch-scam-alert-how-new-feature-will-warn-users-about-potential-frauds-20050420.htm",
+      "date": "2026-12-08"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-17T00:31:03.139020+00:00",
+  "updated_at": "2026-12-17T00:31:03.139020+00:00",
+  "history": [
+    {
+      "at": "2026-12-17T00:31:03.139020+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (17 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-17T00:31:03.139020+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (17 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-17T00:31:03.139020+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
