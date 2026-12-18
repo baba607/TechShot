@@ -1,0 +1,31 @@
+{
+  "id": "20261218-google-launches-gemini-titanium-ai-model-to-detect",
+  "title": "Google launches Gemini Titanium AI model to detect software vulnerabilities and counter cyberattacks - BusinessLine",
+  "summary": "Google launches Gemini Titanium AI model to detect software vulnerabilities and counter cyberattacks&nbsp;&nbsp;BusinessLine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVnJGbjVaM0JJcVRoQjhZUjN1RGlhWF9SU2s2ekRmWXJ4MEE4dE5Sd1NiWkw3Zi1HTzZRRG85clVDSEdlSzZ0SVVhV0ZPUmdmVTlYSVV0Zk9EZFBmdTZNZHVvMm5oNV84bTRaSVFLc2VUS2J6b1lKbWJwaXdNVDVTVzhQRFJ6RTM4T2JZRHhYSjc1QWdjdlJvOWtxY2tmLU5FRF9rNlJBMW93d0hGblRMcldKVFFodzEtcnUyeGlYbDBKbllhRUphZUFSTlBIczR5RlFKelFRMWhqY3RuZ0ZadkxmS2LSAesBQVVfeXFMTkFONDg4WFUyVG5UWGNuTmJGYnlzZHlpczhZQXRMTk5zdVdsM3pXTElNa05lNWQzd1g0S01VT003WHNPdHNlLWN5YS1tamliaFp4cXFLcmkwZmNGbHhwQ2tWbFlrNnIybmRMWW1qenFNU2V0eUdUeVpBQ3V4c0dqeFFkV1FoV1dFQlVNNlFPbTZmUS1WTXJGVDN3T3hkeGlwS1FpeHBES2I3MFR5TVpGMFB4dUk2ejl3bDRCN3ZOa3JrLTBMWGxNZF9pQ0lSZXBWMkgxa1hycVhraTRrUjdwZ0hhUm80akxlVkw0aw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-17T04:53:15+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-18T01:35:41.264178+00:00",
+  "updated_at": "2026-12-18T01:35:41.264417+00:00",
+  "history": [
+    {
+      "at": "2026-12-18T01:35:41.264181+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

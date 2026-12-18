@@ -1,0 +1,31 @@
+{
+  "id": "20261218-google-launches-gemini-titanium-for-advanced-cyber",
+  "title": "Google launches Gemini Titanium for advanced cybersecurity defense - SC Media",
+  "summary": "Google launches Gemini Titanium for advanced cybersecurity defense&nbsp;&nbsp;SC Media",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTEhMbWdEcWthRHBsaFVjUkpjdkNWd2dVUF9VUHFiN25wYUI5X0w0bk5qRVdrejFhYno5MV9ObkVhTzlQcE5OTUlzalBvUjVCV1RBN3VpX2VoUkV3aGYxUWNUVE9IeHRTVDg2MU0wcEtNZHpOeVZxWlpnUkg2ZjBCMjR2S3BJMEFIajRmRzVydFNER2loVXY3R21qQ1g?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-17T13:59:37+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-18T01:35:41.300498+00:00",
+  "updated_at": "2026-12-18T01:35:41.300742+00:00",
+  "history": [
+    {
+      "at": "2026-12-18T01:35:41.300501+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

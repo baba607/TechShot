@@ -1,0 +1,31 @@
+{
+  "id": "20261218-google-unveils-gemini-titanium-ai-model-for-advanc",
+  "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations - Infosecurity Magazine",
+  "summary": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations&nbsp;&nbsp;Infosecurity Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDFqbzNfcldUSG52UzlfMkpJOGk3dzRtRkF3VmQwUkZ3N0tJanVrRDI0MEZQWEtiTUJmQmJJa0tMNm8zRjN4dlRhbXN5dVdlbWZtdFFjTTh4TGVKaDFmRThBMWZNM2VtNmFMb0VCcGVpMC1LRm43bkZseGYtNF85Qg?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-17T12:30:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-18T01:35:41.251839+00:00",
+  "updated_at": "2026-12-18T01:35:41.252082+00:00",
+  "history": [
+    {
+      "at": "2026-12-18T01:35:41.251842+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261218-google-says-its-new-gemini-titanium-ai-model-can-u",
+  "title": "Google says its new Gemini Titanium AI model can uncover hidden software flaws in minutes - The Times of India",
+  "summary": "Google says its new Gemini Titanium AI model can uncover hidden software flaws in minutes&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNXdtd3hOSDlPM1lPSzlWZS1CSXB4QnA4N01SSThQeUtlTWNvNFRncXNOVURfU1FMa2s4VmJ0THhiemFKSnJzV3V4MDJhYjVsOUtjMWQ4Y08yQWpwaTRaSmN1VmduMTF3eXFobV9zOXdLNFJqSHFabTN4SVIyNHVZOHZzZnRfMzJOQ0NsOEZYV0RrZWJla01fRG14WWpDWDBXUVhSRUdwMk13RmpTLWIzYkZCVlJaREd3QTREcTFsMFQtUWFIWU91M3NRLUhLdFhVQ29tcU5vaFBNNjYxZDM5MWFyVzBBRnMyRVJySTFGVEdscWJkdmpqWTh30gH_AUFVX3lxTE54emxsRUY1aTVKZThTdldqeDVrQUs0eVFDNF9HYWFTbmQ5ck9oM2hocE5tc29aTzlmNkoweGVzMXhBM3l0YXE3bnJWRWx3aXRpMmJVR2pZMGdEa0hueGZ4UXhqa3dvY0tYYnAtdGlWWE56eWcwSlIyVzk0QjV4dHp3LXZKRUZldkkxYUllcUFPUWNDSjE1V09ac3A3ek15aVdCb01oVnVRaDVHNHhEczVaX2FOeUZiN1pLNlJMbUkyRFEtTGtmb3l2SEJBWXdGTHJXbmZkakdGTkRZbzBvMVhfelRkaXVNVDFkV3VSczhyOHMxR2Fvamd2eUstSHRqUQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-17T09:26:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-18T01:35:41.276347+00:00",
+  "updated_at": "2026-12-18T01:35:41.276580+00:00",
+  "history": [
+    {
+      "at": "2026-12-18T01:35:41.276350+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

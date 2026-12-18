@@ -1,0 +1,31 @@
+{
+  "id": "20261218-google-unveils-gemini-titanium-its-new-ai-cybersec",
+  "title": "Google unveils Gemini Titanium, its new AI cybersecurity model - YourStory.com",
+  "summary": "Google unveils Gemini Titanium, its new AI cybersecurity model&nbsp;&nbsp;YourStory.com",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVW1HVXZmRFpBeE1XMGgySHJqdVRPcXVOQnU5S0R2LXV5TWhwenpWZXROSHNxYU9rNFdZUkxIYnRyTURIN2lxUHF5VTZmOC1fZTl4M1ZtODg4NHlvUXNqSUZ3M2lsYVQ4ZVlUOUR1N1BaMExYQWZBU1ZVdXlWLXNvTjB4X2tvNFNLRzFTVGhTRHY4a1NuaFZZ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-17T12:20:09+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-18T01:35:41.227281+00:00",
+  "updated_at": "2026-12-18T01:35:41.227701+00:00",
+  "history": [
+    {
+      "at": "2026-12-18T01:35:41.227285+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
