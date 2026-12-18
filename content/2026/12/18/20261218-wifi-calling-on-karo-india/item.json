@@ -15,9 +15,9 @@
       "date": "2026-12-18"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-18T00:31:29.831691+00:00",
-  "updated_at": "2026-12-18T00:54:55.502818+00:00",
+  "updated_at": "2026-12-18T15:12:58.810717+00:00",
   "history": [
     {
       "at": "2026-12-18T00:31:29.831701+00:00",
@@ -54,7 +54,199 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #126 success + audio check pass 2026-12-18 (39.4s, mean -16.1dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-18T15:12:58.810711+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AXbfKqeizTtesZAdjwa5Maw\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "FK-7o7dErkY",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/FK-7o7dErkY"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "WiFi Calling On Karo India",
+      "related_keywords": [
+        "Number WIFI Call Alag",
+        "Apna Number WIFI Call",
+        "WIFI Call Alag Charge",
+        "Chalegi Apna Number WIFI",
+        "Signal Gayab Call Chalegi",
+        "Call Chalegi Apna Number",
+        "Gayab Call Chalegi Apna",
+        "emergency number aam network",
+        "jagah WiFi",
+        "free setting",
+        "call mobile tower",
+        "apne number"
+      ],
+      "search_terms": [
+        "wifi calling on karo india",
+        "number wifi call alag",
+        "apna number wifi call",
+        "wifi call alag charge",
+        "chalegi apna number wifi",
+        "signal gayab call chalegi",
+        "call chalegi apna number",
+        "gayab call chalegi apna",
+        "emergency number aam network"
+      ],
+      "entities": [
+        "Number WIFI Call Alag Charge",
+        "Apna Number WIFI Call Alag",
+        "Call Chalegi Apna Number WIFI",
+        "Chalegi Apna Number WIFI Call",
+        "Alag Charge Nahi WIFI Calling",
+        "WiFi Calling me apne number",
+        "Settings me WiFi Calling",
+        "WiFi Calling aur VoLTE",
+        "mobile tower ki jagah WiFi",
+        "call tower ki jagah WiFi",
+        "ya Connections me WiFi Calling"
+      ],
+      "key_points": [
+        "WiFi Calling me apne number se call tower ki jagah WiFi se jaati hai",
+        "Jio aur Airtel par alag charge nahi, call plan se kategi",
+        "Settings me SIM ya Connections me WiFi Calling aur VoLTE on karo",
+        "Alag app, naya number nahi chahiye, saamne wala kisi bhi network par ho",
+        "Emergency number ispar mat lagao, aam network se lagao"
+      ],
+      "content_terms": [
+        "wifi",
+        "calling",
+        "number",
+        "call",
+        "signal",
+        "gayab",
+        "setting",
+        "alag",
+        "charge",
+        "emergency",
+        "phone",
+        "sach",
+        "karegi",
+        "network",
+        "lagao",
+        "apne",
+        "tower",
+        "jagah",
+        "jaati",
+        "jio",
+        "airtel",
+        "volte",
+        "aam",
+        "chalegi",
+        "apna",
+        "bharosa",
+        "mobile",
+        "plan",
+        "kategi",
+        "sim",
+        "ya",
+        "connection",
+        "app",
+        "naya",
+        "saamne",
+        "kisi",
+        "ispar"
+      ],
+      "sources": [
+        "Jio",
+        "Airtel"
+      ]
+    },
+    "main_keyword": "WiFi Calling On Karo India",
+    "related_keywords": [
+      "Number WIFI Call Alag",
+      "Apna Number WIFI Call",
+      "WIFI Call Alag Charge",
+      "Chalegi Apna Number WIFI",
+      "Signal Gayab Call Chalegi",
+      "Call Chalegi Apna Number",
+      "Gayab Call Chalegi Apna",
+      "emergency number aam network",
+      "jagah WiFi",
+      "free setting",
+      "call mobile tower",
+      "apne number"
+    ],
+    "search_terms": [
+      "wifi calling on karo india",
+      "number wifi call alag",
+      "apna number wifi call",
+      "wifi call alag charge",
+      "chalegi apna number wifi",
+      "signal gayab call chalegi",
+      "call chalegi apna number",
+      "gayab call chalegi apna",
+      "emergency number aam network"
+    ],
+    "youtube": {
+      "title": "WiFi Calling On Karo India | Number WIFI Call Alag Charge, Apna Number WIFI Call Alag, Call Chalegi",
+      "description": "WiFi Calling On Karo India: WiFi Calling me apne number se call mobile tower ki jagah WiFi se jaati hai, Jio aur Airtel par alag charge nahi, Settings me WiFi Calling aur VoLTE on karo, emergency number aam network se lagao.\nIs video me Number WIFI Call Alag, Apna Number WIFI Call, WIFI Call Alag Charge, Chalegi Apna Number WIFI, Signal Gayab Call Chalegi par detail hai.\nTopics: wifi calling on karo india, number wifi call alag, apna number wifi call, wifi call alag charge, chalegi apna number wifi, signal gayab call chalegi.\nSources: Jio, Airtel.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#NumberWIFICallAlagCharge #ApnaNumberWIFICallAlag #AlagChargeWIFICalling #SettingsWiFiCalling",
+      "tags": [
+        "wifi calling on karo india",
+        "number wifi call alag",
+        "apna number wifi call",
+        "wifi call alag charge",
+        "chalegi apna number wifi",
+        "signal gayab call chalegi",
+        "call chalegi apna number",
+        "gayab call chalegi apna",
+        "emergency number aam network",
+        "jagah wifi",
+        "free setting",
+        "call mobile tower",
+        "apne number",
+        "number wifi call alag charge",
+        "apna number wifi call alag"
+      ],
+      "hashtags": [
+        "#NumberWIFICallAlagCharge",
+        "#ApnaNumberWIFICallAlag",
+        "#AlagChargeWIFICalling",
+        "#SettingsWiFiCalling"
+      ]
+    },
+    "instagram": {
+      "caption": "WiFi Calling On Karo India\n\nAapke phone me signal gayab, ek free setting on karo, sach kaam karegi?\n\n• WiFi Calling me apne number se call tower ki jagah WiFi se jaati hai\n\n• Jio aur Airtel par alag charge nahi, call plan se kategi\n\n• Settings me SIM ya Connections me WiFi Calling aur VoLTE on karo\n\nAapka pick kaunsa hai? Comment me batao.\n\n#NumberWIFICallAlagCharge #ApnaNumberWIFICallAlag #CallChalegiApnaNumberWIFI #AlagChargeWIFICalling #WiFiCallingApneNumber #SettingsWiFiCalling #MobileTowerJagahWiFi #CallTowerJagahWiFi #YaConnectionsWiFiCalling #SignalGayabCallChalegi",
+      "hashtags": [
+        "#NumberWIFICallAlagCharge",
+        "#ApnaNumberWIFICallAlag",
+        "#CallChalegiApnaNumberWIFI",
+        "#AlagChargeWIFICalling",
+        "#WiFiCallingApneNumber",
+        "#SettingsWiFiCalling",
+        "#MobileTowerJagahWiFi",
+        "#CallTowerJagahWiFi",
+        "#YaConnectionsWiFiCalling",
+        "#SignalGayabCallChalegi"
+      ]
+    },
+    "facebook": {
+      "description": "WiFi Calling On Karo India — WiFi Calling me apne number se call mobile tower ki jagah WiFi se jaati hai, Jio aur Airtel par alag charge nahi, Settings me WiFi Calling aur VoLTE on karo, emergency number aam network se lagao.\n\nJio aur Airtel par alag charge nahi, call plan se kategi Settings me SIM ya Connections me WiFi Calling aur VoLTE on karo\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#NumberWIFICallAlagCharge #CallChalegiApnaNumberWIFI #WiFiCallingApneNumber #ApnaNumberWIFICallAlag #AlagChargeWIFICalling",
+      "hashtags": [
+        "#NumberWIFICallAlagCharge",
+        "#CallChalegiApnaNumberWIFI",
+        "#WiFiCallingApneNumber",
+        "#ApnaNumberWIFICallAlag",
+        "#AlagChargeWIFICalling"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-18T15:12:56.837188+00:00"
+  }
 }
