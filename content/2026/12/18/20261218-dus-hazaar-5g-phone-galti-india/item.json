@@ -1,0 +1,42 @@
+{
+  "id": "20261218-dus-hazaar-5g-phone-galti-india",
+  "title": "Dus Hazaar 5G Phone Galti India",
+  "summary": "Dus hazaar ke andar 5G phone lete waqt bands aur network support, RAM storage, display aur software update check karo, keemat badalti hai isliye checkout par final daam dobara dekho.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Latest Price List India — Best 5G Phone Under Rs 10,000 in India, prices checked 6 Dec 2026",
+      "url": "https://latestpricelistindia.in/best-5g-phone-under-10000-in-india-december-2026/",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "The Synap — Best Mobile Phones Under 10000 in India, updated 13 Dec 2026",
+      "url": "https://thesynap.com/best-phones-under-10000/",
+      "date": "2026-12-13"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-18T00:31:29.833893+00:00",
+  "updated_at": "2026-12-18T00:31:29.835433+00:00",
+  "history": [
+    {
+      "at": "2026-12-18T00:31:29.833901+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/evergreen (18 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-18T00:31:29.834807+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (18 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-18T00:31:29.835422+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
