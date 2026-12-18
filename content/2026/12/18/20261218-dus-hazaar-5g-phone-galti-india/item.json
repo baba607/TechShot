@@ -15,9 +15,9 @@
       "date": "2026-12-13"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-18T00:31:29.833893+00:00",
-  "updated_at": "2026-12-18T00:54:55.504159+00:00",
+  "updated_at": "2026-12-18T18:16:50.470400+00:00",
   "history": [
     {
       "at": "2026-12-18T00:31:29.833901+00:00",
@@ -54,7 +54,193 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #127 success + audio check pass 2026-12-18 (38.1s, mean -17.5dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-18T18:16:50.470394+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1aZGF1YKYpQBDTLecS8pBk\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "nCaI7gtSwn8",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/nCaI7gtSwn8"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Dus Hazaar 5G Phone Galti India",
+      "related_keywords": [
+        "5G phone lete waqt",
+        "Paisa Barbaad Bands Check",
+        "Galtiyan Paisa Barbaad Bands",
+        "Saal Final Daam Check",
+        "galtiyan paisa barbaad karengi",
+        "phone lete waqt bands",
+        "Update Kitne Saal Final",
+        "Kitne Saal Final Daam",
+        "Storage Jaldi Bhar Sakta",
+        "Jaldi Bhar Sakta Update",
+        "Bhar Sakta Update Kitne",
+        "Sakta Update Kitne Saal"
+      ],
+      "search_terms": [
+        "dus hazaar 5g phone galti india",
+        "5g phone lete waqt",
+        "paisa barbaad bands check",
+        "galtiyan paisa barbaad bands",
+        "saal final daam check",
+        "galtiyan paisa barbaad karengi",
+        "phone lete waqt bands",
+        "update kitne saal final",
+        "kitne saal final daam"
+      ],
+      "entities": [
+        "5G phone lete waqt bands",
+        "GB storage jaldi bhar sakta",
+        "chaunsath GB storage jaldi bhar",
+        "RAM aur chaunsath GB storage",
+        "Pehle sirf 5G"
+      ],
+      "key_points": [
+        "Pehle sirf 5G naam mat dekho, bands aur apne network par support check karo",
+        "Doosra, chaar GB RAM aur chaunsath GB storage jaldi bhar sakta hai, zyada storage dekho",
+        "Teesra, display aur software update kitne saal milega, keemat se pehle poochho",
+        "Keemat roz badalti hai, kharidne se pehle checkout par final daam check karo"
+      ],
+      "content_terms": [
+        "5g",
+        "dus",
+        "phone",
+        "galti",
+        "check",
+        "galtiyan",
+        "paisa",
+        "barbaad",
+        "storage",
+        "lete",
+        "waqt",
+        "band",
+        "final",
+        "daam",
+        "karengi",
+        "keemat",
+        "jaldi",
+        "bhar",
+        "sakta",
+        "kitne",
+        "saal",
+        "network",
+        "support",
+        "ram",
+        "display",
+        "software",
+        "badalti",
+        "checkout",
+        "pehle",
+        "isliye",
+        "dobara",
+        "gb",
+        "apne",
+        "doosra",
+        "chaunsath",
+        "poochho",
+        "roz",
+        "kharidne"
+      ],
+      "sources": [
+        "Latest Price List India",
+        "The Synap"
+      ]
+    },
+    "main_keyword": "Dus Hazaar 5G Phone Galti India",
+    "related_keywords": [
+      "5G phone lete waqt",
+      "Paisa Barbaad Bands Check",
+      "Galtiyan Paisa Barbaad Bands",
+      "Saal Final Daam Check",
+      "galtiyan paisa barbaad karengi",
+      "phone lete waqt bands",
+      "Update Kitne Saal Final",
+      "Kitne Saal Final Daam",
+      "Storage Jaldi Bhar Sakta",
+      "Jaldi Bhar Sakta Update",
+      "Bhar Sakta Update Kitne",
+      "Sakta Update Kitne Saal"
+    ],
+    "search_terms": [
+      "dus hazaar 5g phone galti india",
+      "5g phone lete waqt",
+      "paisa barbaad bands check",
+      "galtiyan paisa barbaad bands",
+      "saal final daam check",
+      "galtiyan paisa barbaad karengi",
+      "phone lete waqt bands",
+      "update kitne saal final",
+      "kitne saal final daam"
+    ],
+    "youtube": {
+      "title": "Dus Hazaar 5G Phone Galti India | 5G phone lete waqt bands, GB storage jaldi bhar sakta, chaunsath",
+      "description": "Dus Hazaar 5G Phone Galti India: Dus hazaar ke andar 5G phone lete waqt bands aur network support, RAM storage, display aur software update check karo, keemat badalti hai isliye checkout par final daam dobara dekho.\nIs video me 5G phone lete waqt, Paisa Barbaad Bands Check, Galtiyan Paisa Barbaad Bands, Saal Final Daam Check, galtiyan paisa barbaad karengi par detail hai.\nTopics: dus hazaar 5g phone galti india, 5g phone lete waqt, paisa barbaad bands check, galtiyan paisa barbaad bands, saal final daam check, galtiyan paisa barbaad karengi.\nSources: Latest Price List India, The Synap.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#Dus5gPhoneGaltiIndia #5gPhoneLeteWaqtBands #ChaunsathGBStorageJaldiBhar #Pehle5g",
+      "tags": [
+        "dus hazaar 5g phone galti india",
+        "5g phone lete waqt",
+        "paisa barbaad bands check",
+        "galtiyan paisa barbaad bands",
+        "saal final daam check",
+        "galtiyan paisa barbaad karengi",
+        "phone lete waqt bands",
+        "update kitne saal final",
+        "kitne saal final daam",
+        "storage jaldi bhar sakta",
+        "jaldi bhar sakta update",
+        "bhar sakta update kitne",
+        "sakta update kitne saal",
+        "5g phone lete waqt bands",
+        "gb storage jaldi bhar sakta"
+      ],
+      "hashtags": [
+        "#Dus5gPhoneGaltiIndia",
+        "#5gPhoneLeteWaqtBands",
+        "#ChaunsathGBStorageJaldiBhar",
+        "#Pehle5g"
+      ]
+    },
+    "instagram": {
+      "caption": "Dus Hazaar 5G Phone Galti India\n\nDus hazaar ke andar 5G phone lete waqt ye teen galtiyan paisa barbaad karengi!\n\n• Pehle sirf 5G naam mat dekho, bands aur apne network par support check karo\n\n• Doosra, chaar GB RAM aur chaunsath GB storage jaldi bhar sakta hai, zyada storage dekho\n\n• Teesra, display aur software update kitne saal milega, keemat se pehle poochho\n\nAapka pick kaunsa hai? Comment me batao.\n\n#Dus5gPhoneGaltiIndia #5gPhoneLeteWaqtBands #GBStorageJaldiBharSakta #ChaunsathGBStorageJaldiBhar #RAMChaunsathGBStorage #Pehle5g #PaisaBarbaadBandsCheck #GaltiyanPaisaBarbaadBands #SaalFinalDaamCheck #GaltiyanPaisaBarbaadKarengi",
+      "hashtags": [
+        "#Dus5gPhoneGaltiIndia",
+        "#5gPhoneLeteWaqtBands",
+        "#GBStorageJaldiBharSakta",
+        "#ChaunsathGBStorageJaldiBhar",
+        "#RAMChaunsathGBStorage",
+        "#Pehle5g",
+        "#PaisaBarbaadBandsCheck",
+        "#GaltiyanPaisaBarbaadBands",
+        "#SaalFinalDaamCheck",
+        "#GaltiyanPaisaBarbaadKarengi"
+      ]
+    },
+    "facebook": {
+      "description": "Dus Hazaar 5G Phone Galti India — Dus hazaar ke andar 5G phone lete waqt bands aur network support, RAM storage, display aur software update check karo, keemat badalti hai isliye checkout par final daam dobara dekho.\n\nDoosra, chaar GB RAM aur chaunsath GB storage jaldi bhar sakta hai, zyada storage dekho Teesra, display aur software update kitne saal milega, keemat se pehle poochho\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#Dus5gPhoneGaltiIndia #GBStorageJaldiBharSakta #RAMChaunsathGBStorage #5gPhoneLeteWaqtBands #ChaunsathGBStorageJaldiBhar",
+      "hashtags": [
+        "#Dus5gPhoneGaltiIndia",
+        "#GBStorageJaldiBharSakta",
+        "#RAMChaunsathGBStorage",
+        "#5gPhoneLeteWaqtBands",
+        "#ChaunsathGBStorageJaldiBhar"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-18T18:16:47.810943+00:00"
+  }
 }
