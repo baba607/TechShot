@@ -15,9 +15,9 @@
       "date": "2026-12-17"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-18T00:31:29.828697+00:00",
-  "updated_at": "2026-12-18T00:54:55.501175+00:00",
+  "updated_at": "2026-12-18T09:56:34.942140+00:00",
   "history": [
     {
       "at": "2026-12-18T00:31:29.828712+00:00",
@@ -54,7 +54,202 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #125 success + audio check pass 2026-12-18 (36.9s, mean -16.4dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-18T09:56:34.942135+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ARTpXQ24K1sYDd_FIgAU01Z\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "LyLQFxtrqfE",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/LyLQFxtrqfE"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Gemini Titanium Cyber AI India",
+      "related_keywords": [
+        "bana khaas AI model",
+        "Pehle AI Gemini Titanium",
+        "Google cyber AI",
+        "chune hue suraksha partners",
+        "phone safe rahenge",
+        "aam Gemini app",
+        "cyber suraksha",
+        "Kamzoriyan Chromium",
+        "sach jaano",
+        "kamzori dhoondhkar patch",
+        "madad karta",
+        "researchers ne adtaalees ghante"
+      ],
+      "search_terms": [
+        "gemini titanium cyber ai india",
+        "gemini titanium cyber ai india price",
+        "pehle ai gemini titanium cyber price",
+        "google cyber ai ka sach price",
+        "cyber ai ka sach jaano price",
+        "hacker se pehle ai gemini price",
+        "bana khaas ai model price",
+        "bana khaas ai model",
+        "pehle ai gemini titanium",
+        "google cyber ai",
+        "chune hue suraksha partners",
+        "phone safe rahenge"
+      ],
+      "entities": [
+        "Pehle AI Gemini Titanium Cyber",
+        "Google cyber AI ka sach",
+        "cyber AI ka sach jaano",
+        "Hacker Se Pehle AI Gemini",
+        "bana khaas AI model"
+      ],
+      "key_points": [
+        "Gemini Titanium sirf cyber suraksha ke liye bana khaas AI model hai",
+        "Ye software ki kamzori dhoondhta aur patch banane me madad karta hai",
+        "Google ke mutabik paanch researchers ne adtaalees ghante me sau se zyada kamzoriyan dhoondhi",
+        "Chromium me bhi ek sau chaalees kamzoriyan mili hain",
+        "Abhi ye sirf chune hue partners ko milega, aam Gemini app me nahi"
+      ],
+      "content_terms": [
+        "ai",
+        "cyber",
+        "gemini",
+        "titanium",
+        "google",
+        "kamzori",
+        "partner",
+        "suraksha",
+        "kamzoriyan",
+        "phone",
+        "safe",
+        "rahenge",
+        "sach",
+        "jaano",
+        "chromium",
+        "bana",
+        "model",
+        "patch",
+        "madad",
+        "karta",
+        "abhi",
+        "chune",
+        "hue",
+        "aam",
+        "app",
+        "hacker",
+        "pehle",
+        "dhoondhkar",
+        "khaa",
+        "software",
+        "dhoondhta",
+        "banane",
+        "mutabik",
+        "researcher",
+        "ne",
+        "adtaalee",
+        "ghante",
+        "dhoondhi",
+        "chaalee",
+        "mili"
+      ],
+      "sources": [
+        "TechCrunch",
+        "Gadgets 360"
+      ]
+    },
+    "main_keyword": "Gemini Titanium Cyber AI India",
+    "related_keywords": [
+      "bana khaas AI model",
+      "Pehle AI Gemini Titanium",
+      "Google cyber AI",
+      "chune hue suraksha partners",
+      "phone safe rahenge",
+      "aam Gemini app",
+      "cyber suraksha",
+      "Kamzoriyan Chromium",
+      "sach jaano",
+      "kamzori dhoondhkar patch",
+      "madad karta",
+      "researchers ne adtaalees ghante"
+    ],
+    "search_terms": [
+      "gemini titanium cyber ai india",
+      "gemini titanium cyber ai india price",
+      "pehle ai gemini titanium cyber price",
+      "google cyber ai ka sach price",
+      "cyber ai ka sach jaano price",
+      "hacker se pehle ai gemini price",
+      "bana khaas ai model price",
+      "bana khaas ai model",
+      "pehle ai gemini titanium",
+      "google cyber ai",
+      "chune hue suraksha partners",
+      "phone safe rahenge"
+    ],
+    "youtube": {
+      "title": "Gemini Titanium Cyber AI India | Pehle AI Gemini Titanium Cyber, Google cyber AI ka sach, cyber AI",
+      "description": "Gemini Titanium Cyber AI India: Google ka Gemini Titanium sirf cyber suraksha ke liye bana AI model hai, kamzori dhoondhkar patch me madad karta hai, abhi sirf chune hue suraksha partners ko milega, aam Gemini app me nahi.\nIs video me bana khaas AI model, Pehle AI Gemini Titanium, Google cyber AI, chune hue suraksha partners, phone safe rahenge par detail hai.\nTopics: gemini titanium cyber ai india, gemini titanium cyber ai india price, pehle ai gemini titanium cyber price, google cyber ai ka sach price, cyber ai ka sach jaano price, hacker se pehle ai gemini price.\nSources: TechCrunch, Gadgets 360.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#GeminiTitaniumCyberAIIndia #PehleAIGeminiTitaniumCyber #CyberAISachJaano #BanaKhaasAIModel",
+      "tags": [
+        "gemini titanium cyber ai india",
+        "bana khaas ai model",
+        "pehle ai gemini titanium",
+        "google cyber ai",
+        "chune hue suraksha partners",
+        "phone safe rahenge",
+        "aam gemini app",
+        "cyber suraksha",
+        "kamzoriyan chromium",
+        "sach jaano",
+        "kamzori dhoondhkar patch",
+        "madad karta",
+        "researchers ne adtaalees ghante",
+        "gemini titanium cyber ai india price",
+        "pehle ai gemini titanium cyber price"
+      ],
+      "hashtags": [
+        "#GeminiTitaniumCyberAIIndia",
+        "#PehleAIGeminiTitaniumCyber",
+        "#CyberAISachJaano",
+        "#BanaKhaasAIModel"
+      ]
+    },
+    "instagram": {
+      "caption": "Gemini Titanium Cyber AI India\n\nIndia ke phone safe rahenge, Google cyber AI ka sach jaano aap?\n\n• Gemini Titanium sirf cyber suraksha ke liye bana khaas AI model hai\n\n• Ye software ki kamzori dhoondhta aur patch banane me madad karta hai\n\n• Google ke mutabik paanch researchers ne adtaalees ghante me sau se zyada kamzoriyan dhoondhi\n\nAapka pick kaunsa hai? Comment me batao.\n\n#GeminiTitaniumCyberAIIndia #PehleAIGeminiTitaniumCyber #GoogleCyberAISach #CyberAISachJaano #HackerPehleAIGemini #BanaKhaasAIModel #PhoneSafeRahenge #AamGeminiApp #CyberSuraksha #KamzoriyanChromium",
+      "hashtags": [
+        "#GeminiTitaniumCyberAIIndia",
+        "#PehleAIGeminiTitaniumCyber",
+        "#GoogleCyberAISach",
+        "#CyberAISachJaano",
+        "#HackerPehleAIGemini",
+        "#BanaKhaasAIModel",
+        "#PhoneSafeRahenge",
+        "#AamGeminiApp",
+        "#CyberSuraksha",
+        "#KamzoriyanChromium"
+      ]
+    },
+    "facebook": {
+      "description": "Gemini Titanium Cyber AI India — Google ka Gemini Titanium sirf cyber suraksha ke liye bana AI model hai, kamzori dhoondhkar patch me madad karta hai, abhi sirf chune hue suraksha partners ko milega, aam Gemini app me nahi.\n\nYe software ki kamzori dhoondhta aur patch banane me madad karta hai Google ke mutabik paanch researchers ne adtaalees ghante me sau se zyada kamzoriyan dhoondhi\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#GeminiTitaniumCyberAIIndia #GoogleCyberAISach #HackerPehleAIGemini #PehleAIGeminiTitaniumCyber #CyberAISachJaano",
+      "hashtags": [
+        "#GeminiTitaniumCyberAIIndia",
+        "#GoogleCyberAISach",
+        "#HackerPehleAIGemini",
+        "#PehleAIGeminiTitaniumCyber",
+        "#CyberAISachJaano"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-18T09:56:32.926328+00:00"
+  }
 }
