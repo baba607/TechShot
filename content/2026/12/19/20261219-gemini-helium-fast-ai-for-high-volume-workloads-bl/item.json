@@ -1,0 +1,31 @@
+{
+  "id": "20261219-gemini-helium-fast-ai-for-high-volume-workloads-bl",
+  "title": "Gemini Helium: fast AI for high-volume workloads - blog.google",
+  "summary": "Gemini Helium: fast AI for high-volume workloads&nbsp;&nbsp;blog.googleGoogle launches Gemini Helium AI model that can cut coding costs&nbsp;&nbsp;CNBCGoogle announces ‘Gemini Helium’ to replace one-month-old Hydrogen&nbsp;&nbsp;9to5Google",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-18T16:35:20+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-19T01:27:51.992993+00:00",
+  "updated_at": "2026-12-19T01:27:51.993499+00:00",
+  "history": [
+    {
+      "at": "2026-12-19T01:27:51.992999+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

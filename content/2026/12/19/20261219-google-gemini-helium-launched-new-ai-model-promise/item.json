@@ -1,0 +1,31 @@
+{
+  "id": "20261219-google-gemini-helium-launched-new-ai-model-promise",
+  "title": "Google Gemini Helium launched: New AI model promises 2x faster coding, 40% fewer tokens - The Economic Times",
+  "summary": "Google Gemini Helium launched: New AI model promises 2x faster coding, 40% fewer tokens&nbsp;&nbsp;The Economic Times",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaUVmcUhJVmxPbkV3ZS1hb2drSk5uR3dCcnBFUnZDREpjd0E2aTF3VHdDSFJNTjlSeDhjWVFaZXFjQUU1UjNYT2o4dW4tUXJnRUNaRG82M3AtakxHdHMxR1RxQlZ2ZlNZRkszaF91dDE0SDNLZnhxWFZnQ1YyMmFjSDBCcl9BNjRjMDd6Um9EcHc4QmluOXE3TXRILUlQWXBrVXVqTHdaeGd3SEtlcU05UW96UlVNR1FEZU5ycjdldXhKNkVXQmpicEdQclpmdnB5Q1VCOTdPUGRIVzdBa2M2aTdFMlZEMlMtVTFv0gHwAUFVX3lxTE5KNVIzR29wY1JGSHZYRl95bzdzODBjTm9XMFFZdzdMbnhPRHUyZmM2OGFtZktraEw4dDFWSF9IRjI0dzFBTm5vc0E3WTRBY1FLMDdqVlk4QTVMUm1mV3pseVFHdVc5eDFIQndLcEFuUjgtQWRSd2NCWVB6MlRSZENDUktXbGlBYmIwa0M0aEVQNGhxX3NEWkhtMXdlT052eXZrMm5HUXdrMi1ucTlWR1l3c3JoUDRiN0cxYmVPVHNXbWdjc0RUV2dDSW01Z2g3bGVPSFFsNUFVREltZDl1WVVwaXZneUg3eThiUUN5VlZGeQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-18T17:24:38+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-19T01:27:52.015016+00:00",
+  "updated_at": "2026-12-19T01:27:52.015415+00:00",
+  "history": [
+    {
+      "at": "2026-12-19T01:27:52.015020+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
