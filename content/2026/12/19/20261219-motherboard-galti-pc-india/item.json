@@ -1,0 +1,41 @@
+{
+  "id": "20261219-motherboard-galti-pc-india",
+  "title": "Motherboard Galti PC India",
+  "summary": "Motherboard lete waqt processor socket, DDR4 ya DDR5 RAM type, cabinet size, M.2 slot aur BIOS support check karo; galat socket wala board processor ke saath fit nahi hoga.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "BuyAnything — How to choose a motherboard",
+      "url": "https://buyanything.in/motherboards/",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "StartUsCloud — PC Parts Compatibility checks",
+      "url": "https://startuscloud.com/blogs/news/pc-build-compatibility-checklist",
+      "date": "2026-12-19"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-19T00:30:54.799654+00:00",
+  "updated_at": "2026-12-19T00:30:54.799654+00:00",
+  "history": [
+    {
+      "at": "2026-12-19T00:30:54.799654+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (19 Dec morning prep; scan SCRIPT_READY absent)."
+    },
+    {
+      "at": "2026-12-19T00:30:54.799654+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (19 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-19T00:30:54.799654+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
