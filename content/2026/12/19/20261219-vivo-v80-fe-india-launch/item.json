@@ -15,9 +15,9 @@
       "date": "2026-12-17"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-19T00:30:54.799348+00:00",
-  "updated_at": "2026-12-19T01:08:41.660033+00:00",
+  "updated_at": "2026-12-19T14:28:44.363900+00:00",
   "history": [
     {
       "at": "2026-12-19T00:30:54.799348+00:00",
@@ -54,6 +54,213 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #129 success + audio check pass 2026-12-19 (34.6s, mean -17.0dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-19T14:28:44.363895+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
-  ]
+  ],
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Vivo V80 FE India Launch",
+      "related_keywords": [
+        "90W charging",
+        "mAh battery",
+        "hertz AMOLED display",
+        "Battery Sale Date Check",
+        "Camera Badi Battery Tirpan",
+        "Shuru Pachas Megapixel Zeiss",
+        "sale date store page",
+        "Vivo V assi FE",
+        "battery sach",
+        "megapixel ZEISS camera",
+        "December dono aaye",
+        "Pre booking shuru"
+      ],
+      "search_terms": [
+        "vivo v80 fe india launch",
+        "vivo v80 fe india launch price in india",
+        "kyunki reports me 23 24 price",
+        "reports me 23 24 december price",
+        "90w charging price",
+        "mah battery price",
+        "hertz amoled display price",
+        "90w charging",
+        "mah battery",
+        "hertz amoled display",
+        "battery sale date check",
+        "camera badi battery tirpan"
+      ],
+      "entities": [
+        "kyunki reports me 23 24",
+        "reports me 23 24 December",
+        "90W charging",
+        "mAh battery",
+        "hertz AMOLED display"
+      ],
+      "key_points": [
+        "India me launch ho gaya hai, keemat tirpan hazaar ke aas paas se shuru hai",
+        "Teen pachaas megapixel ZEISS camera hain, selfie bhi pachaas megapixel ki hai",
+        "Saat hazaar mAh battery, nabbe watt fast charging aur ek sau bees hertz AMOLED display hai",
+        "Paani dhool wali suraksha rating mili hai",
+        "Pre booking shuru hai, sale date store page par check karo"
+      ],
+      "content_terms": [
+        "vivo",
+        "fe",
+        "v80",
+        "battery",
+        "launch",
+        "camera",
+        "shuru",
+        "zeis",
+        "sale",
+        "date",
+        "check",
+        "megapixel",
+        "sach",
+        "tirpan",
+        "charging",
+        "store",
+        "page",
+        "badi",
+        "pacha",
+        "52999",
+        "50mp",
+        "7000mah",
+        "90w",
+        "pre-booking",
+        "open",
+        "kyunki",
+        "report",
+        "23",
+        "24",
+        "december",
+        "dono",
+        "aaye",
+        "assi",
+        "gaya",
+        "keemat",
+        "aas",
+        "paas",
+        "selfie",
+        "mah",
+        "watt",
+        "fast",
+        "hertz",
+        "amoled",
+        "display",
+        "paani",
+        "dhool",
+        "suraksha",
+        "rating",
+        "mili",
+        "pre",
+        "booking"
+      ],
+      "sources": [
+        "News18",
+        "Business Today"
+      ]
+    },
+    "main_keyword": "Vivo V80 FE India Launch",
+    "related_keywords": [
+      "90W charging",
+      "mAh battery",
+      "hertz AMOLED display",
+      "Battery Sale Date Check",
+      "Camera Badi Battery Tirpan",
+      "Shuru Pachas Megapixel Zeiss",
+      "sale date store page",
+      "Vivo V assi FE",
+      "battery sach",
+      "megapixel ZEISS camera",
+      "December dono aaye",
+      "Pre booking shuru"
+    ],
+    "search_terms": [
+      "vivo v80 fe india launch",
+      "vivo v80 fe india launch price in india",
+      "kyunki reports me 23 24 price",
+      "reports me 23 24 december price",
+      "90w charging price",
+      "mah battery price",
+      "hertz amoled display price",
+      "90w charging",
+      "mah battery",
+      "hertz amoled display",
+      "battery sale date check",
+      "camera badi battery tirpan"
+    ],
+    "youtube": {
+      "title": "Vivo V80 FE India Launch | kyunki reports me 23 24, reports me 23 24 December, 90W charging",
+      "description": "Vivo V80 FE India Launch: Vivo V80 FE India me Rs 52,999 se shuru, teen 50MP ZEISS camera, 7,000mAh battery, 90W charging, pre-booking open, sale date store page par check karein kyunki reports me 23/24 December dono aaye.\nIs video me 90W charging, mAh battery, hertz AMOLED display, Battery Sale Date Check, Camera Badi Battery Tirpan par detail hai.\nTopics: vivo v80 fe india launch, vivo v80 fe india launch price in india, kyunki reports me 23 24 price, reports me 23 24 december price, 90w charging price, mah battery price.\nSources: News18, Business Today.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#VivoV80FeIndiaLaunch #KyunkiReports2324 #90wCharging #HertzAMOLEDDisplay",
+      "tags": [
+        "vivo v80 fe india launch",
+        "90w charging",
+        "mah battery",
+        "hertz amoled display",
+        "battery sale date check",
+        "camera badi battery tirpan",
+        "shuru pachas megapixel zeiss",
+        "sale date store page",
+        "vivo v assi fe",
+        "battery sach",
+        "megapixel zeiss camera",
+        "december dono aaye",
+        "pre booking shuru",
+        "vivo v80 fe india launch price in india",
+        "kyunki reports me 23 24 price"
+      ],
+      "hashtags": [
+        "#VivoV80FeIndiaLaunch",
+        "#KyunkiReports2324",
+        "#90wCharging",
+        "#HertzAMOLEDDisplay"
+      ]
+    },
+    "instagram": {
+      "caption": "Vivo V80 FE India Launch\n\nVivo V80 FE aapke liye, teen camera saat hazaar battery sach?\n\n• India me launch ho gaya hai, keemat tirpan hazaar ke aas paas se shuru hai\n\n• Teen pachaas megapixel ZEISS camera hain, selfie bhi pachaas megapixel ki hai\n\n• Saat hazaar mAh battery, nabbe watt fast charging aur ek sau bees hertz AMOLED display hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#VivoV80FeIndiaLaunch #KyunkiReports2324 #Reports2324December #90wCharging #MAhBattery #HertzAMOLEDDisplay #BatterySaleDateCheck #CameraBadiBatteryTirpan #ShuruPachasMegapixelZeiss #SaleDateStorePage",
+      "hashtags": [
+        "#VivoV80FeIndiaLaunch",
+        "#KyunkiReports2324",
+        "#Reports2324December",
+        "#90wCharging",
+        "#MAhBattery",
+        "#HertzAMOLEDDisplay",
+        "#BatterySaleDateCheck",
+        "#CameraBadiBatteryTirpan",
+        "#ShuruPachasMegapixelZeiss",
+        "#SaleDateStorePage"
+      ]
+    },
+    "facebook": {
+      "description": "Vivo V80 FE India Launch — Vivo V80 FE India me Rs 52,999 se shuru, teen 50MP ZEISS camera, 7,000mAh battery, 90W charging, pre-booking open, sale date store page par check karein kyunki reports me 23/24 December dono aaye.\n\nTeen pachaas megapixel ZEISS camera hain, selfie bhi pachaas megapixel ki hai Saat hazaar mAh battery, nabbe watt fast charging aur ek sau bees hertz AMOLED display hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#VivoV80FeIndiaLaunch #Reports2324December #MAhBattery #KyunkiReports2324 #90wCharging",
+      "hashtags": [
+        "#VivoV80FeIndiaLaunch",
+        "#Reports2324December",
+        "#MAhBattery",
+        "#KyunkiReports2324",
+        "#90wCharging"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-19T14:28:40.806555+00:00"
+  },
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Alra0jlrdeQa6V7-mMxhsPX\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "X6iCeSn1kDw",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/X6iCeSn1kDw"
+    }
+  }
 }
