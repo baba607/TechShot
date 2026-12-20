@@ -15,9 +15,9 @@
       "date": "2026-12-17"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-20T00:30:57.285918+00:00",
-  "updated_at": "2026-12-20T01:37:30.752492+00:00",
+  "updated_at": "2026-12-20T17:53:14.905550+00:00",
   "history": [
     {
       "at": "2026-12-20T00:30:57.285931+00:00",
@@ -54,7 +54,209 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #137 success + audio check pass 2026-12-20 (35.2s, mean -17.7dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-20T17:53:14.905545+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Afazadp1JD1DjYxHmcokhvo\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "kHZxojP1dB4",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/kHZxojP1dB4"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Apple Repair Asli Part India",
+      "related_keywords": [
+        "Self Service Repair",
+        "Genuine Parts Distributor",
+        "Apple Repair India Display",
+        "Repair India Display Battery",
+        "India Display Battery Camera",
+        "Asli Part Ghar",
+        "Display Battery Camera Saasta",
+        "Battery Camera Saasta Bilkul",
+        "Apple ne India",
+        "lekin sasta bilkul",
+        "Parts Distributor program Servify",
+        "fitted repair jitni hi"
+      ],
+      "search_terms": [
+        "apple repair asli part india",
+        "apple repair asli part india price",
+        "self service repair price",
+        "genuine parts distributor price",
+        "self service repair",
+        "genuine parts distributor",
+        "apple repair india display",
+        "repair india display battery",
+        "india display battery camera",
+        "asli part ghar",
+        "display battery camera saasta",
+        "battery camera saasta bilkul"
+      ],
+      "entities": [
+        "Self Service Repair",
+        "Genuine Parts Distributor"
+      ],
+      "key_points": [
+        "Apple ne India me Self Service Repair shuru kiya hai",
+        "Tajurba rakhne wale log Servify se asli display, battery aur camera part manga sakte hain",
+        "Repair dukaanon ko bhi genuine part milne ka raasta khula hai",
+        "Lekin iPhone satrah ki battery gyarah hazaar aur display saintees hazaar ka hai, Apple se lagwane jitna hi",
+        "Bina tajurbe phone mat kholo"
+      ],
+      "content_terms": [
+        "repair",
+        "asli",
+        "apple",
+        "ghar",
+        "lekin",
+        "display",
+        "battery",
+        "bilkul",
+        "camera",
+        "iphone",
+        "genuine",
+        "baithe",
+        "sasta",
+        "bina",
+        "tajurbe",
+        "kholo",
+        "ne",
+        "self",
+        "service",
+        "servify",
+        "shuru",
+        "hi",
+        "saasta",
+        "distributor",
+        "program",
+        "through",
+        "kiye",
+        "experienced",
+        "user",
+        "independent",
+        "shop",
+        "milenge",
+        "keemat",
+        "fitted",
+        "jitni",
+        "kiya",
+        "tajurba",
+        "rakhne",
+        "log",
+        "manga",
+        "sakte",
+        "dukaanon",
+        "milne",
+        "raasta",
+        "khula",
+        "gyarah",
+        "saintee",
+        "lagwane",
+        "jitna",
+        "phone"
+      ],
+      "sources": [
+        "The Hindu",
+        "Moneycontrol"
+      ]
+    },
+    "main_keyword": "Apple Repair Asli Part India",
+    "related_keywords": [
+      "Self Service Repair",
+      "Genuine Parts Distributor",
+      "Apple Repair India Display",
+      "Repair India Display Battery",
+      "India Display Battery Camera",
+      "Asli Part Ghar",
+      "Display Battery Camera Saasta",
+      "Battery Camera Saasta Bilkul",
+      "Apple ne India",
+      "lekin sasta bilkul",
+      "Parts Distributor program Servify",
+      "fitted repair jitni hi"
+    ],
+    "search_terms": [
+      "apple repair asli part india",
+      "apple repair asli part india price",
+      "self service repair price",
+      "genuine parts distributor price",
+      "self service repair",
+      "genuine parts distributor",
+      "apple repair india display",
+      "repair india display battery",
+      "india display battery camera",
+      "asli part ghar",
+      "display battery camera saasta",
+      "battery camera saasta bilkul"
+    ],
+    "youtube": {
+      "title": "Apple Repair Asli Part India | Self Service Repair, Genuine Parts Distributor, Apple Repair India",
+      "description": "Apple Repair Asli Part India: Apple ne India me Self Service Repair aur Genuine Parts Distributor program Servify ke through shuru kiye; experienced users aur independent shops ko genuine display, battery, camera parts milenge, lekin part ki keemat fitted repair jitni hi hai.\nIs video me Self Service Repair, Genuine Parts Distributor, Apple Repair India Display, Repair India Display Battery, India Display Battery Camera par detail hai.\nTopics: apple repair asli part india, apple repair asli part india price, self service repair price, genuine parts distributor price, self service repair, genuine parts distributor.\nSources: The Hindu, Moneycontrol.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#AppleRepairAsliPartIndia #SelfServiceRepair #AppleRepairIndiaDisplay #IndiaDisplayBatteryCamera",
+      "tags": [
+        "apple repair asli part india",
+        "self service repair",
+        "genuine parts distributor",
+        "apple repair india display",
+        "repair india display battery",
+        "india display battery camera",
+        "asli part ghar",
+        "display battery camera saasta",
+        "battery camera saasta bilkul",
+        "apple ne india",
+        "lekin sasta bilkul",
+        "parts distributor program servify",
+        "fitted repair jitni hi",
+        "apple repair asli part india price",
+        "self service repair price"
+      ],
+      "hashtags": [
+        "#AppleRepairAsliPartIndia",
+        "#SelfServiceRepair",
+        "#AppleRepairIndiaDisplay",
+        "#IndiaDisplayBatteryCamera"
+      ]
+    },
+    "instagram": {
+      "caption": "Apple Repair Asli Part India\n\niPhone ka asli part ab ghar baithe milega, lekin sasta bilkul nahi hoga?\n\n• Apple ne India me Self Service Repair shuru kiya hai\n\n• Tajurba rakhne wale log Servify se asli display, battery aur camera part manga sakte hain\n\n• Repair dukaanon ko bhi genuine part milne ka raasta khula hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#AppleRepairAsliPartIndia #SelfServiceRepair #GenuinePartsDistributor #AppleRepairIndiaDisplay #RepairIndiaDisplayBattery #IndiaDisplayBatteryCamera #AsliPartGhar #DisplayBatteryCameraSaasta #BatteryCameraSaastaBilkul #AppleNeIndia",
+      "hashtags": [
+        "#AppleRepairAsliPartIndia",
+        "#SelfServiceRepair",
+        "#GenuinePartsDistributor",
+        "#AppleRepairIndiaDisplay",
+        "#RepairIndiaDisplayBattery",
+        "#IndiaDisplayBatteryCamera",
+        "#AsliPartGhar",
+        "#DisplayBatteryCameraSaasta",
+        "#BatteryCameraSaastaBilkul",
+        "#AppleNeIndia"
+      ]
+    },
+    "facebook": {
+      "description": "Apple Repair Asli Part India — Apple ne India me Self Service Repair aur Genuine Parts Distributor program Servify ke through shuru kiye; experienced users aur independent shops ko genuine display, battery, camera parts milenge, lekin part ki keemat fitted repair jitni hi hai.\n\nTajurba rakhne wale log Servify se asli display, battery aur camera part manga sakte hain Repair dukaanon ko bhi genuine part milne ka raasta khula hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#AppleRepairAsliPartIndia #GenuinePartsDistributor #RepairIndiaDisplayBattery #SelfServiceRepair #AppleRepairIndiaDisplay",
+      "hashtags": [
+        "#AppleRepairAsliPartIndia",
+        "#GenuinePartsDistributor",
+        "#RepairIndiaDisplayBattery",
+        "#SelfServiceRepair",
+        "#AppleRepairIndiaDisplay"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-20T17:53:12.631973+00:00"
+  }
 }
