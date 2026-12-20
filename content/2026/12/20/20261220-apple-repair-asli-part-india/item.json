@@ -1,0 +1,42 @@
+{
+  "id": "20261220-apple-repair-asli-part-india",
+  "title": "Apple Repair Asli Part India",
+  "summary": "Apple ne India me Self Service Repair aur Genuine Parts Distributor program Servify ke through shuru kiye; experienced users aur independent shops ko genuine display, battery, camera parts milenge, lekin part ki keemat fitted repair jitni hi hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "The Hindu — Apple launches new repair programs in India",
+      "url": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Moneycontrol — Apple brings self-service repairs to India through Servify",
+      "url": "https://www.moneycontrol.com/news/business/apple-brings-self-service-iphone-ipad-mac-repairs-to-india-through-servify-14106025.html",
+      "date": "2026-12-17"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-20T00:30:57.285918+00:00",
+  "updated_at": "2026-12-20T00:30:57.291171+00:00",
+  "history": [
+    {
+      "at": "2026-12-20T00:30:57.285931+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (20 Dec morning prep; scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-20T00:30:57.286915+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (20 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-20T00:30:57.291159+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
