@@ -1,0 +1,31 @@
+{
+  "id": "20261220-google-launches-gemini-helium-to-replace-hydrogen",
+  "title": "Google launches Gemini Helium to replace Hydrogen for high-volume tasks - India News Network",
+  "summary": "Google launches Gemini Helium to replace Hydrogen for high-volume tasks&nbsp;&nbsp;India News Network",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3Zua29Oczd4eDBVNjBzVU5vWHB5M29ja1pfQjVrVlBlYXp1M21HbmlNa0x4RGZvNjZ0NzJEeVZ1RGlzRGdlZjRYSTg2M0I3OXQ3VnVpRENmQjF4a3RxazFLN1YtNk9HbTMzY2lMVGNFd3M4aUJiX3Q3ZzBvMHVuSHBXNjU3VERSc0NWMXFyZm84NjBfVlk4eXBSX1R2Q0JjMGs3UHpFWEVuNFpoZ3c?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-19T08:26:13+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-20T01:12:49.098623+00:00",
+  "updated_at": "2026-12-20T01:12:49.098904+00:00",
+  "history": [
+    {
+      "at": "2026-12-20T01:12:49.098627+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

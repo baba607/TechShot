@@ -1,0 +1,31 @@
+{
+  "id": "20261220-gemini-helium-gives-google-s-ai-assistant-a-speed",
+  "title": "Gemini Helium Gives Google’s AI Assistant a Speed Boost, Including for Free Users - AndroidGuys",
+  "summary": "Gemini Helium Gives Google’s AI Assistant a Speed Boost, Including for Free Users&nbsp;&nbsp;AndroidGuys",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQW5KYS1FYm9CYm4zWkhIMDFpVml4VFRieWZOaFN0bm9jM1RKTTVkamJnRDBmR3hlMURmTm53U2F5N2Q2UU9FMzhHZjRVTG5PM3JmMkNoM1VMMjhwYmp5WU5yNEZKVjFtQ1lIb2lzZnVhdk5oOWNBd3FSLUNvUmdSQkZGMXI4d2JDWHhqcnNQWEtNdlphQlgzUmlkclJuSUdiVFFOaWxEVG9RaE1hU1E?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-19T15:01:40+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-20T01:12:49.162667+00:00",
+  "updated_at": "2026-12-20T01:12:49.162949+00:00",
+  "history": [
+    {
+      "at": "2026-12-20T01:12:49.162670+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

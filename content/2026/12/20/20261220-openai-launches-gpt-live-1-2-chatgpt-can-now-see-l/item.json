@@ -1,0 +1,31 @@
+{
+  "id": "20261220-openai-launches-gpt-live-1-2-chatgpt-can-now-see-l",
+  "title": "OpenAI launches GPT-Live-1.2: ChatGPT can now see, listen and speak at the same time, gets 15 new voices - The Times of India",
+  "summary": "OpenAI launches GPT-Live-1.2: ChatGPT can now see, listen and speak at the same time, gets 15 new voices&nbsp;&nbsp;The Times of IndiaOpenAI adds live video chat to ChatGPT&nbsp;&nbsp;TechCrunchOpenAI’s GPT-Live-1.2 Lets ChatGPT See, Listen, and Talk in Real-Time&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUWlRMTg4aWJPaDRIZENva3czTHJUb0VRMVVKN2tmSHdIM1RVLW5xX0hKQ0ZnLWtNMF9WTmRrWEQxM2U2eHBuclNwc0h5QlVQQndrRlZ4TUlrRFdPS2xDWHBPOHZaajVGdlAwODNsekFCOVRpdHlFWTB3c25WS2ZpNXhwUVE5MV9wVGNjdWZOelFtUHBFeGFmcFY3M0p3cXZyMDhiTF9Od1IzRHFSYTU0QmNTQkVjcmtRMTkyUGJiSjZSY2k4NmxRU2R2VDBrTjd0RGxlZHFGU19MNUZ6MVZSWkJtRXdTQ0x5NnlFY1pMaTV0V3RSdlhNWVIzNzVUMzFJMURTM1JrbjRPREU5d09ZLVpB0gGXAkFVX3lxTFBRZDREMUplaGM1MU9kV1pSekMwa1BxNXB5M3FKa05SV01nQTktQml0djR1YkVDOExWc2tOVlg4YmNidnlwV0pBVEFhU3plX2lpN2puMldwN1VFbThXQ3BLX0lLaVBPeEgyWFFMVGxoWXVjQTFhVGloM201b0piWU1FVU9oWV9KSmlEXzVqYTJyMmxXUmZ0NGtTd0c1VHMySGh4T3F6ZTRlQkVlVG9SYTNzV2pWdFl1VVN2U3FLMFR1NVZSeVB1dzZHejZSVW1vSzRjRUpnWEh3S3Exbjl0QWVIRFY2QWlzQW1HN3lVMWJ1dHdjZzFMaFIwSDd3RW9VOXFfU2FsVDF6aG9jSkpJQjJEd2NfN3BvTQ?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-19T11:37:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-20T01:12:49.173723+00:00",
+  "updated_at": "2026-12-20T01:12:49.173999+00:00",
+  "history": [
+    {
+      "at": "2026-12-20T01:12:49.173726+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
