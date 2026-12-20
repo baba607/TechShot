@@ -15,9 +15,9 @@
       "date": "2026-12-18"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-20T00:30:57.280519+00:00",
-  "updated_at": "2026-12-20T01:37:30.745927+00:00",
+  "updated_at": "2026-12-20T09:39:32.033491+00:00",
   "history": [
     {
       "at": "2026-12-20T00:30:57.280536+00:00",
@@ -54,7 +54,213 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #135 success + audio check pass 2026-12-20 (36.1s, mean -15.5dB, no silence >0.8s, transcript order hook-items-tip-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-20T09:39:32.033477+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Axi9avJk4_CtEtIbQhejonG\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "1JTniWno2cY",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/1JTniWno2cY"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Truecaller AI Call India",
+      "related_keywords": [
+        "AI Call Uthayega Truecaller",
+        "Uthayega Truecaller Hirega AI",
+        "Truecaller Hirega AI Delivery",
+        "Call Uthayega Truecaller Hirega",
+        "AI Delivery Appointment Line",
+        "Hirega AI Delivery Appointment",
+        "Summary Milegi Deal Abhi",
+        "Delivery Appointment Line Baat",
+        "Truecaller ne hiRobin banane",
+        "Milegi Deal Abhi Baaki",
+        "deal early 2027",
+        "aapko phone chhoona"
+      ],
+      "search_terms": [
+        "truecaller ai call india",
+        "ai call uthayega truecaller",
+        "uthayega truecaller hirega ai",
+        "truecaller hirega ai delivery",
+        "call uthayega truecaller hirega",
+        "ai delivery appointment line",
+        "hirega ai delivery appointment",
+        "summary milegi deal abhi",
+        "delivery appointment line baat"
+      ],
+      "entities": [
+        "AI Call Uthayega Truecaller Hirega",
+        "Call Uthayega Truecaller Hirega AI",
+        "Uthayega Truecaller Hirega AI Delivery",
+        "Truecaller Hirega AI Delivery Appointment",
+        "AI Delivery Appointment Line Baat",
+        "Hirega AI Delivery Appointment Line",
+        "deal early 2027 me close",
+        "early 2027 me close hone"
+      ],
+      "key_points": [
+        "Truecaller ne Bharat ki hiRobin company TaskGenie kharidne ka samjhauta kiya hai",
+        "hiRobin aane aur jaane wali calls khud sambhalta hai",
+        "Delivery ki baat, appointment booking aur customer care ki line bhi ye nipta sakta hai",
+        "Baat khatm hone par aapko summary mil jati hai",
+        "Deal do hazaar sattais ki shuruaat me poori hone ki ummeed hai, keemat nahi batayi gayi"
+      ],
+      "content_terms": [
+        "ai",
+        "call",
+        "truecaller",
+        "uthayega",
+        "hirobin",
+        "summary",
+        "deal",
+        "aapko",
+        "baat",
+        "phone",
+        "chhoona",
+        "padega",
+        "hone",
+        "delivery",
+        "appointment",
+        "line",
+        "ne",
+        "company",
+        "taskgenie",
+        "kharidne",
+        "samjhauta",
+        "kiya",
+        "khud",
+        "ummeed",
+        "keemat",
+        "batayi",
+        "gayi",
+        "hirega",
+        "milegi",
+        "abhi",
+        "baaki",
+        "banane",
+        "bharatiya",
+        "aane-jaane",
+        "sambhal",
+        "deta",
+        "early",
+        "2027",
+        "close",
+        "bharat",
+        "aane",
+        "jaane",
+        "sambhalta",
+        "booking",
+        "customer",
+        "care",
+        "nipta",
+        "sakta",
+        "khatm",
+        "mil",
+        "jati",
+        "sattai",
+        "shuruaat",
+        "poori"
+      ],
+      "sources": [
+        "The Hindu BusinessLine",
+        "Inc42"
+      ]
+    },
+    "main_keyword": "Truecaller AI Call India",
+    "related_keywords": [
+      "AI Call Uthayega Truecaller",
+      "Uthayega Truecaller Hirega AI",
+      "Truecaller Hirega AI Delivery",
+      "Call Uthayega Truecaller Hirega",
+      "AI Delivery Appointment Line",
+      "Hirega AI Delivery Appointment",
+      "Summary Milegi Deal Abhi",
+      "Delivery Appointment Line Baat",
+      "Truecaller ne hiRobin banane",
+      "Milegi Deal Abhi Baaki",
+      "deal early 2027",
+      "aapko phone chhoona"
+    ],
+    "search_terms": [
+      "truecaller ai call india",
+      "ai call uthayega truecaller",
+      "uthayega truecaller hirega ai",
+      "truecaller hirega ai delivery",
+      "call uthayega truecaller hirega",
+      "ai delivery appointment line",
+      "hirega ai delivery appointment",
+      "summary milegi deal abhi",
+      "delivery appointment line baat"
+    ],
+    "youtube": {
+      "title": "Truecaller AI Call India | AI Call Uthayega Truecaller Hirega, Call Uthayega Truecaller Hirega AI",
+      "description": "Truecaller AI Call India: Truecaller ne hiRobin banane wali Bharatiya company TaskGenie kharidne ka samjhauta kiya hai; hiRobin aane-jaane wali calls khud sambhal kar summary deta hai, deal early 2027 me close hone ki ummeed hai, keemat nahi batayi gayi.\nIs video me AI Call Uthayega Truecaller, Uthayega Truecaller Hirega AI, Truecaller Hirega AI Delivery, Call Uthayega Truecaller Hirega, AI Delivery Appointment Line par detail hai.\nTopics: truecaller ai call india, ai call uthayega truecaller, uthayega truecaller hirega ai, truecaller hirega ai delivery, call uthayega truecaller hirega, ai delivery appointment line.\nSources: The Hindu BusinessLine, Inc42.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#TruecallerAICallIndia #AICallUthayegaTruecallerHirega #TruecallerHiregaAIDeliveryAppointment #HiregaAIDeliveryAppointmentLine",
+      "tags": [
+        "truecaller ai call india",
+        "ai call uthayega truecaller",
+        "uthayega truecaller hirega ai",
+        "truecaller hirega ai delivery",
+        "call uthayega truecaller hirega",
+        "ai delivery appointment line",
+        "hirega ai delivery appointment",
+        "summary milegi deal abhi",
+        "delivery appointment line baat",
+        "truecaller ne hirobin banane",
+        "milegi deal abhi baaki",
+        "deal early 2027",
+        "aapko phone chhoona",
+        "ai call uthayega truecaller hirega",
+        "call uthayega truecaller hirega ai"
+      ],
+      "hashtags": [
+        "#TruecallerAICallIndia",
+        "#AICallUthayegaTruecallerHirega",
+        "#TruecallerHiregaAIDeliveryAppointment",
+        "#HiregaAIDeliveryAppointmentLine"
+      ]
+    },
+    "instagram": {
+      "caption": "Truecaller AI Call India\n\nAapki call ab AI uthayega, aapko phone chhoona bhi nahi padega?\n\n• Truecaller ne Bharat ki hiRobin company TaskGenie kharidne ka samjhauta kiya hai\n\n• hiRobin aane aur jaane wali calls khud sambhalta hai\n\n• Delivery ki baat, appointment booking aur customer care ki line bhi ye nipta sakta hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#TruecallerAICallIndia #AICallUthayegaTruecallerHirega #UthayegaTruecallerHiregaAIDelivery #TruecallerHiregaAIDeliveryAppointment #AIDeliveryAppointmentLineBaat #HiregaAIDeliveryAppointmentLine #DealEarly2027Close #Early2027CloseHone #SummaryMilegiDealAbhi #TruecallerNeHiRobinBanane",
+      "hashtags": [
+        "#TruecallerAICallIndia",
+        "#AICallUthayegaTruecallerHirega",
+        "#UthayegaTruecallerHiregaAIDelivery",
+        "#TruecallerHiregaAIDeliveryAppointment",
+        "#AIDeliveryAppointmentLineBaat",
+        "#HiregaAIDeliveryAppointmentLine",
+        "#DealEarly2027Close",
+        "#Early2027CloseHone",
+        "#SummaryMilegiDealAbhi",
+        "#TruecallerNeHiRobinBanane"
+      ]
+    },
+    "facebook": {
+      "description": "Truecaller AI Call India — Truecaller ne hiRobin banane wali Bharatiya company TaskGenie kharidne ka samjhauta kiya hai; hiRobin aane-jaane wali calls khud sambhal kar summary deta hai, deal early 2027 me close hone ki ummeed hai, keemat nahi batayi gayi.\n\nhiRobin aane aur jaane wali calls khud sambhalta hai Delivery ki baat, appointment booking aur customer care ki line bhi ye nipta sakta hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#TruecallerAICallIndia #UthayegaTruecallerHiregaAIDelivery #AIDeliveryAppointmentLineBaat #AICallUthayegaTruecallerHirega #TruecallerHiregaAIDeliveryAppointment",
+      "hashtags": [
+        "#TruecallerAICallIndia",
+        "#UthayegaTruecallerHiregaAIDelivery",
+        "#AIDeliveryAppointmentLineBaat",
+        "#AICallUthayegaTruecallerHirega",
+        "#TruecallerHiregaAIDeliveryAppointment"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-20T09:39:30.082310+00:00"
+  }
 }
