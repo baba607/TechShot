@@ -1,0 +1,42 @@
+{
+  "id": "20261221-myupi-google-pay-india",
+  "title": "MyUPI Google Pay India",
+  "summary": "NPCI ka AI help platform MyUPI PhonePe, Paytm, BHIM jaise supported UPI apps ke andar mil raha hai; UPI payment aur AutoPay ek jagah dikhta hai, Safety Switch supported app se milta hai, lekin Google Pay abhi list me nahi hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "MediaNama — NPCI integrates MyUPI with 12 apps; Google Pay absent",
+      "url": "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps/",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Elets BFSI — NPCI Brings MyUPI to 12 UPI Apps, Google Pay Not Among Them",
+      "url": "https://app.eletsonline.com/article/npci-myupi-apps-google-pay?portal=bfsi",
+      "date": "2026-12-16"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-21T00:34:45.339008+00:00",
+  "updated_at": "2026-12-21T00:34:45.341045+00:00",
+  "history": [
+    {
+      "at": "2026-12-21T00:34:45.339024+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (21 Dec morning prep; replacement slot, variety pick)."
+    },
+    {
+      "at": "2026-12-21T00:34:45.340666+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (21 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-21T00:34:45.341039+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
