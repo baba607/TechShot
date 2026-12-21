@@ -1,0 +1,31 @@
+{
+  "id": "20261221-video-chatgpt-skydive-explained-openai-s-ai-can-no",
+  "title": "Video | ChatGPT Skydive Explained: OpenAI's AI Can Now Control Your Computer - NDTV",
+  "summary": "Video | ChatGPT Skydive Explained: OpenAI's AI Can Now Control Your Computer&nbsp;&nbsp;NDTVWhat is OpenAI's Skydive, and how does it let ChatGPT run your computer?&nbsp;&nbsp;ReutersI Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up&nbsp;&nbsp;WIRED",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUF2dGVBSG9RUXJTVUZxT2hUVjFQZk00eW9OX0N2YkxRSkk5UkoxNVk2ZFA4Y0RJMXVuVTR1Sno0dzdENEl6cGNCTEZQY2doVExpMFZmd09SSFluOWt4MjJZY2FGa3Fmb0xDRDAydEY3M1NJdHYxZTNNN19yNUpmeDAxY3hSQ2pVMDNOQUZob3VZQkI3Z1NzOXJPNHhrYjlHT3BzdQ?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-20T16:54:37+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-21T01:23:52.075531+00:00",
+  "updated_at": "2026-12-21T01:23:52.075916+00:00",
+  "history": [
+    {
+      "at": "2026-12-21T01:23:52.075536+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

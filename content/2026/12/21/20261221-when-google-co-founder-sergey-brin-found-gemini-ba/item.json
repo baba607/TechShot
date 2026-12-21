@@ -1,0 +1,31 @@
+{
+  "id": "20261221-when-google-co-founder-sergey-brin-found-gemini-ba",
+  "title": "When Google co-founder Sergey Brin found Gemini banned for internal coding, he had a ‘big fight’ and turned to CEO Sundar Pichai and told him: ‘You need to …’ - The Times of India",
+  "summary": "When Google co-founder Sergey Brin found Gemini banned for internal coding, he had a ‘big fight’ and turned to CEO Sundar Pichai and told him: ‘You need to …’&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQNXJXbVVTTXJ0LUxvaFBKSVVZWTZLcFNfLUlSc2JfSHFCZFJKaFkzMHlhX3pkX0NFQ19RYzY0MVdxbmJOOF8yU01VdFpTNWpnOGhUd0E0M2gxdUZTSmxvdnJza2NzMEdnSlVlb0VDdl9OS1RPY2FpdmM5Y2FjVVlfQXFPZklzekRiR2lqZmFOSnlzUEhZWVAyQlk5WGpCcWY1cDNEUnp6bndiOEt5RGQyQ2d3RWdiQ0lqbU9EU3J5aDlJbDBOLXRSMUxKS0UzR05NbjlveTdhREN4aTZmVUlBYy1uRmRzbmRHcDlFQUNRZnY5RFZadzlQNmp4b1BvMXNHNGRaTUpKTHZTb0NMckh2RFR3ZGFTbXFuSlJXYUlNanJZamFJYVRxR0ZUQ1B6WkJibGx0Wjk2bVFMTll2b0NmVXpTYy01ZWo4Ymk4QlZFUEYxSDRy?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-20T08:07:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-21T01:23:51.975759+00:00",
+  "updated_at": "2026-12-21T01:23:51.976121+00:00",
+  "history": [
+    {
+      "at": "2026-12-21T01:23:51.975763+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

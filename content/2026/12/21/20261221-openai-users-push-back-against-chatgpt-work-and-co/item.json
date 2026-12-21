@@ -1,0 +1,31 @@
+{
+  "id": "20261221-openai-users-push-back-against-chatgpt-work-and-co",
+  "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger - Analytics India Magazine",
+  "summary": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGZwZjZVYVZ3MHRta3Jaa0Zacy1pRkU2SmFyS04tM2ZoWGtSSG4tUk9MTTZsQ01HWldHdVFkNkdRbDVSSFBmZjFiV1hQb09wN2luQ0pGZldBQV9jNm1JX1BLRVNEaXBGQ2JTQVNzMnl1UUtsOHBIdlI4aVNJNUVCbmg1dXVZX2NGMDlDVmtkeU1zMVF6bTJnUFdBRnlaRHl6cmV4R21FMWJidEVIRDlz?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-18T05:51:05+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-21T01:23:52.090387+00:00",
+  "updated_at": "2026-12-21T01:23:52.090729+00:00",
+  "history": [
+    {
+      "at": "2026-12-21T01:23:52.090391+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
