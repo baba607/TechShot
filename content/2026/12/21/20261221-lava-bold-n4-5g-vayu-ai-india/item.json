@@ -1,0 +1,42 @@
+{
+  "id": "20261221-lava-bold-n4-5g-vayu-ai-india",
+  "title": "Lava Bold N4 5G Vayu AI India",
+  "summary": "Lava Bold N4 5G India me Amazon par bik raha hai, keemat Rs 13,999 (launch offer Rs 12,499 tha); Vayu AI 12 se zyada Indian aur 60 se zyada global bhasha support ka daava karta hai, 6000mAh battery, 120Hz display, Android 16, lekin sirf 4GB RAM aur 64GB storage hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Moneycontrol — Lava Bold N4 5G with 6000mAh battery, 120Hz display goes on sale in India",
+      "url": "https://www.moneycontrol.com/technology/lava-bold-n4-5g-with-6000mah-battery-120hz-display-goes-on-sale-in-india-at-rs-12-499-article-14106950.html",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Gadgets 360 — Lava Bold N4 5G With Vayu AI Launched in India: Price, Features",
+      "url": "https://www.gadgets360.com/mobiles/news/lava-bold-n4-5g-n4-pro-price-india-launch-availability-specifications-features-12438793/amp",
+      "date": "2026-12-09"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-21T00:31:17.599490+00:00",
+  "updated_at": "2026-12-21T00:31:17.601620+00:00",
+  "history": [
+    {
+      "at": "2026-12-21T00:31:17.599504+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (21 Dec morning prep; scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-21T00:31:17.601014+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (21 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-21T00:31:17.601610+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
