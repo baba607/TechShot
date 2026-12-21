@@ -15,9 +15,9 @@
       "date": "2026-12-09"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-21T00:31:17.599490+00:00",
-  "updated_at": "2026-12-21T01:06:20.017709+00:00",
+  "updated_at": "2026-12-21T11:00:49.353238+00:00",
   "history": [
     {
       "at": "2026-12-21T00:31:17.599504+00:00",
@@ -54,7 +54,210 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #138 success + audio check pass 2026-12-21 (33.1s, mean -16.4dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-21T11:00:49.353233+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AAa0Ng75NRmTpE8c5bkNytY\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "17caDQXIOKc",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/17caDQXIOKc"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Lava Bold N4 5G Vayu AI India",
+      "related_keywords": [
+        "Vayu AI 12",
+        "Android 16",
+        "Iska Vayu AI",
+        "Lekin RAM",
+        "Sasta Phone AI",
+        "Battery Tez Display RAM",
+        "Daava Badi Battery Tez",
+        "Badi Battery Tez Display",
+        "Lava Bold En Four",
+        "120Hz display",
+        "global bhasha support",
+        "Bold En Four Five"
+      ],
+      "search_terms": [
+        "lava bold n4 5g vayu ai india",
+        "lava bold n4 5g vayu ai india price",
+        "vayu ai 12 price",
+        "android 16 price",
+        "lava bold en four five price",
+        "iska vayu ai price",
+        "lekin ram price",
+        "bold n4 5g saath bhasha price",
+        "vayu ai 12",
+        "android 16",
+        "iska vayu ai",
+        "lekin ram"
+      ],
+      "entities": [
+        "Vayu AI 12",
+        "Android 16",
+        "Lava Bold En Four Five",
+        "Iska Vayu AI",
+        "Lekin RAM",
+        "Bold N4 5G Saath Bhasha",
+        "Phone AI Wala Lava Bold"
+      ],
+      "key_points": [
+        "Lava Bold En Four Five G India me bik raha hai",
+        "Keemat terah hazaar nau sau ninyanve rupaye hai, launch offer me barah hazaar chaar sau ninyanve tha",
+        "Iska Vayu AI baarah se zyada Indian aur saath se zyada bhasha support ka daava karta hai",
+        "Chhah hazaar battery aur ek sau bees hertz display hai",
+        "Lekin RAM sirf chaar GB hai"
+      ],
+      "content_terms": [
+        "ai",
+        "lava",
+        "bold",
+        "n4",
+        "5g",
+        "vayu",
+        "bhasha",
+        "sasta",
+        "phone",
+        "daava",
+        "battery",
+        "display",
+        "ram",
+        "sach",
+        "gb",
+        "bik",
+        "raha",
+        "keemat",
+        "launch",
+        "offer",
+        "tha",
+        "support",
+        "karta",
+        "lekin",
+        "badi",
+        "tez",
+        "amazon",
+        "13999",
+        "12499",
+        "12",
+        "60",
+        "global",
+        "6000mah",
+        "120hz",
+        "android",
+        "16",
+        "4gb",
+        "64gb",
+        "storage",
+        "en",
+        "four",
+        "five",
+        "barah",
+        "iska",
+        "chhah",
+        "hertz"
+      ],
+      "sources": [
+        "Moneycontrol",
+        "Gadgets 360"
+      ]
+    },
+    "main_keyword": "Lava Bold N4 5G Vayu AI India",
+    "related_keywords": [
+      "Vayu AI 12",
+      "Android 16",
+      "Iska Vayu AI",
+      "Lekin RAM",
+      "Sasta Phone AI",
+      "Battery Tez Display RAM",
+      "Daava Badi Battery Tez",
+      "Badi Battery Tez Display",
+      "Lava Bold En Four",
+      "120Hz display",
+      "global bhasha support",
+      "Bold En Four Five"
+    ],
+    "search_terms": [
+      "lava bold n4 5g vayu ai india",
+      "lava bold n4 5g vayu ai india price",
+      "vayu ai 12 price",
+      "android 16 price",
+      "lava bold en four five price",
+      "iska vayu ai price",
+      "lekin ram price",
+      "bold n4 5g saath bhasha price",
+      "vayu ai 12",
+      "android 16",
+      "iska vayu ai",
+      "lekin ram"
+    ],
+    "youtube": {
+      "title": "Lava Bold N4 5G Vayu AI India | Vayu AI 12, Android 16, Lava Bold En Four Five",
+      "description": "Lava Bold N4 5G Vayu AI India: Lava Bold N4 5G India me Amazon par bik raha hai, keemat Rs 13,999 (launch offer Rs 12,499 tha); Vayu AI 12 se zyada Indian aur 60 se zyada global bhasha support ka daava karta hai, 6000mAh battery, 120Hz display, Android 16, lekin sirf 4GB RAM aur 64GB storage hai.\nIs video me Vayu AI 12, Android 16, Iska Vayu AI, Lekin RAM, Sasta Phone AI par detail hai.\nTopics: lava bold n4 5g vayu ai india, lava bold n4 5g vayu ai india price, vayu ai 12 price, android 16 price, lava bold en four five price, iska vayu ai price.\nSources: Moneycontrol, Gadgets 360.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#LavaBoldN45gVayuAIIndia #VayuAI12 #LavaBoldEnFourFive #LekinRAM",
+      "tags": [
+        "lava bold n4 5g vayu ai india",
+        "vayu ai 12",
+        "android 16",
+        "iska vayu ai",
+        "lekin ram",
+        "sasta phone ai",
+        "battery tez display ram",
+        "daava badi battery tez",
+        "badi battery tez display",
+        "lava bold en four",
+        "120hz display",
+        "global bhasha support",
+        "bold en four five",
+        "lava bold n4 5g vayu ai india price",
+        "vayu ai 12 price"
+      ],
+      "hashtags": [
+        "#LavaBoldN45gVayuAIIndia",
+        "#VayuAI12",
+        "#LavaBoldEnFourFive",
+        "#LekinRAM"
+      ]
+    },
+    "instagram": {
+      "caption": "Lava Bold N4 5G Vayu AI India\n\nAapke liye sasta phone, saath bhasha wala AI, sach kya hai?\n\n• Lava Bold En Four Five G India me bik raha hai\n\n• Keemat terah hazaar nau sau ninyanve rupaye hai, launch offer me barah hazaar chaar sau ninyanve tha\n\n• Iska Vayu AI baarah se zyada Indian aur saath se zyada bhasha support ka daava karta hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#LavaBoldN45gVayuAIIndia #VayuAI12 #Android16 #LavaBoldEnFourFive #IskaVayuAI #LekinRAM #BoldN45gBhasha #PhoneAILavaBold #SastaPhoneAI #BatteryTezDisplayRAM",
+      "hashtags": [
+        "#LavaBoldN45gVayuAIIndia",
+        "#VayuAI12",
+        "#Android16",
+        "#LavaBoldEnFourFive",
+        "#IskaVayuAI",
+        "#LekinRAM",
+        "#BoldN45gBhasha",
+        "#PhoneAILavaBold",
+        "#SastaPhoneAI",
+        "#BatteryTezDisplayRAM"
+      ]
+    },
+    "facebook": {
+      "description": "Lava Bold N4 5G Vayu AI India — Lava Bold N4 5G India me Amazon par bik raha hai, keemat Rs 13,999 (launch offer Rs 12,499 tha); Vayu AI 12 se zyada Indian aur 60 se zyada global bhasha support ka daava karta hai, 6000mAh battery, 120Hz display, Android 16, lekin sirf 4GB RAM aur 64GB storage hai.\n\nKeemat terah hazaar nau sau ninyanve rupaye hai, launch offer me barah hazaar chaar sau ninyanve tha Iska Vayu AI baarah se zyada Indian aur saath se zyada bhasha support ka daava karta hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#LavaBoldN45gVayuAIIndia #Android16 #IskaVayuAI #VayuAI12 #LavaBoldEnFourFive",
+      "hashtags": [
+        "#LavaBoldN45gVayuAIIndia",
+        "#Android16",
+        "#IskaVayuAI",
+        "#VayuAI12",
+        "#LavaBoldEnFourFive"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-21T11:00:46.891472+00:00"
+  }
 }
