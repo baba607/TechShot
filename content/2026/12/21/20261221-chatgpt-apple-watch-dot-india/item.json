@@ -1,0 +1,42 @@
+{
+  "id": "20261221-chatgpt-apple-watch-dot-india",
+  "title": "ChatGPT Apple Watch Dot India",
+  "summary": "OpenAI ka pehla ChatGPT Apple Watch app 17 December ko aaya, lekin ye sirf Dot agent se baat karta hai, regular ChatGPT chat nahi; Dot ke message padhna, bolkar jawab aur voice call mumkin hai, watchOS 26 aur Plus/Pro/Business paid plan ke saath active Dot chahiye.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Prompted News — ChatGPT on Apple Watch only works with Dots AI agents",
+      "url": "https://promptednews.com/en/news/chatgpt-apple-watch-app-openai-dots",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "i10X News — ChatGPT Apple Watch App: Dots Only, watchOS 26",
+      "url": "https://i10x.ai/news/chatgpt-apple-watch-app-dots-only-watchos-26-advanced-security-catch",
+      "date": "2026-12-18"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-21T00:31:17.602310+00:00",
+  "updated_at": "2026-12-21T00:31:17.604050+00:00",
+  "history": [
+    {
+      "at": "2026-12-21T00:31:17.602319+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (21 Dec morning prep; scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-21T00:31:17.603517+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (21 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-21T00:31:17.604041+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
