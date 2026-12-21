@@ -15,9 +15,9 @@
       "date": "2026-12-16"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-21T00:34:45.339008+00:00",
-  "updated_at": "2026-12-21T01:06:20.027409+00:00",
+  "updated_at": "2026-12-21T21:47:29.190288+00:00",
   "history": [
     {
       "at": "2026-12-21T00:34:45.339024+00:00",
@@ -54,7 +54,196 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #140 success + audio check pass 2026-12-21 (34.0s, mean -17.0dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-21T21:47:29.190280+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AKAbSIegqKD7-0qrqr2J27d\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "33IZh4t8AA4",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/33IZh4t8AA4"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "MyUPI Google Pay India",
+      "related_keywords": [
+        "Safety Switch",
+        "Lekin Google Pay",
+        "Roko Google Pay List",
+        "Phonepe Paytm Bhim Payment",
+        "Google Pay abhi list",
+        "AI help platform MyUPI",
+        "help platform MyUPI PhonePe",
+        "BHIM jaise supported UPI",
+        "jaise supported UPI apps",
+        "UPI app",
+        "Switch supported app",
+        "sach jaan lo"
+      ],
+      "search_terms": [
+        "myupi google pay india",
+        "safety switch",
+        "lekin google pay",
+        "roko google pay list",
+        "phonepe paytm bhim payment",
+        "google pay abhi list",
+        "ai help platform myupi",
+        "help platform myupi phonepe",
+        "bhim jaise supported upi"
+      ],
+      "entities": [
+        "Safety Switch",
+        "Lekin Google Pay",
+        "AI help platform MyUPI PhonePe",
+        "NPCI ka AI help platform"
+      ],
+      "key_points": [
+        "NPCI ka AI help platform MyUPI ab PhonePe, Paytm aur BHIM jaise UPI apps ke andar mil raha hai",
+        "Isse aap UPI payment aur AutoPay ki jaankari ek jagah dekh sakte hain",
+        "Fraud ka shak ho, to Safety Switch se bahar jaane wale payment rukwa sakte hain, ye supported app se hi milta hai",
+        "Lekin Google Pay is list me nahi hai"
+      ],
+      "content_terms": [
+        "myupi",
+        "google",
+        "pay",
+        "upi",
+        "app",
+        "payment",
+        "phonepe",
+        "paytm",
+        "bhim",
+        "jagah",
+        "safety",
+        "switch",
+        "list",
+        "supported",
+        "ya",
+        "sach",
+        "jaan",
+        "lo",
+        "npci",
+        "ai",
+        "help",
+        "platform",
+        "jaise",
+        "apps",
+        "mil",
+        "raha",
+        "autopay",
+        "milta",
+        "lekin",
+        "roko",
+        "dikhta",
+        "abhi",
+        "sakte",
+        "isse",
+        "jaankari",
+        "dekh",
+        "fraud",
+        "shak",
+        "bahar",
+        "jaane",
+        "rukwa",
+        "hi"
+      ],
+      "sources": [
+        "MediaNama",
+        "Elets BFSI"
+      ]
+    },
+    "main_keyword": "MyUPI Google Pay India",
+    "related_keywords": [
+      "Safety Switch",
+      "Lekin Google Pay",
+      "Roko Google Pay List",
+      "Phonepe Paytm Bhim Payment",
+      "Google Pay abhi list",
+      "AI help platform MyUPI",
+      "help platform MyUPI PhonePe",
+      "BHIM jaise supported UPI",
+      "jaise supported UPI apps",
+      "UPI app",
+      "Switch supported app",
+      "sach jaan lo"
+    ],
+    "search_terms": [
+      "myupi google pay india",
+      "safety switch",
+      "lekin google pay",
+      "roko google pay list",
+      "phonepe paytm bhim payment",
+      "google pay abhi list",
+      "ai help platform myupi",
+      "help platform myupi phonepe",
+      "bhim jaise supported upi"
+    ],
+    "youtube": {
+      "title": "MyUPI Google Pay India | Safety Switch, Lekin Google Pay, AI help platform MyUPI PhonePe",
+      "description": "MyUPI Google Pay India: NPCI ka AI help platform MyUPI PhonePe, Paytm, BHIM jaise supported UPI apps ke andar mil raha hai; UPI payment aur AutoPay ek jagah dikhta hai, Safety Switch supported app se milta hai, lekin Google Pay abhi list me nahi hai.\nIs video me Safety Switch, Lekin Google Pay, Roko Google Pay List, Phonepe Paytm Bhim Payment, Google Pay abhi list par detail hai.\nTopics: myupi google pay india, safety switch, lekin google pay, roko google pay list, phonepe paytm bhim payment, google pay abhi list.\nSources: MediaNama, Elets BFSI.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#MyUpiGooglePayIndia #SafetySwitch #AIHelpPlatformMyUpiPhone #RokoGooglePayList",
+      "tags": [
+        "myupi google pay india",
+        "safety switch",
+        "lekin google pay",
+        "roko google pay list",
+        "phonepe paytm bhim payment",
+        "google pay abhi list",
+        "ai help platform myupi",
+        "help platform myupi phonepe",
+        "bhim jaise supported upi",
+        "jaise supported upi apps",
+        "upi app",
+        "switch supported app",
+        "sach jaan lo",
+        "ai help platform myupi phonepe",
+        "npci ka ai help platform"
+      ],
+      "hashtags": [
+        "#MyUpiGooglePayIndia",
+        "#SafetySwitch",
+        "#AIHelpPlatformMyUpiPhone",
+        "#RokoGooglePayList"
+      ]
+    },
+    "instagram": {
+      "caption": "MyUPI Google Pay India\n\nAapke UPI app me MyUPI hai ya nahi, sach jaan lo!\n\n• NPCI ka AI help platform MyUPI ab PhonePe, Paytm aur BHIM jaise UPI apps ke andar mil raha hai\n\n• Isse aap UPI payment aur AutoPay ki jaankari ek jagah dekh sakte hain\n\n• Fraud ka shak ho, to Safety Switch se bahar jaane wale payment rukwa sakte hain, ye supported app se hi milta hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#MyUpiGooglePayIndia #SafetySwitch #LekinGooglePay #AIHelpPlatformMyUpiPhone #NpciAIHelpPlatform #RokoGooglePayList #PhonepePaytmBhimPayment #GooglePayAbhiList #BhimJaiseSupportedUpi #JaiseSupportedUpiApps",
+      "hashtags": [
+        "#MyUpiGooglePayIndia",
+        "#SafetySwitch",
+        "#LekinGooglePay",
+        "#AIHelpPlatformMyUpiPhone",
+        "#NpciAIHelpPlatform",
+        "#RokoGooglePayList",
+        "#PhonepePaytmBhimPayment",
+        "#GooglePayAbhiList",
+        "#BhimJaiseSupportedUpi",
+        "#JaiseSupportedUpiApps"
+      ]
+    },
+    "facebook": {
+      "description": "MyUPI Google Pay India — NPCI ka AI help platform MyUPI PhonePe, Paytm, BHIM jaise supported UPI apps ke andar mil raha hai; UPI payment aur AutoPay ek jagah dikhta hai, Safety Switch supported app se milta hai, lekin Google Pay abhi list me nahi hai.\n\nIsse aap UPI payment aur AutoPay ki jaankari ek jagah dekh sakte hain Fraud ka shak ho, to Safety Switch se bahar jaane wale payment rukwa sakte hain, ye supported app se hi milta hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#MyUpiGooglePayIndia #LekinGooglePay #NpciAIHelpPlatform #SafetySwitch #AIHelpPlatformMyUpiPhone",
+      "hashtags": [
+        "#MyUpiGooglePayIndia",
+        "#LekinGooglePay",
+        "#NpciAIHelpPlatform",
+        "#SafetySwitch",
+        "#AIHelpPlatformMyUpiPhone"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-21T21:47:26.924311+00:00"
+  }
 }
