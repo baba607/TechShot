@@ -1,0 +1,31 @@
+{
+  "id": "20261222-google-unveils-gemini-titanium-cybersecurity-ai-mo",
+  "title": "Google Unveils Gemini Titanium Cybersecurity AI Model Which Helped Researchers Discover 100+ Zero-Day Vulnerabilities Within 48 Hours - LinkedIn",
+  "summary": "Google Unveils Gemini Titanium Cybersecurity AI Model Which Helped Researchers Discover 100+ Zero-Day Vulnerabilities Within 48 Hours&nbsp;&nbsp;LinkedIn",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2doWElSTTRxNmVsd1dXX2VZR0dISExGU3RBZVA2aXV1Q0tGWl85UzVualp5a1ozVDVtQ0c1NklFNVQ3SjlNX2RPeUdZTXBQS1k1LWFJcmI3Ty1ic045MTRocUxJTmZCU2I0dUxYd0IxRkhZNkNIc016czhiVHhVdUxOTUhZb0dqR3ljcw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-21T18:00:13+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-22T03:24:23.286325+00:00",
+  "updated_at": "2026-12-22T03:24:23.286651+00:00",
+  "history": [
+    {
+      "at": "2026-12-22T03:24:23.286329+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

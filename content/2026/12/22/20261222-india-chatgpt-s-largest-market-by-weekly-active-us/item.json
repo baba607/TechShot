@@ -1,0 +1,31 @@
+{
+  "id": "20261222-india-chatgpt-s-largest-market-by-weekly-active-us",
+  "title": "India ChatGPT's largest market by weekly active users: OpenAI report - Business Standard",
+  "summary": "India ChatGPT's largest market by weekly active users: OpenAI report&nbsp;&nbsp;Business Standard",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdTVrUHpzRlpIRmk3di04WXlISW1yOUFFejlTTzlzUTVaMTA0cXhmbFA4Z0xBdkd2WDFfd2sybkV6d1ZKYnprdXBDOGZOT0hJS011N2RoNVp1eTZNNU1wQ1JKbnFkSTNhVUxGOWJWbnZMSVl1X1F3OWxUZEYtVnE4cU1FaGdRY1JnbUtCelBuNDZjX3ozaU9NSllzcGVTNTlyal9jaW95Y0VXdEptdnNlLUV1aUc2TGhxN0JKN0lEcXFSVnhrbk9rQ0U3aFJqcG81SS1YdUFLYzJFdjJ0dW9BRTU4Z1lXbzdhckNIUNIB8gFBVV95cUxNdktiVlFkRWhnYVNCWGpkeExoYm9Mc1VhUE56RmdQb0hmeWNuZWVyMnUzaUhBVFlkVW50eGx4bkp6WGgzTnVnbUh2RlJ0R0ZYN3VRWkJiWUFabzh2RXNrSkxPNFM0bnhTLWNXdGx1cEZ2U3J5VE1WaHFEcmVCWFVFaTFGTElBamZhTkJrSm44NVN4MFRuUjJ2V3ZIWThoRnFKOWEtZmoxeFEzdVI2MXVyUzU5cTlVWkppWVhfeVd2MVZobmRMMHUwdUVWNC1KREZjNW9LTDJqVWY0aXF3a1RlS1VxS3pna1Njd2xRMEs2ajFmZw?oc=5",
+      "name": "Google News — AI",
+      "date": "2026-12-22T02:18:31+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-22T03:24:23.207391+00:00",
+  "updated_at": "2026-12-22T03:24:23.207938+00:00",
+  "history": [
+    {
+      "at": "2026-12-22T03:24:23.207397+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

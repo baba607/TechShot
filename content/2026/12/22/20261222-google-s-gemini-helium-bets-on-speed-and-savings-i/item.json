@@ -1,0 +1,31 @@
+{
+  "id": "20261222-google-s-gemini-helium-bets-on-speed-and-savings-i",
+  "title": "Google's Gemini Helium Bets on Speed and Savings in the AI Coding Race - varindia",
+  "summary": "Google's Gemini Helium Bets on Speed and Savings in the AI Coding Race&nbsp;&nbsp;varindia",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWllGblNLQzlrR1VwUEFiOFZ5V3Blek1tVE9aSG01dWhudUN2ODhWa1FHckpxM3Y5ekQ5MjVBZEsxcHdlaUVNeTFxdjlCaHF6a0ZHMFJZdUJ2ZGZkM1U5cU1HQlV0Y21zd2Fiamg3ZVlBOFd0MTk3dlhGUjdERDI5N21OajVFOTVlXzA2eldaZ2pGT1kzeDdEWmhfRHNWZjFqamc?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-21T07:14:29+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-22T03:24:23.239432+00:00",
+  "updated_at": "2026-12-22T03:24:23.239824+00:00",
+  "history": [
+    {
+      "at": "2026-12-22T03:24:23.239436+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

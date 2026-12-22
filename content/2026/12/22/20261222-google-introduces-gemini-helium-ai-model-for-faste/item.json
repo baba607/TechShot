@@ -1,0 +1,31 @@
+{
+  "id": "20261222-google-introduces-gemini-helium-ai-model-for-faste",
+  "title": "Google Introduces Gemini Helium AI Model for Faster, Cost-Efficient Workloads - India News Network",
+  "summary": "Google Introduces Gemini Helium AI Model for Faster, Cost-Efficient Workloads&nbsp;&nbsp;India News Network",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHVTLTNETTd6eGhLc3MxUUtYSm5BYWd4WDRTLWpUeU1TNG1UX0FhVW1GYm1QLWlEZWREalduQmdiY2xYUDFuSFFwYzJoNU0yUTI4Ujh6RUd1dGI3cmtkR1FkekNsTEhpY2VjbEFlX0hIVHZQdE1IaEJuOVZxcm0tVmZPOFNQSDlWbjliQnE1SmY5YXNLNzVDMW5WeFZqN1JvT0Z5WUl4ZVZPN1dUdzVXQmxmc2FxUHJx?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-21T06:01:48+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-22T03:24:23.255178+00:00",
+  "updated_at": "2026-12-22T03:24:23.255513+00:00",
+  "history": [
+    {
+      "at": "2026-12-22T03:24:23.255183+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

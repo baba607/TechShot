@@ -1,0 +1,31 @@
+{
+  "id": "20261222-alphabet-jumps-as-google-s-gemini-helium-wins-prai",
+  "title": "Alphabet jumps as Google’s Gemini Helium wins praise for lower costs - Investing.com India",
+  "summary": "Alphabet jumps as Google’s Gemini Helium wins praise for lower costs&nbsp;&nbsp;Investing.com India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVQtZHo5V3l0Y05mREVtOEFhMnVhSWljdnd1eE9qVG1YbHJ1dDhYbmIyM3pOb1U3TXZkcHRYbndoUXl2QTZWNzlUTzdYQzZhZkx0cVNLOXRBWHVWUGloZlZLVzZDTDhjSmluUnNKU18wMmZJanIzbUFlaVVJak80c20taUt1b3BCTENUTGVUNGowXzhwTEhoRUMxT0N0aE5rWXEwN290T0JlNEZfdVkwc25lNk9EeWtaaU1uLTc0YUU?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-21T14:09:11+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-22T03:24:23.223923+00:00",
+  "updated_at": "2026-12-22T03:24:23.224284+00:00",
+  "history": [
+    {
+      "at": "2026-12-22T03:24:23.223927+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
