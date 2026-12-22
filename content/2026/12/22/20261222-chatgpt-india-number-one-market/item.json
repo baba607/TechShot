@@ -15,9 +15,9 @@
       "date": "2026-12-21"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-22T00:30:00.552711+00:00",
-  "updated_at": "2026-12-22T01:04:15.271852+00:00",
+  "updated_at": "2026-12-22T10:38:37.248439+00:00",
   "history": [
     {
       "at": "2026-12-22T00:30:00.552729+00:00",
@@ -54,7 +54,213 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #141 success + audio check pass 2026-12-22 (33.8s, mean -15.8dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-22T10:38:37.248432+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AaID4wEzWbwrUnoa1nA5X3C\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "rP55uesantQ",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/rP55uesantQ"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "ChatGPT India Number One Market",
+      "related_keywords": [
+        "Tumne America",
+        "Public Benefit Impact Report",
+        "India Number One Report",
+        "Percent Free Exact Number",
+        "exact India number OpenAI",
+        "India number OpenAI ne",
+        "lagbhag 90 percent free",
+        "bada market tha weekly",
+        "market tha weekly active",
+        "tha weekly active users",
+        "October 2026 tak",
+        "percent free version use"
+      ],
+      "search_terms": [
+        "chatgpt india number one market",
+        "chatgpt india number one market price in india",
+        "tumne america price",
+        "public benefit impact report price",
+        "september 2026 me india chatgpt price",
+        "lagbhag 90 percent free version price",
+        "february 2026 me india price",
+        "duniya bhar me october 2026 price",
+        "tumne america",
+        "public benefit impact report",
+        "india number one report",
+        "percent free exact number"
+      ],
+      "entities": [
+        "Tumne America",
+        "Public Benefit Impact Report",
+        "September 2026 me India ChatGPT",
+        "lagbhag 90 percent free version",
+        "February 2026 me India",
+        "duniya bhar me October 2026",
+        "bhar me October 2026 tak",
+        "India me 10 crore",
+        "hisaab se September 2026"
+      ],
+      "key_points": [
+        "OpenAI ki report kehti hai, September me India weekly users me sabse bada market tha",
+        "Duniya bhar me October tak ek arab bees crore se zyada weekly users ho gaye",
+        "Lagbhag nabbe percent log free version use karte hain",
+        "February me India me das crore se zyada weekly users the, lekin ab ka exact number company ne nahi bataya"
+      ],
+      "content_terms": [
+        "number",
+        "chatgpt",
+        "market",
+        "weekly",
+        "user",
+        "america",
+        "report",
+        "2026",
+        "percent",
+        "exact",
+        "openai",
+        "tumne",
+        "peeche",
+        "chhoda",
+        "sach",
+        "crore",
+        "arab",
+        "september",
+        "bada",
+        "tha",
+        "duniya",
+        "bhar",
+        "october",
+        "tak",
+        "lagbhag",
+        "version",
+        "use",
+        "karte",
+        "february",
+        "lekin",
+        "ne",
+        "bataya",
+        "bata",
+        "pehli",
+        "public",
+        "benefit",
+        "impact",
+        "hisaab",
+        "active",
+        "aage",
+        "1.2",
+        "billion",
+        "90",
+        "10",
+        "kehti",
+        "gaye",
+        "log",
+        "company"
+      ],
+      "sources": [
+        "New Indian Express",
+        "The Hindu BusinessLine"
+      ]
+    },
+    "main_keyword": "ChatGPT India Number One Market",
+    "related_keywords": [
+      "Tumne America",
+      "Public Benefit Impact Report",
+      "India Number One Report",
+      "Percent Free Exact Number",
+      "exact India number OpenAI",
+      "India number OpenAI ne",
+      "lagbhag 90 percent free",
+      "bada market tha weekly",
+      "market tha weekly active",
+      "tha weekly active users",
+      "October 2026 tak",
+      "percent free version use"
+    ],
+    "search_terms": [
+      "chatgpt india number one market",
+      "chatgpt india number one market price in india",
+      "tumne america price",
+      "public benefit impact report price",
+      "september 2026 me india chatgpt price",
+      "lagbhag 90 percent free version price",
+      "february 2026 me india price",
+      "duniya bhar me october 2026 price",
+      "tumne america",
+      "public benefit impact report",
+      "india number one report",
+      "percent free exact number"
+    ],
+    "youtube": {
+      "title": "ChatGPT India Number One Market | Tumne America, Public Benefit Impact Report, September 2026 me",
+      "description": "ChatGPT India Number One Market: OpenAI ki pehli Public Benefit Impact Report ke hisaab se September 2026 me India ChatGPT ka sabse bada market tha weekly active users me, America se aage; duniya bhar me October 2026 tak 1.2 billion weekly users the aur lagbhag 90 percent free version use karte hain; February 2026 me India me 10 crore se zyada weekly users the, lekin ab ka exact India number OpenAI ne nahi bataya.\nIs video me Tumne America, Public Benefit Impact Report, India Number One Report, Percent Free Exact Number, exact India number OpenAI par detail hai.\nTopics: chatgpt india number one market, chatgpt india number one market price in india, tumne america price, public benefit impact report price, september 2026 me india chatgpt price, lagbhag 90 percent free version price.\nSources: New Indian Express, The Hindu BusinessLine.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#ChatGptIndiaNumberOneMarket #TumneAmerica #September2026IndiaChatGpt #February2026India",
+      "tags": [
+        "chatgpt india number one market",
+        "tumne america",
+        "public benefit impact report",
+        "india number one report",
+        "percent free exact number",
+        "exact india number openai",
+        "india number openai ne",
+        "lagbhag 90 percent free",
+        "bada market tha weekly",
+        "market tha weekly active",
+        "tha weekly active users",
+        "october 2026 tak",
+        "percent free version use",
+        "chatgpt india number one market price in india",
+        "tumne america price"
+      ],
+      "hashtags": [
+        "#ChatGptIndiaNumberOneMarket",
+        "#TumneAmerica",
+        "#September2026IndiaChatGpt",
+        "#February2026India"
+      ]
+    },
+    "instagram": {
+      "caption": "ChatGPT India Number One Market\n\nTumne America ko peeche chhoda, ChatGPT me India number one, sach kya hai?\n\n• OpenAI ki report kehti hai, September me India weekly users me sabse bada market tha\n\n• Duniya bhar me October tak ek arab bees crore se zyada weekly users ho gaye\n\n• Lagbhag nabbe percent log free version use karte hain\n\nAapka pick kaunsa hai? Comment me batao.\n\n#ChatGptIndiaNumberOneMarket #TumneAmerica #PublicBenefitImpactReport #September2026IndiaChatGpt #Lagbhag90PercentFreeVersion #February2026India #DuniyaBharOctober2026 #BharOctober2026Tak #India10Crore #HisaabSeptember2026",
+      "hashtags": [
+        "#ChatGptIndiaNumberOneMarket",
+        "#TumneAmerica",
+        "#PublicBenefitImpactReport",
+        "#September2026IndiaChatGpt",
+        "#Lagbhag90PercentFreeVersion",
+        "#February2026India",
+        "#DuniyaBharOctober2026",
+        "#BharOctober2026Tak",
+        "#India10Crore",
+        "#HisaabSeptember2026"
+      ]
+    },
+    "facebook": {
+      "description": "ChatGPT India Number One Market — OpenAI ki pehli Public Benefit Impact Report ke hisaab se September 2026 me India ChatGPT ka sabse bada market tha weekly active users me, America se aage; duniya bhar me October 2026 tak 1.2 billion weekly users the aur lagbhag 90 percent free version use karte hain; February 2026 me India me 10 crore se zyada weekly users the, lekin ab ka exact India number OpenAI ne nahi bataya.\n\nDuniya bhar me October tak ek arab bees crore se zyada weekly users ho gaye Lagbhag nabbe percent log free version use karte hain\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#ChatGptIndiaNumberOneMarket #PublicBenefitImpactReport #Lagbhag90PercentFreeVersion #TumneAmerica #September2026IndiaChatGpt",
+      "hashtags": [
+        "#ChatGptIndiaNumberOneMarket",
+        "#PublicBenefitImpactReport",
+        "#Lagbhag90PercentFreeVersion",
+        "#TumneAmerica",
+        "#September2026IndiaChatGpt"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-22T10:38:34.999246+00:00"
+  }
 }
