@@ -1,0 +1,42 @@
+{
+  "id": "20261222-chatgpt-india-number-one-market",
+  "title": "ChatGPT India Number One Market",
+  "summary": "OpenAI ki pehli Public Benefit Impact Report ke hisaab se September 2026 me India ChatGPT ka sabse bada market tha weekly active users me, America se aage; duniya bhar me October 2026 tak 1.2 billion weekly users the aur lagbhag 90 percent free version use karte hain; February 2026 me India me 10 crore se zyada weekly users the, lekin ab ka exact India number OpenAI ne nahi bataya.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "New Indian Express — ChatGPT has over 1.2 billion weekly users, with India its largest market: OpenAI",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/21/chatgpt-has-over-12-billion-weekly-users-with-india-its-largest-market-openai",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "The Hindu BusinessLine — India becomes ChatGPT's largest market globally by weekly active users, says OpenAI Impact Report",
+      "url": "https://www.thehindubusinessline.com/info-tech/chatgpt-has-12-billion-weekly-active-users-globally-india-is-its-largest-market/article71841137.ece",
+      "date": "2026-12-21"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-22T00:30:00.552711+00:00",
+  "updated_at": "2026-12-22T00:30:00.554920+00:00",
+  "history": [
+    {
+      "at": "2026-12-22T00:30:00.552729+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (22 Dec morning prep; scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-22T00:30:00.554408+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (22 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-22T00:30:00.554913+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
