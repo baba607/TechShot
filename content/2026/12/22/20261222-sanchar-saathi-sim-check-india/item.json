@@ -15,9 +15,9 @@
       "date": "2026-12-21"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-22T00:30:16.336407+00:00",
-  "updated_at": "2026-12-22T01:04:15.275429+00:00",
+  "updated_at": "2026-12-22T19:59:26.620336+00:00",
   "history": [
     {
       "at": "2026-12-22T00:30:16.336423+00:00",
@@ -54,7 +54,203 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #143 success + audio check pass 2026-12-22 (36.2s, mean -16.1dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-22T19:59:26.620329+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A5EOpyD0bMVPZmls88a_mlx\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "9l6JDbjv8J4",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/9l6JDbjv8J4"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Sanchar Saathi SIM Check India",
+      "related_keywords": [
+        "Know Mobile Connections",
+        "Name",
+        "Tak Sanchar Saathi Site",
+        "Sanchar Saathi Site Ajnabi",
+        "Saathi Site Ajnabi Number",
+        "Tum Tak Sanchar Saathi",
+        "Site Ajnabi Number Report",
+        "Kitni Sim Fraud Trail",
+        "Sim Fraud Trail Tum",
+        "Trail Tum Tak Sanchar",
+        "Sanchar Saathi portal app",
+        "number mark karke report"
+      ],
+      "search_terms": [
+        "sanchar saathi sim check india",
+        "know mobile connections",
+        "tak sanchar saathi site",
+        "sanchar saathi site ajnabi",
+        "saathi site ajnabi number",
+        "tum tak sanchar saathi",
+        "site ajnabi number report",
+        "kitni sim fraud trail"
+      ],
+      "entities": [
+        "Know Mobile Connections",
+        "Name"
+      ],
+      "key_points": [
+        "Chupke se nikli SIM ka fraud trail tum tak aayega",
+        "Sanchar Saathi site par Know Mobile Connections kholo",
+        "Number aur OTP daalte hi naam wali SIM dikh jayengi",
+        "Jo number tumhara nahi hai, use This is not my number mark karke report karo",
+        "Sirf gov dot in wali site use karo, OTP kisi ko mat do"
+      ],
+      "content_terms": [
+        "sim",
+        "sanchar",
+        "saathi",
+        "check",
+        "number",
+        "otp",
+        "site",
+        "use",
+        "report",
+        "kisi",
+        "mobile",
+        "karke",
+        "kitni",
+        "tumhare",
+        "chhupi",
+        "sach",
+        "safe",
+        "rehne",
+        "app",
+        "fraud",
+        "trail",
+        "tum",
+        "tak",
+        "dot",
+        "know",
+        "connection",
+        "not",
+        "my",
+        "mark",
+        "gov",
+        "ajnabi",
+        "portal",
+        "name",
+        "apne",
+        "login",
+        "dekh",
+        "sakte",
+        "chal",
+        "rahi",
+        "wo",
+        "re-verification",
+        "jata",
+        "sancharsaathi",
+        "na",
+        "dein",
+        "chupke",
+        "nikli",
+        "aayega",
+        "kholo",
+        "daalte",
+        "hi",
+        "dikh",
+        "jayengi",
+        "tumhara"
+      ],
+      "sources": [
+        "Public and Policy",
+        "ScamSafe"
+      ]
+    },
+    "main_keyword": "Sanchar Saathi SIM Check India",
+    "related_keywords": [
+      "Know Mobile Connections",
+      "Name",
+      "Tak Sanchar Saathi Site",
+      "Sanchar Saathi Site Ajnabi",
+      "Saathi Site Ajnabi Number",
+      "Tum Tak Sanchar Saathi",
+      "Site Ajnabi Number Report",
+      "Kitni Sim Fraud Trail",
+      "Sim Fraud Trail Tum",
+      "Trail Tum Tak Sanchar",
+      "Sanchar Saathi portal app",
+      "number mark karke report"
+    ],
+    "search_terms": [
+      "sanchar saathi sim check india",
+      "know mobile connections",
+      "tak sanchar saathi site",
+      "sanchar saathi site ajnabi",
+      "saathi site ajnabi number",
+      "tum tak sanchar saathi",
+      "site ajnabi number report",
+      "kitni sim fraud trail"
+    ],
+    "youtube": {
+      "title": "Sanchar Saathi SIM Check India | Know Mobile Connections, Name, Tak Sanchar Saathi Site",
+      "description": "Sanchar Saathi SIM Check India: DoT ke Sanchar Saathi portal/app par 'Know Mobile Connections in Your Name' se apne mobile number aur OTP se login karke dekh sakte hain ki aapke naam par kitni SIM chal rahi hain; jo number aapka nahi hai use 'This is not my number' mark karke report karein, wo re-verification me jata hai; sirf official sancharsaathi.gov.in site/app use karein aur OTP kisi ko na dein.\nIs video me Know Mobile Connections, Name, Tak Sanchar Saathi Site, Sanchar Saathi Site Ajnabi, Saathi Site Ajnabi Number par detail hai.\nTopics: sanchar saathi sim check india, know mobile connections, tak sanchar saathi site, sanchar saathi site ajnabi, saathi site ajnabi number, tum tak sanchar saathi.\nSources: Public and Policy, ScamSafe.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#SancharSaathiSimCheckIndia #KnowMobileConnections #SancharSaathiSiteAjnabi #TumTakSancharSaathi",
+      "tags": [
+        "sanchar saathi sim check india",
+        "know mobile connections",
+        "tak sanchar saathi site",
+        "sanchar saathi site ajnabi",
+        "saathi site ajnabi number",
+        "tum tak sanchar saathi",
+        "site ajnabi number report",
+        "kitni sim fraud trail",
+        "sim fraud trail tum",
+        "trail tum tak sanchar",
+        "sanchar saathi portal app",
+        "number mark karke report",
+        "name"
+      ],
+      "hashtags": [
+        "#SancharSaathiSimCheckIndia",
+        "#KnowMobileConnections",
+        "#SancharSaathiSiteAjnabi",
+        "#TumTakSancharSaathi"
+      ]
+    },
+    "instagram": {
+      "caption": "Sanchar Saathi SIM Check India\n\nTumhare naam par chhupi SIM ka sach, safe rehne ke liye check karo!\n\n• Chupke se nikli SIM ka fraud trail tum tak aayega\n\n• Sanchar Saathi site par Know Mobile Connections kholo\n\n• Number aur OTP daalte hi naam wali SIM dikh jayengi\n\nAapka pick kaunsa hai? Comment me batao.\n\n#SancharSaathiSimCheckIndia #KnowMobileConnections #TakSancharSaathiSite #SancharSaathiSiteAjnabi #SaathiSiteAjnabiNumber #TumTakSancharSaathi #SiteAjnabiNumberReport #KitniSimFraudTrail #SimFraudTrailTum #TrailTumTakSanchar",
+      "hashtags": [
+        "#SancharSaathiSimCheckIndia",
+        "#KnowMobileConnections",
+        "#TakSancharSaathiSite",
+        "#SancharSaathiSiteAjnabi",
+        "#SaathiSiteAjnabiNumber",
+        "#TumTakSancharSaathi",
+        "#SiteAjnabiNumberReport",
+        "#KitniSimFraudTrail",
+        "#SimFraudTrailTum",
+        "#TrailTumTakSanchar"
+      ]
+    },
+    "facebook": {
+      "description": "Sanchar Saathi SIM Check India — DoT ke Sanchar Saathi portal/app par 'Know Mobile Connections in Your Name' se apne mobile number aur OTP se login karke dekh sakte hain ki aapke naam par kitni SIM chal rahi hain; jo number aapka nahi hai use 'This is not my number' mark karke report karein, wo re-verification me jata hai; sirf official sancharsaathi.gov.in site/app use karein aur OTP kisi ko na dein.\n\nSanchar Saathi site par Know Mobile Connections kholo Number aur OTP daalte hi naam wali SIM dikh jayengi\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#SancharSaathiSimCheckIndia #TakSancharSaathiSite #SaathiSiteAjnabiNumber #KnowMobileConnections #SancharSaathiSiteAjnabi",
+      "hashtags": [
+        "#SancharSaathiSimCheckIndia",
+        "#TakSancharSaathiSite",
+        "#SaathiSiteAjnabiNumber",
+        "#KnowMobileConnections",
+        "#SancharSaathiSiteAjnabi"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-22T19:59:24.812235+00:00"
+  }
 }
