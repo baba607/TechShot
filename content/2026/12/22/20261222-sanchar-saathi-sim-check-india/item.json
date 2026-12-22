@@ -1,0 +1,42 @@
+{
+  "id": "20261222-sanchar-saathi-sim-check-india",
+  "title": "Sanchar Saathi SIM Check India",
+  "summary": "DoT ke Sanchar Saathi portal/app par 'Know Mobile Connections in Your Name' se apne mobile number aur OTP se login karke dekh sakte hain ki aapke naam par kitni SIM chal rahi hain; jo number aapka nahi hai use 'This is not my number' mark karke report karein, wo re-verification me jata hai; sirf official sancharsaathi.gov.in site/app use karein aur OTP kisi ko na dein.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Public and Policy — How Many SIM Cards Are in My Name? TAFCOP Check 2026",
+      "url": "https://publicandpolicy.com/guides/how-to-check-sim-cards-registered-in-your-name-tafcop/",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "ScamSafe — How to Check SIM Cards in Your Name (and Block Fakes)",
+      "url": "https://scamsafe.in/blog/check-sim-cards-in-your-name",
+      "date": "2026-12-21"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-22T00:30:16.336407+00:00",
+  "updated_at": "2026-12-22T00:30:16.338716+00:00",
+  "history": [
+    {
+      "at": "2026-12-22T00:30:16.336423+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (22 Dec morning prep; scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-22T00:30:16.338147+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (22 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-22T00:30:16.338706+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
