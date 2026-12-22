@@ -15,9 +15,9 @@
       "date": "2026-12-07"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-22T00:30:05.674931+00:00",
-  "updated_at": "2026-12-22T01:04:15.273681+00:00",
+  "updated_at": "2026-12-22T16:03:49.326576+00:00",
   "history": [
     {
       "at": "2026-12-22T00:30:05.674948+00:00",
@@ -54,7 +54,216 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #142 success + audio check pass 2026-12-22 (36.3s, mean -17.1dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-22T16:03:49.326567+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A-pbWNSlF0vUhbe65Yi1oaZ\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "eY_iOj2D-pA",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/eY_iOj2D-pA"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Samsung One UI Nine Budget Update India",
+      "related_keywords": [
+        "Android Seventeen",
+        "Android 17",
+        "Galaxy M34",
+        "Quick Panel",
+        "Samsung Health",
+        "Sixteen Five",
+        "Thirty Four",
+        "Aa Gaya Galaxy A16",
+        "Galaxy A16 5G Update",
+        "Gaya Galaxy A16 5G",
+        "5G Update November Patch",
+        "A16 5G Update November"
+      ],
+      "search_terms": [
+        "samsung one ui nine budget update india",
+        "android seventeen",
+        "android 17",
+        "galaxy m34",
+        "quick panel",
+        "samsung health",
+        "sixteen five",
+        "thirty four",
+        "aa gaya galaxy a16"
+      ],
+      "entities": [
+        "Android Seventeen",
+        "Android 17",
+        "Galaxy M34",
+        "Quick Panel",
+        "Samsung Health",
+        "Sixteen Five",
+        "Thirty Four",
+        "Android Aa Gaya Galaxy A16",
+        "Gaya Galaxy A16 5G Update",
+        "Aa Gaya Galaxy A16 5G",
+        "Galaxy A16 5G Update November"
+      ],
+      "key_points": [
+        "Galaxy A Sixteen Five G ko stable One UI Nine milna shuru ho gaya hai",
+        "Ye Android Seventeen par hai aur November security patch bhi saath aaya hai",
+        "Download teen GB ke paas hai, WiFi par hi karna",
+        "Galaxy M Thirty Four ko bhi December me update mila hai",
+        "Settings kholkar Software update check karo, batch me aa raha hai"
+      ],
+      "content_terms": [
+        "samsung",
+        "budget",
+        "ui",
+        "nine",
+        "android",
+        "aa",
+        "gaya",
+        "check",
+        "galaxy",
+        "november",
+        "patch",
+        "download",
+        "setting",
+        "seventeen",
+        "stable",
+        "a16",
+        "5g",
+        "december",
+        "naya",
+        "tumhare",
+        "galti",
+        "kiya",
+        "2026",
+        "wifi",
+        "security",
+        "mila",
+        "aaya",
+        "batch",
+        "raha",
+        "software",
+        "17",
+        "tak",
+        "pahunch",
+        "20",
+        "report",
+        "lagbhag",
+        "2.85gb",
+        "m34",
+        "quick",
+        "panel",
+        "redesign",
+        "location",
+        "indicator",
+        "health",
+        "sixteen",
+        "five",
+        "milna",
+        "shuru",
+        "gb",
+        "paas",
+        "hi",
+        "thirty",
+        "four",
+        "kholkar"
+      ],
+      "sources": [
+        "Gizbot",
+        "SamMobile"
+      ]
+    },
+    "main_keyword": "Samsung One UI Nine Budget Update India",
+    "related_keywords": [
+      "Android Seventeen",
+      "Android 17",
+      "Galaxy M34",
+      "Quick Panel",
+      "Samsung Health",
+      "Sixteen Five",
+      "Thirty Four",
+      "Aa Gaya Galaxy A16",
+      "Galaxy A16 5G Update",
+      "Gaya Galaxy A16 5G",
+      "5G Update November Patch",
+      "A16 5G Update November"
+    ],
+    "search_terms": [
+      "samsung one ui nine budget update india",
+      "android seventeen",
+      "android 17",
+      "galaxy m34",
+      "quick panel",
+      "samsung health",
+      "sixteen five",
+      "thirty four",
+      "aa gaya galaxy a16"
+    ],
+    "youtube": {
+      "title": "Samsung One UI Nine Budget Update India | Android Seventeen, Android 17, Galaxy M34",
+      "description": "Samsung One UI Nine Budget Update India: Samsung ka stable One UI 9 (Android 17) update India me Galaxy A16 5G tak pahunch gaya hai (20 December 2026 report, November 2026 security patch, lagbhag 2.85GB download), aur Galaxy M34 ko bhi December me stable update mila; Quick Panel redesign, location indicator aur naya Samsung Health aaya hai; update batch me aa raha hai, Settings, Software update se check karein.\nIs video me Android Seventeen, Android 17, Galaxy M34, Quick Panel, Samsung Health par detail hai.\nTopics: samsung one ui nine budget update india, android seventeen, android 17, galaxy m34, quick panel, samsung health.\nSources: Gizbot, SamMobile.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#SamsungOneUiNineBudgetUpdateIndia #AndroidSeventeen #GalaxyM34 #SamsungHealth",
+      "tags": [
+        "samsung one ui nine budget update india",
+        "android seventeen",
+        "android 17",
+        "galaxy m34",
+        "quick panel",
+        "samsung health",
+        "sixteen five",
+        "thirty four",
+        "aa gaya galaxy a16",
+        "galaxy a16 5g update",
+        "gaya galaxy a16 5g",
+        "5g update november patch",
+        "a16 5g update november",
+        "android aa gaya galaxy a16",
+        "gaya galaxy a16 5g update"
+      ],
+      "hashtags": [
+        "#SamsungOneUiNineBudgetUpdateIndia",
+        "#AndroidSeventeen",
+        "#GalaxyM34",
+        "#SamsungHealth"
+      ]
+    },
+    "instagram": {
+      "caption": "Samsung One UI Nine Budget Update India\n\nTumhare budget Samsung me Android Seventeen aa gaya, galti mat karo, check kiya?\n\n• Galaxy A Sixteen Five G ko stable One UI Nine milna shuru ho gaya hai\n\n• Ye Android Seventeen par hai aur November security patch bhi saath aaya hai\n\n• Download teen GB ke paas hai, WiFi par hi karna\n\nAapka pick kaunsa hai? Comment me batao.\n\n#SamsungOneUiNineBudgetUpdateIndia #AndroidSeventeen #Android17 #GalaxyM34 #QuickPanel #SamsungHealth #SixteenFive #ThirtyFour #AndroidAaGayaGalaxyA16 #GayaGalaxyA165gUpdate",
+      "hashtags": [
+        "#SamsungOneUiNineBudgetUpdateIndia",
+        "#AndroidSeventeen",
+        "#Android17",
+        "#GalaxyM34",
+        "#QuickPanel",
+        "#SamsungHealth",
+        "#SixteenFive",
+        "#ThirtyFour",
+        "#AndroidAaGayaGalaxyA16",
+        "#GayaGalaxyA165gUpdate"
+      ]
+    },
+    "facebook": {
+      "description": "Samsung One UI Nine Budget Update India — Samsung ka stable One UI 9 (Android 17) update India me Galaxy A16 5G tak pahunch gaya hai (20 December 2026 report, November 2026 security patch, lagbhag 2.85GB download), aur Galaxy M34 ko bhi December me stable update mila; Quick Panel redesign, location indicator aur naya Samsung Health aaya hai; update batch me aa raha hai, Settings > Software update se check karein.\n\nYe Android Seventeen par hai aur November security patch bhi saath aaya hai Download teen GB ke paas hai, WiFi par hi karna\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#SamsungOneUiNineBudgetUpdateIndia #Android17 #QuickPanel #AndroidSeventeen #GalaxyM34",
+      "hashtags": [
+        "#SamsungOneUiNineBudgetUpdateIndia",
+        "#Android17",
+        "#QuickPanel",
+        "#AndroidSeventeen",
+        "#GalaxyM34"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-22T16:03:47.285192+00:00"
+  }
 }
