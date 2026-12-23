@@ -1,0 +1,42 @@
+{
+  "id": "20261223-gemini-chatgpt-chat-import-india",
+  "title": "Gemini ChatGPT Chat Import India",
+  "summary": "Google Gemini me ab ChatGPT aur Claude se saved memory aur chat history import ho sakti hai (22 December 2026 report); feature free hai, atharah saal se upar ke users ke liye hai jinka Personalisation on hai; Settings me Import memory to Gemini se memory summary paste karein ya purane assistant se export ki hui ZIP file upload karein, paanch GB tak; sirf text chats aati hain, images, files aur project files import nahi hote.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "India TV News — Google Gemini can now import ChatGPT and Claude chat history",
+      "url": "https://www.indiatvnews.com/technology/news/google-gemini-can-now-import-chatgpt-and-claude-chat-history-here-s-how-to-use-it-2026-12-22-1062540",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "The Mainstream — Google Gemini adds tools to transfer AI memories and chat history",
+      "url": "https://themainstream.co.in/google-gemini-adds-tools-to-transfer-ai/",
+      "date": "2026-12-22"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-23T00:31:20.637456+00:00",
+  "updated_at": "2026-12-23T00:31:20.639902+00:00",
+  "history": [
+    {
+      "at": "2026-12-23T00:31:20.637471+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (23 Dec morning prep; scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-23T00:31:20.639310+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (23 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-23T00:31:20.639863+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
