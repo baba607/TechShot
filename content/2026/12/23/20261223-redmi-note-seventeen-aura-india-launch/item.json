@@ -1,0 +1,42 @@
+{
+  "id": "20261223-redmi-note-seventeen-aura-india-launch",
+  "title": "Redmi Note Seventeen Aura India Launch",
+  "summary": "Redmi Note 17 Aura Edition India me paanch January do hazaar sattais ko launch hoga (22 December 2026 announcement); green aur red rang me premium vegan leather back aur curved display company ne confirm kiya hai, teasers me ek sau aath megapixel camera dikha hai; price aur baaki specs abhi official nahi hain, leak me paintees se bayalis hazaar rupaye tak ki baat hai, final price launch par hi pata chalegi.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Gadgets 360 — Redmi Note 17 Aura Edition India Launch Date Announced",
+      "url": "https://www.gadgets360.com/mobiles/news/redmi-note-17-aura-edition-india-launch-date-design-amazon-12498340",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "GSMArena — Redmi Note 17 Aura Edition launch confirmed, design revealed",
+      "url": "https://www.gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php",
+      "date": "2026-12-22"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-23T00:31:29.586774+00:00",
+  "updated_at": "2026-12-23T00:31:29.588806+00:00",
+  "history": [
+    {
+      "at": "2026-12-23T00:31:29.586792+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (23 Dec morning prep; scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-23T00:31:29.588373+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2 sources (23 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-23T00:31:29.588799+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ],
+  "publish": {}
+}
