@@ -1,0 +1,31 @@
+{
+  "id": "20261223-bringing-connected-apps-to-ai-mode-in-search-and-t",
+  "title": "Bringing Connected Apps to AI Mode in Search and the Gemini app in India - blog.google",
+  "summary": "Bringing Connected Apps to AI Mode in Search and the Gemini app in India&nbsp;&nbsp;blog.googleGoogle launches Connected Apps in India for AI Mode in Search and Gemini app: What is it and how to use&nbsp;&nbsp;The Times of IndiaGoogle Gemini Can Now Connect to 8 Popular Apps in India&nbsp;&nbsp;Beebom Gadgets",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXBzRjJMTTRrNEpPZXd3LVRZalhqd2RXaTFkRV83N2tBUHZWU2NlczdfaTJVV0lZTE1EVE96Wkg5cVp2U3c2LU50S2lOT2owZ3NMSEtNdmttU1BCclNxOVFIcEtQRE50RzdmTi1KdmloSWZFNDh3Z0FmVjFnblItbFpacVhQRzYyajJqUUpNWWZqb21hLTVqRkUtdTA5Z3RtVEFDQjExS2MxekxPZ3lHVjR4Zw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-22T03:57:30+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-23T02:40:00.726556+00:00",
+  "updated_at": "2026-12-23T02:40:00.727105+00:00",
+  "history": [
+    {
+      "at": "2026-12-23T02:40:00.726564+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

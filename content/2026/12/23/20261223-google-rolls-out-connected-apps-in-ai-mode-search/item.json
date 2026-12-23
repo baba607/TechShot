@@ -1,0 +1,31 @@
+{
+  "id": "20261223-google-rolls-out-connected-apps-in-ai-mode-search",
+  "title": "Google rolls out Connected Apps in AI Mode Search and Gemini app in India - Adgully",
+  "summary": "Google rolls out Connected Apps in AI Mode Search and Gemini app in India&nbsp;&nbsp;Adgully",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDVOWUxkLUlDR0EtWHFzLUgyb1BQb2k2VWFBQ2gzcHZ2TzNVNXgzRmV0UDByTVFIdGY2dkJFYXMxd1hiWFlyMW12TTVxUnpjRTk5bEdUaXd2eUU5R1M1TmpHNHdYemE2NVpjZ3c1V05XNlg3aWIzbTFjSzQyblcxOUhFLS1hMmRpTnJjOWItcU9zajlaU3ctWC1fakRnUGRzQjd2WFpZOXBVTEVC?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-22T08:39:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-23T02:40:00.774065+00:00",
+  "updated_at": "2026-12-23T02:40:00.774424+00:00",
+  "history": [
+    {
+      "at": "2026-12-23T02:40:00.774070+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

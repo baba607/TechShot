@@ -1,0 +1,31 @@
+{
+  "id": "20261223-google-brings-connected-apps-to-ai-search-and-gemi",
+  "title": "Google brings Connected Apps to AI Search and Gemini in India - BMI",
+  "summary": "Google brings Connected Apps to AI Search and Gemini in India&nbsp;&nbsp;BMI",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSE1IT29GSkJad0NVczZ2bmcwTmFPbElhMHFTcklGTnZxVGtwcEgxRF9hTVRuLXg0RF9aa01CZEpBYzZubDI2Z2k0SGNuazU3TG52OVFxX2Y4VkNWV1R5eVFick93VW1ia2pMaEs0OXF1anVwWVhpYXctT3loaTl2WklUNHc5UHdkMHlJX0dONmJvUHlIX3FQQUVta25kV0xrd1ZHM0tnaE1pd1JCMGZNemxESU1hUHBQczFIZnZYUzhkQdIBwgFBVV95cUxNSE1IT29GSkJad0NVczZ2bmcwTmFPbElhMHFTcklGTnZxVGtwcEgxRF9hTVRuLXg0RF9aa01CZEpBYzZubDI2Z2k0SGNuazU3TG52OVFxX2Y4VkNWV1R5eVFick93VW1ia2pMaEs0OXF1anVwWVhpYXctT3loaTl2WklUNHc5UHdkMHlJX0dONmJvUHlIX3FQQUVta25kV0xrd1ZHM0tnaE1pd1JCMGZNemxESU1hUHBQczFIZnZYUzhkQQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-22T08:50:15+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-23T02:40:00.918164+00:00",
+  "updated_at": "2026-12-23T02:40:00.918525+00:00",
+  "history": [
+    {
+      "at": "2026-12-23T02:40:00.918169+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

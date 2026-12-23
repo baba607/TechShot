@@ -1,0 +1,31 @@
+{
+  "id": "20261223-google-brings-connected-apps-to-ai-mode-and-gemini",
+  "title": "Google brings Connected Apps to AI Mode and Gemini in India - t2ONLINE",
+  "summary": "Google brings Connected Apps to AI Mode and Gemini in India&nbsp;&nbsp;t2ONLINE",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmR1RDlYYUVhMzNBSWRTb0RmRXVaWXZDT1hyRzlVTEJKN1dSaVlQRy1xUEg2eTFIRWtqeHloTkhGalc4V2tfZHFxaDBDUlkySUt0LUpLWTlhMk9pMGtiUElvTFB5VE40Vnczdm5md1pjVnhsczZmV3Fnei1iem9zMGZoMUJLQV9UVWdsMlU0RUhuVHdUVy1Ld0M4eGdud0dzVW1EcQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-22T09:33:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-23T02:40:00.846556+00:00",
+  "updated_at": "2026-12-23T02:40:00.847043+00:00",
+  "history": [
+    {
+      "at": "2026-12-23T02:40:00.846562+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
