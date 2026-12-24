@@ -1,0 +1,31 @@
+{
+  "id": "20261224-chatgpt-gemini-and-claude-took-86-of-new-ai-tool-w",
+  "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds - SiliconANGLE",
+  "summary": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds&nbsp;&nbsp;SiliconANGLE",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-23T23:38:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-24T02:49:40.912735+00:00",
+  "updated_at": "2026-12-24T02:49:40.912980+00:00",
+  "history": [
+    {
+      "at": "2026-12-24T02:49:40.912738+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

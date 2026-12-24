@@ -1,0 +1,31 @@
+{
+  "id": "20261224-google-s-ai-gets-a-shopping-list-zepto-swiggy-inst",
+  "title": "Google’s AI gets a shopping list: Zepto, Swiggy Instamart and bigbasket join Gemini - Indian Television Dot Com",
+  "summary": "Google’s AI gets a shopping list: Zepto, Swiggy Instamart and bigbasket join Gemini&nbsp;&nbsp;Indian Television Dot Com",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNckdBZE1fbjFNY3dqYUpEX3AtcFlISkQyNVBuS2Nva3RmX1hzYVNqSlpjdmJVT0Z3bkljdlRfaERoeUtXbmJMQzdvaUN1T0dndUQzSWN6SnU2aFlzaTQ0Q1RGSkZWb3JyanU2TlNtcEtHaFhjMGNjcm1Ra0JXWXhWdy1Od0VPajdSLXY4VjEtU0RJUV84VkZ1V0tndjdtd01FQjRoekhtUmRReHVqbGd6bkFUWmk?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-23T03:14:54+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-24T02:49:40.837620+00:00",
+  "updated_at": "2026-12-24T02:49:40.837865+00:00",
+  "history": [
+    {
+      "at": "2026-12-24T02:49:40.837623+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

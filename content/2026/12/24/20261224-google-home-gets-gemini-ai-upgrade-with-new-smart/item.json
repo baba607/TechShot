@@ -1,0 +1,31 @@
+{
+  "id": "20261224-google-home-gets-gemini-ai-upgrade-with-new-smart",
+  "title": "Google Home Gets Gemini AI Upgrade With New Smart Features - India Weekly",
+  "summary": "Google Home Gets Gemini AI Upgrade With New Smart Features&nbsp;&nbsp;India Weekly",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzNkNMVkh6bFZIaTV4bnUyN1NKcF85NnRsNVRCM1B1bzh0RDVNS2IyQTBvZU1ZVEtHM2V6Zm5Tako4VVdQbkhMcVpzNzFZcDBqcWFOdG1FR25MeDBTVTk0YTNJY3JBd0ViNloyT2s4OGIwMkFE?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-23T21:48:26+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-24T02:49:40.867525+00:00",
+  "updated_at": "2026-12-24T02:49:40.867760+00:00",
+  "history": [
+    {
+      "at": "2026-12-24T02:49:40.867528+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

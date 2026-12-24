@@ -1,0 +1,31 @@
+{
+  "id": "20261224-google-adds-connected-apps-to-ai-mode-and-gemini-i",
+  "title": "Google Adds Connected Apps to AI Mode and Gemini in India - Smartprix",
+  "summary": "Google Adds Connected Apps to AI Mode and Gemini in India&nbsp;&nbsp;Smartprix",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFk5NVllWHpwbFJZVW1RaEl4RWVMNVlNT3VGNjdaSVN4VkpadzJwaWxFT2VBSFpEc1JfZGNvdTVoRjl2NG5YODQzZ1VvSVZyZ1pZWXRlcDJVQnY2OWhMNktILXNDXzVHRHdFZlpXdlJkXzBreVo5Slpub3hybUpCX1JDUENFSFB3eWxTNkdSaFVHb3BB?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-23T16:45:58+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-24T02:49:40.852621+00:00",
+  "updated_at": "2026-12-24T02:49:40.852853+00:00",
+  "history": [
+    {
+      "at": "2026-12-24T02:49:40.852624+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
