@@ -15,9 +15,9 @@
       "date": "2026-12-22"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-23T00:31:29.586774+00:00",
-  "updated_at": "2026-12-23T00:52:25.387805+00:00",
+  "updated_at": "2026-12-24T15:51:12.502799+00:00",
   "history": [
     {
       "at": "2026-12-23T00:31:29.586792+00:00",
@@ -54,7 +54,213 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #145 success (final_video.mp4 on release reel-20261223-redmi-note-seventeen-aura-india-launch) + audio check pass 2026-12-23 (34.9s, mean -16.8dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-24T15:51:12.502794+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AnLZr3FXBmFLYF31wy2bnHF\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "ijGD4QmW43Q",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/ijGD4QmW43Q"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Redmi Note Seventeen Aura India Launch",
+      "related_keywords": [
+        "December 2026 announcement",
+        "Redmi Note 17 Aura",
+        "Note 17 Aura Edition",
+        "Camera Price Abhi Confirm",
+        "Curved Display Camera Price",
+        "Display Camera Price Abhi",
+        "Redmi Note phone",
+        "Red Rang Curved Display",
+        "Rang Curved Display Camera",
+        "Note Seventeen Aura Edition",
+        "Seventeen Aura Edition India",
+        "January Launch Green"
+      ],
+      "search_terms": [
+        "redmi note seventeen aura india launch",
+        "tum paisa phansane wale the",
+        "redmi note seventeen aura india launch price in india",
+        "redmi note 17 aura edition price",
+        "redmi note seventeen aura edition price",
+        "note 17 aura edition india price",
+        "december 2026 announcement price",
+        "december 2026 announcement",
+        "redmi note 17 aura",
+        "note 17 aura edition",
+        "camera price abhi confirm",
+        "curved display camera price"
+      ],
+      "entities": [
+        "Redmi Note 17 Aura Edition",
+        "Redmi Note Seventeen Aura Edition",
+        "Note 17 Aura Edition India",
+        "December 2026 announcement"
+      ],
+      "key_points": [
+        "Redmi Note Seventeen Aura Edition India me paanch January ko launch hoga",
+        "Green aur red rang confirm hain, dono me vegan leather back milega",
+        "Curved display bhi confirm hai, teaser me ek sau aath megapixel camera dikha hai",
+        "Price abhi official nahi, leak me paintees hazaar se upar ki baat hai",
+        "Final price launch par pata chalegi"
+      ],
+      "content_terms": [
+        "redmi",
+        "launch",
+        "note",
+        "aura",
+        "seventeen",
+        "price",
+        "confirm",
+        "january",
+        "green",
+        "red",
+        "rang",
+        "leather",
+        "back",
+        "curved",
+        "display",
+        "camera",
+        "abhi",
+        "tum",
+        "paisa",
+        "phansane",
+        "phone",
+        "sach",
+        "pehle",
+        "jaan",
+        "lo",
+        "edition",
+        "vegan",
+        "teaser",
+        "megapixel",
+        "dikha",
+        "leak",
+        "paintee",
+        "baat",
+        "final",
+        "pata",
+        "chalegi",
+        "17",
+        "sattai",
+        "22",
+        "december",
+        "2026",
+        "announcement",
+        "premium",
+        "company",
+        "ne",
+        "kiya",
+        "baaki",
+        "spec",
+        "tak",
+        "hi",
+        "dono",
+        "upar"
+      ],
+      "sources": [
+        "Gadgets 360",
+        "GSMArena"
+      ]
+    },
+    "main_keyword": "Redmi Note Seventeen Aura India Launch",
+    "related_keywords": [
+      "December 2026 announcement",
+      "Redmi Note 17 Aura",
+      "Note 17 Aura Edition",
+      "Camera Price Abhi Confirm",
+      "Curved Display Camera Price",
+      "Display Camera Price Abhi",
+      "Redmi Note phone",
+      "Red Rang Curved Display",
+      "Rang Curved Display Camera",
+      "Note Seventeen Aura Edition",
+      "Seventeen Aura Edition India",
+      "January Launch Green"
+    ],
+    "search_terms": [
+      "redmi note seventeen aura india launch",
+      "tum paisa phansane wale the",
+      "redmi note seventeen aura india launch price in india",
+      "redmi note 17 aura edition price",
+      "redmi note seventeen aura edition price",
+      "note 17 aura edition india price",
+      "december 2026 announcement price",
+      "december 2026 announcement",
+      "redmi note 17 aura",
+      "note 17 aura edition",
+      "camera price abhi confirm",
+      "curved display camera price"
+    ],
+    "youtube": {
+      "title": "Redmi Note Seventeen Aura India Launch | Redmi Note 17 Aura Edition, Redmi Note Seventeen Aura",
+      "description": "Redmi Note Seventeen Aura India Launch: Redmi Note 17 Aura Edition India me paanch January do hazaar sattais ko launch hoga (22 December 2026 announcement); green aur red rang me premium vegan leather back aur curved display company ne confirm kiya hai, teasers me ek sau aath megapixel camera dikha hai; price aur baaki specs abhi official nahi hain, leak me paintees se bayalis hazaar rupaye tak ki baat hai, final price launch par hi pata chalegi.\nIs video me December 2026 announcement, Redmi Note 17 Aura, Note 17 Aura Edition, Camera Price Abhi Confirm, Curved Display Camera Price par detail hai.\nTopics: redmi note seventeen aura india launch, tum paisa phansane wale the, redmi note seventeen aura india launch price in india, redmi note 17 aura edition price, redmi note seventeen aura edition price, note 17 aura edition india price.\nSources: Gadgets 360, GSMArena.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#RedmiNoteSeventeenAuraIndiaLaunch #RedmiNote17AuraEdition #Note17AuraEditionIndia #CameraPriceAbhiConfirm",
+      "tags": [
+        "redmi note seventeen aura india launch",
+        "december 2026 announcement",
+        "redmi note 17 aura",
+        "note 17 aura edition",
+        "camera price abhi confirm",
+        "curved display camera price",
+        "display camera price abhi",
+        "redmi note phone",
+        "red rang curved display",
+        "rang curved display camera",
+        "note seventeen aura edition",
+        "seventeen aura edition india",
+        "january launch green",
+        "tum paisa phansane wale the",
+        "redmi note seventeen aura india launch price in india"
+      ],
+      "hashtags": [
+        "#RedmiNoteSeventeenAuraIndiaLaunch",
+        "#RedmiNote17AuraEdition",
+        "#Note17AuraEditionIndia",
+        "#CameraPriceAbhiConfirm"
+      ]
+    },
+    "instagram": {
+      "caption": "Redmi Note Seventeen Aura India Launch\n\nTum paisa phansane wale the? Redmi Note phone ka sach pehle jaan lo!\n\n• Redmi Note Seventeen Aura Edition India me paanch January ko launch hoga\n\n• Green aur red rang confirm hain, dono me vegan leather back milega\n\n• Curved display bhi confirm hai, teaser me ek sau aath megapixel camera dikha hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#RedmiNoteSeventeenAuraIndiaLaunch #RedmiNote17AuraEdition #RedmiNoteSeventeenAuraEdition #Note17AuraEditionIndia #December2026Announcement #CameraPriceAbhiConfirm #CurvedDisplayCameraPrice #DisplayCameraPriceAbhi #RedmiNotePhone #RedRangCurvedDisplay",
+      "hashtags": [
+        "#RedmiNoteSeventeenAuraIndiaLaunch",
+        "#RedmiNote17AuraEdition",
+        "#RedmiNoteSeventeenAuraEdition",
+        "#Note17AuraEditionIndia",
+        "#December2026Announcement",
+        "#CameraPriceAbhiConfirm",
+        "#CurvedDisplayCameraPrice",
+        "#DisplayCameraPriceAbhi",
+        "#RedmiNotePhone",
+        "#RedRangCurvedDisplay"
+      ]
+    },
+    "facebook": {
+      "description": "Redmi Note Seventeen Aura India Launch — Redmi Note 17 Aura Edition India me paanch January do hazaar sattais ko launch hoga (22 December 2026 announcement); green aur red rang me premium vegan leather back aur curved display company ne confirm kiya hai, teasers me ek sau aath megapixel camera dikha hai; price aur baaki specs abhi official nahi hain, leak me paintees se bayalis hazaar rupaye tak ki baat hai, final price launch par hi pata chalegi.\n\nGreen aur red rang confirm hain, dono me vegan leather back milega Curved display bhi confirm hai, teaser me ek sau aath megapixel camera dikha hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#RedmiNoteSeventeenAuraIndiaLaunch #RedmiNoteSeventeenAuraEdition #December2026Announcement #RedmiNote17AuraEdition #Note17AuraEditionIndia",
+      "hashtags": [
+        "#RedmiNoteSeventeenAuraIndiaLaunch",
+        "#RedmiNoteSeventeenAuraEdition",
+        "#December2026Announcement",
+        "#RedmiNote17AuraEdition",
+        "#Note17AuraEditionIndia"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-24T15:51:10.157453+00:00"
+  }
 }
