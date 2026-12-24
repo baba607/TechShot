@@ -15,9 +15,9 @@
       "date": "2026-12-22"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-23T00:31:20.637456+00:00",
-  "updated_at": "2026-12-23T00:52:25.376636+00:00",
+  "updated_at": "2026-12-24T10:48:32.125372+00:00",
   "history": [
     {
       "at": "2026-12-23T00:31:20.637471+00:00",
@@ -54,7 +54,215 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #144 success (final_video.mp4 on release reel-20261223-gemini-chatgpt-chat-import-india) + audio check pass 2026-12-23 (34.4s, mean -17.6dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-24T10:48:32.125365+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AtLzP57XRXLo8E8F1rIFNK5\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "WsAL5yaKKFs",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/WsAL5yaKKFs"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Gemini ChatGPT Chat Import India",
+      "related_keywords": [
+        "Google Gemini",
+        "December 2026 report",
+        "GB tak chalegi",
+        "Aayegi Zip File Upload",
+        "free import hongi",
+        "hui ZIP file upload",
+        "chat history import",
+        "project files import",
+        "Photos Files",
+        "text chats aati",
+        "Import memory",
+        "memory summary paste"
+      ],
+      "search_terms": [
+        "gemini chatgpt chat import india",
+        "gemini chatgpt chat import india price",
+        "google gemini price",
+        "december 2026 report price",
+        "gb tak chalegi price",
+        "google gemini",
+        "december 2026 report",
+        "gb tak chalegi",
+        "aayegi zip file upload",
+        "free import hongi",
+        "hui zip file upload",
+        "chat history import"
+      ],
+      "entities": [
+        "Google Gemini",
+        "December 2026 report",
+        "GB tak chalegi"
+      ],
+      "key_points": [
+        "Google ka ye free feature atharah saal se upar ke users ke liye hai, Personalisation on rakho",
+        "Settings me Import memory to Gemini kholo",
+        "Purana assistant tumhari pasand ka summary banayega, wo paste kar do",
+        "Ya chat history ki ZIP file upload karo, paanch GB tak chalegi",
+        "Dhyaan rahe, sirf text chats aayengi, photos aur files nahi"
+      ],
+      "content_terms": [
+        "import",
+        "chat",
+        "gemini",
+        "chatgpt",
+        "file",
+        "memory",
+        "setting",
+        "zip",
+        "upload",
+        "tumhare",
+        "phone",
+        "hongi",
+        "galti",
+        "pasand",
+        "aayengi",
+        "photo",
+        "google",
+        "history",
+        "feature",
+        "saal",
+        "upar",
+        "user",
+        "personalisation",
+        "summary",
+        "paste",
+        "ya",
+        "assistant",
+        "gb",
+        "tak",
+        "text",
+        "aayegi",
+        "claude",
+        "saved",
+        "sakti",
+        "22",
+        "december",
+        "2026",
+        "report",
+        "jinka",
+        "purane",
+        "export",
+        "hui",
+        "aati",
+        "image",
+        "project",
+        "hote",
+        "rakho",
+        "kholo",
+        "purana",
+        "tumhari",
+        "banayega",
+        "wo",
+        "chalegi",
+        "dhyaan",
+        "rahe"
+      ],
+      "sources": [
+        "India TV News",
+        "The Mainstream"
+      ]
+    },
+    "main_keyword": "Gemini ChatGPT Chat Import India",
+    "related_keywords": [
+      "Google Gemini",
+      "December 2026 report",
+      "GB tak chalegi",
+      "Aayegi Zip File Upload",
+      "free import hongi",
+      "hui ZIP file upload",
+      "chat history import",
+      "project files import",
+      "Photos Files",
+      "text chats aati",
+      "Import memory",
+      "memory summary paste"
+    ],
+    "search_terms": [
+      "gemini chatgpt chat import india",
+      "gemini chatgpt chat import india price",
+      "google gemini price",
+      "december 2026 report price",
+      "gb tak chalegi price",
+      "google gemini",
+      "december 2026 report",
+      "gb tak chalegi",
+      "aayegi zip file upload",
+      "free import hongi",
+      "hui zip file upload",
+      "chat history import"
+    ],
+    "youtube": {
+      "title": "Gemini ChatGPT Chat Import India | Google Gemini, December 2026 report, GB tak chalegi",
+      "description": "Gemini ChatGPT Chat Import India: Google Gemini me ab ChatGPT aur Claude se saved memory aur chat history import ho sakti hai (22 December 2026 report); feature free hai, atharah saal se upar ke users ke liye hai jinka Personalisation on hai; Settings me Import memory to Gemini se memory summary paste karein ya purane assistant se export ki hui ZIP file upload karein, paanch GB tak; sirf text chats aati hain, images, files aur project files import nahi hote.\nIs video me Google Gemini, December 2026 report, GB tak chalegi, Aayegi Zip File Upload, free import hongi par detail hai.\nTopics: gemini chatgpt chat import india, gemini chatgpt chat import india price, google gemini price, december 2026 report price, gb tak chalegi price, google gemini.\nSources: India TV News, The Mainstream.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#GeminiChatGptChatImportIndia #GoogleGemini #GBTakChalegi #FreeImportHongi",
+      "tags": [
+        "gemini chatgpt chat import india",
+        "google gemini",
+        "december 2026 report",
+        "gb tak chalegi",
+        "aayegi zip file upload",
+        "free import hongi",
+        "hui zip file upload",
+        "chat history import",
+        "project files import",
+        "photos files",
+        "text chats aati",
+        "import memory",
+        "memory summary paste",
+        "gemini chatgpt chat import india price",
+        "google gemini price"
+      ],
+      "hashtags": [
+        "#GeminiChatGptChatImportIndia",
+        "#GoogleGemini",
+        "#GBTakChalegi",
+        "#FreeImportHongi"
+      ]
+    },
+    "instagram": {
+      "caption": "Gemini ChatGPT Chat Import India\n\nTumhare phone ki ChatGPT chats Gemini me free import hongi, galti mat karna!\n\n• Google ka ye free feature atharah saal se upar ke users ke liye hai, Personalisation on rakho\n\n• Settings me Import memory to Gemini kholo\n\n• Purana assistant tumhari pasand ka summary banayega, wo paste kar do\n\nAapka pick kaunsa hai? Comment me batao.\n\n#GeminiChatGptChatImportIndia #GoogleGemini #December2026Report #GBTakChalegi #AayegiZipFileUpload #FreeImportHongi #HuiZipFileUpload #ChatHistoryImport #ProjectFilesImport #PhotosFiles",
+      "hashtags": [
+        "#GeminiChatGptChatImportIndia",
+        "#GoogleGemini",
+        "#December2026Report",
+        "#GBTakChalegi",
+        "#AayegiZipFileUpload",
+        "#FreeImportHongi",
+        "#HuiZipFileUpload",
+        "#ChatHistoryImport",
+        "#ProjectFilesImport",
+        "#PhotosFiles"
+      ]
+    },
+    "facebook": {
+      "description": "Gemini ChatGPT Chat Import India — Google Gemini me ab ChatGPT aur Claude se saved memory aur chat history import ho sakti hai (22 December 2026 report); feature free hai, atharah saal se upar ke users ke liye hai jinka Personalisation on hai; Settings me Import memory to Gemini se memory summary paste karein ya purane assistant se export ki hui ZIP file upload karein, paanch GB tak; sirf text chats aati hain, images, files aur project files import nahi hote.\n\nSettings me Import memory to Gemini kholo Purana assistant tumhari pasand ka summary banayega, wo paste kar do\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#GeminiChatGptChatImportIndia #December2026Report #AayegiZipFileUpload #GoogleGemini #GBTakChalegi",
+      "hashtags": [
+        "#GeminiChatGptChatImportIndia",
+        "#December2026Report",
+        "#AayegiZipFileUpload",
+        "#GoogleGemini",
+        "#GBTakChalegi"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-24T10:48:29.931160+00:00"
+  }
 }
