@@ -15,9 +15,9 @@
       "date": "2026-12-22"
     }
   ],
-  "status": "SCRIPT_READY",
+  "status": "APPROVED",
   "created_at": "2026-12-23T00:31:29.586774+00:00",
-  "updated_at": "2026-12-23T00:31:29.588806+00:00",
+  "updated_at": "2026-12-23T00:52:25.387805+00:00",
   "history": [
     {
       "at": "2026-12-23T00:31:29.586792+00:00",
@@ -36,6 +36,24 @@
       "from": "VERIFIED",
       "to": "SCRIPT_READY",
       "note": "Script written — ready to build."
+    },
+    {
+      "at": "2026-12-23T00:52:25.378507+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "CI build #145 success (final_video.mp4 on release reel-20261223-redmi-note-seventeen-aura-india-launch) + audio check pass 2026-12-23 (34.9s, mean -16.8dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-23T00:52:25.381376+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "CI build #145 success (final_video.mp4 on release reel-20261223-redmi-note-seventeen-aura-india-launch) + audio check pass 2026-12-23 (34.9s, mean -16.8dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-23T00:52:25.387791+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "CI build #145 success (final_video.mp4 on release reel-20261223-redmi-note-seventeen-aura-india-launch) + audio check pass 2026-12-23 (34.9s, mean -16.8dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
     }
   ],
   "publish": {}
