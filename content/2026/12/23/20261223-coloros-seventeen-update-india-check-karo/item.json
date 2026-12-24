@@ -15,9 +15,9 @@
       "date": "2026-12-22"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-23T00:31:29.589277+00:00",
-  "updated_at": "2026-12-23T00:52:25.394804+00:00",
+  "updated_at": "2026-12-24T19:38:10.734936+00:00",
   "history": [
     {
       "at": "2026-12-23T00:31:29.589284+00:00",
@@ -54,7 +54,215 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #146 success (final_video.mp4 on release reel-20261223-coloros-seventeen-update-india-check-karo) + audio check pass 2026-12-23 (34.4s, mean -16.3dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-24T19:38:10.734930+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A57VkLvvzTKFqHp7pZH0xTu\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "a_NSWMaZYrU",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/a_NSWMaZYrU"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "ColorOS Seventeen Update India Check Karo",
+      "related_keywords": [
+        "Tumhara OPPO OnePlus",
+        "OPPO Reno Thirteen",
+        "OnePlus Twelve",
+        "Nord Five",
+        "Software Update",
+        "ColorOS 17 update India",
+        "Raha AI Notes Organise",
+        "OPPO OnePlus phone tez",
+        "Mil Raha AI Notes",
+        "AI Notes Organise Karega",
+        "AI Mind Space notes",
+        "Bada Update Aaya Reno"
+      ],
+      "search_terms": [
+        "coloros seventeen update india check karo",
+        "tumhara oppo oneplus phone tez hoga ya galti hogi",
+        "tumhara oppo oneplus",
+        "oppo reno thirteen",
+        "oneplus twelve",
+        "nord five",
+        "software update",
+        "coloros 17 update india",
+        "raha ai notes organise",
+        "oppo oneplus phone tez"
+      ],
+      "entities": [
+        "Tumhara OPPO OnePlus",
+        "OPPO Reno Thirteen",
+        "OnePlus Twelve",
+        "Nord Five",
+        "Software Update",
+        "Raha AI Notes Organise Karega",
+        "Mil Raha AI Notes Organise",
+        "AI Notes Organise Karega Settings",
+        "ColorOS 17 update India",
+        "update India me December 2026",
+        "India me December 2026 batch"
+      ],
+      "key_points": [
+        "ColorOS Seventeen ka December batch India me chal raha hai",
+        "OPPO Reno Thirteen aur K Thirteen phones list me hain, OnePlus Twelve R, Eleven aur Nord Five ko bhi mil raha hai",
+        "AI Mind Space notes aur photos organise karega, AI Mind Pilot jaankari dhundhne me madad karega",
+        "Update batch me aata hai, Settings me Software Update check karo"
+      ],
+      "content_terms": [
+        "check",
+        "coloro",
+        "oneplu",
+        "seventeen",
+        "oppo",
+        "phone",
+        "ai",
+        "raha",
+        "batch",
+        "reno",
+        "thirteen",
+        "list",
+        "mind",
+        "note",
+        "organise",
+        "setting",
+        "december",
+        "serie",
+        "karega",
+        "tumhara",
+        "tez",
+        "ya",
+        "galti",
+        "sach",
+        "2026",
+        "karta",
+        "mil",
+        "twelve",
+        "eleven",
+        "nord",
+        "five",
+        "aata",
+        "space",
+        "pilot",
+        "jaankari",
+        "dhundhne",
+        "madad",
+        "software",
+        "naya",
+        "bada",
+        "aaya",
+        "17",
+        "aa",
+        "21",
+        "22",
+        "report",
+        "jaise",
+        "isliye",
+        "sabko",
+        "image",
+        "chal",
+        "photo"
+      ],
+      "sources": [
+        "PCQuest",
+        "Cashify"
+      ]
+    },
+    "main_keyword": "ColorOS Seventeen Update India Check Karo",
+    "related_keywords": [
+      "Tumhara OPPO OnePlus",
+      "OPPO Reno Thirteen",
+      "OnePlus Twelve",
+      "Nord Five",
+      "Software Update",
+      "ColorOS 17 update India",
+      "Raha AI Notes Organise",
+      "OPPO OnePlus phone tez",
+      "Mil Raha AI Notes",
+      "AI Notes Organise Karega",
+      "AI Mind Space notes",
+      "Bada Update Aaya Reno"
+    ],
+    "search_terms": [
+      "coloros seventeen update india check karo",
+      "tumhara oppo oneplus phone tez hoga ya galti hogi",
+      "tumhara oppo oneplus",
+      "oppo reno thirteen",
+      "oneplus twelve",
+      "nord five",
+      "software update",
+      "coloros 17 update india",
+      "raha ai notes organise",
+      "oppo oneplus phone tez"
+    ],
+    "youtube": {
+      "title": "ColorOS Seventeen Update India Check Karo | Tumhara OPPO OnePlus, OPPO Reno Thirteen, OnePlus Twelve",
+      "description": "ColorOS Seventeen Update India Check Karo: OPPO aur OnePlus phones ke liye ColorOS 17 update India me December 2026 batch me aa raha hai (21-22 December 2026 reports); OPPO Reno Thirteen aur K Thirteen series aur OnePlus Twelve R, Eleven aur Nord Five jaise phones list me hain; update batch me aata hai isliye sabko ek saath nahi milega; AI Mind Space notes aur images organise karta hai, AI Mind Pilot jaankari dhundhne me madad karta hai; Settings me Software Update se check karein.\nIs video me Tumhara OPPO OnePlus, OPPO Reno Thirteen, OnePlus Twelve, Nord Five, Software Update par detail hai.\nTopics: coloros seventeen update india check karo, tumhara oppo oneplus phone tez hoga ya galti hogi, tumhara oppo oneplus, oppo reno thirteen, oneplus twelve, nord five.\nSources: PCQuest, Cashify.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#ColorOsSeventeenUpdateIndiaCheck #TumharaOppoOnePlus #NordFive #RahaAINotesOrganiseKarega",
+      "tags": [
+        "coloros seventeen update india check karo",
+        "tumhara oppo oneplus",
+        "oppo reno thirteen",
+        "oneplus twelve",
+        "nord five",
+        "software update",
+        "coloros 17 update india",
+        "raha ai notes organise",
+        "oppo oneplus phone tez",
+        "mil raha ai notes",
+        "ai notes organise karega",
+        "ai mind space notes",
+        "bada update aaya reno",
+        "tumhara oppo oneplus phone tez hoga ya galti hogi",
+        "raha ai notes organise karega"
+      ],
+      "hashtags": [
+        "#ColorOsSeventeenUpdateIndiaCheck",
+        "#TumharaOppoOnePlus",
+        "#NordFive",
+        "#RahaAINotesOrganiseKarega"
+      ]
+    },
+    "instagram": {
+      "caption": "ColorOS Seventeen Update India Check Karo\n\nTumhara OPPO OnePlus phone tez hoga ya galti hogi? Update ka sach dekho!\n\n• ColorOS Seventeen ka December batch India me chal raha hai\n\n• OPPO Reno Thirteen aur K Thirteen phones list me hain, OnePlus Twelve R, Eleven aur Nord Five ko bhi mil raha hai\n\n• AI Mind Space notes aur photos organise karega, AI Mind Pilot jaankari dhundhne me madad karega\n\nAapka pick kaunsa hai? Comment me batao.\n\n#ColorOsSeventeenUpdateIndiaCheck #TumharaOppoOnePlus #OppoRenoThirteen #NordFive #SoftwareUpdate #RahaAINotesOrganiseKarega #MilRahaAINotesOrganise #AINotesOrganiseKaregaSettings #UpdateIndiaDecember2026 #IndiaDecember2026Batch",
+      "hashtags": [
+        "#ColorOsSeventeenUpdateIndiaCheck",
+        "#TumharaOppoOnePlus",
+        "#OppoRenoThirteen",
+        "#NordFive",
+        "#SoftwareUpdate",
+        "#RahaAINotesOrganiseKarega",
+        "#MilRahaAINotesOrganise",
+        "#AINotesOrganiseKaregaSettings",
+        "#UpdateIndiaDecember2026",
+        "#IndiaDecember2026Batch"
+      ]
+    },
+    "facebook": {
+      "description": "ColorOS Seventeen Update India Check Karo — OPPO aur OnePlus phones ke liye ColorOS 17 update India me December 2026 batch me aa raha hai (21-22 December 2026 reports); OPPO Reno Thirteen aur K Thirteen series aur OnePlus Twelve R, Eleven aur Nord Five jaise phones list me hain; update batch me aata hai isliye sabko ek saath nahi milega; AI Mind Space notes aur images organise karta hai, AI Mind Pilot jaankari dhundhne me madad karta hai; Settings me Software Update se check karein.\n\nOPPO Reno Thirteen aur K Thirteen phones list me hain, OnePlus Twelve R, Eleven aur Nord Five ko bhi mil raha hai AI Mind Space notes aur photos organise karega, AI Mind Pilot jaankari dhundhne me madad karega\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#ColorOsSeventeenUpdateIndiaCheck #OppoRenoThirteen #SoftwareUpdate #TumharaOppoOnePlus #NordFive",
+      "hashtags": [
+        "#ColorOsSeventeenUpdateIndiaCheck",
+        "#OppoRenoThirteen",
+        "#SoftwareUpdate",
+        "#TumharaOppoOnePlus",
+        "#NordFive"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-24T19:38:08.048953+00:00"
+  }
 }
