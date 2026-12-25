@@ -1,0 +1,31 @@
+{
+  "id": "20261225-chatgpt-has-over-1-2-billion-weekly-users-with-ind",
+  "title": "ChatGPT has over 1.2 billion weekly users, with India its largest market: OpenAI - The New Indian Express",
+  "summary": "ChatGPT has over 1.2 billion weekly users, with India its largest market: OpenAI&nbsp;&nbsp;The New Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVNINGlybkprLWo2OEcyLUJzSVBUQ3MxU1ZnV2dobDBPVkl1UW52cVZXY1RiR2lLTk16QWdFVDFDMHBYRnRhMHJKYjVGYkV1WjAyNUFyZkZnYW10djV5V3lLcW9Db1d4NlhsN2IzcjV0VGg5dUNvSXY4cDBqNVFLMkdsS1JzaC1DcFZkUEZMMk5WVG9USHhuUUdtdzNoNWV1cEFDa3MzWFlvM29PQzQzQ3dqUzdhN181UDhlbUg2ajdSc1FjQkdqVjBRb9IB2AFBVV95cUxNV1VFZ0xSNFUxcDA0TFFGMjE2VXNDVllpLWhPZ1h6aTBuU1JIdlozNnQ2Um1ISTd3QnFmQ1YzYms0eFZkUkhVRXhhMW1rWFNQNGRKcTNDenNqRmxldXZvSnVhdFdCeTRQSmZKNzlPZ1R3UFhSWl9WdU5WLVhhc3BjX1h3WEptTkpYb2pQQ3NjY1E4bDNyMk54QU5HTmpFNDRjUWRvYW42QTJFcEhCTXdickItMUpxMXFBODRpb3dVUG5qWktpZEJnSU1YZzNSTUE2bmdmZ0JCWlE?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-21T20:09:15+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-25T02:41:04.468087+00:00",
+  "updated_at": "2026-12-25T02:41:04.468387+00:00",
+  "history": [
+    {
+      "at": "2026-12-25T02:41:04.468091+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

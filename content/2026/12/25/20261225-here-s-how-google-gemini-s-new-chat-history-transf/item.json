@@ -1,0 +1,31 @@
+{
+  "id": "20261225-here-s-how-google-gemini-s-new-chat-history-transf",
+  "title": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users - Mashable India",
+  "summary": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users&nbsp;&nbsp;Mashable India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSzBaQjRZN2JsMEVpS1dvNHF6Q2laYTBwMEpaWlpDdmpCZDREZGY4SFBEUGxJaUdsUkJoV3J1bWdhOUZVaHZzcjBuMVFLNFdHcHg1dEpvM3p5VG9sOE0wbmEwVTJyMGxIeTY1Wko1c25tZWh4cEtnZFBieEMteEt4SXp3Zy1Vc2hzUVAzVkZFU0Nhdl9IaGtseWRDeXNFWmEyMnJuTTc1Q0swcTNqN1VJWDA5V2pmWlE3VzZaSnpnbFdXTmgwMmtIaA?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-22T04:32:31+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-25T02:41:04.402130+00:00",
+  "updated_at": "2026-12-25T02:41:04.402518+00:00",
+  "history": [
+    {
+      "at": "2026-12-25T02:41:04.402134+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
