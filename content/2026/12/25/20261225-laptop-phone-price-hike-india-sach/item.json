@@ -1,0 +1,46 @@
+{
+  "id": "20261225-laptop-phone-price-hike-india-sach",
+  "title": "Laptop Phone Price Hike India Sach",
+  "summary": "Techarc report (1097 products tracked) ke hisaab se October 2025 se October 2026 tak India me smartphone prices lagbhag satrah percent aur laptop saadhe terah percent badhe; sabse saste laptop bees percent se zyada badhe; wajah global memory chip kami aur AI data centre demand hai; 2027 me badhotri dheere hone ka andaaz hai, sasta hona mushkil hai.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Techarc — Memflation splits India's device market smartphone prices up 16.6 percent",
+      "url": "https://techarcinsights.com/announcements/memflation-splits-indias-device-market-smartphone-prices-up-16-6-in-a-year-while-earbuds-and-appliances-keep-getting-cheaper/",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "The Hindu — Smartphone prices surged around 17 percent laptops rose 13.5 percent",
+      "url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Economic Times — Smartphones laptops get costlier as memory crunch reshapes market",
+      "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/smartphones-laptops-get-costlier-as-memory-crunch-reshapes-indias-consumer-electronics-market/articleshow/136266683.cms",
+      "date": "2026-11-29"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-25T00:30:19.484122+00:00",
+  "updated_at": "2026-12-25T00:30:19.484122+00:00",
+  "history": [
+    {
+      "at": "2026-12-25T00:30:19.484122+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (25 Dec morning prep; scan SCRIPT_READY absent on origin/main, Dec 24 drafts duplicate Google/Gemini)."
+    },
+    {
+      "at": "2026-12-25T00:30:19.484122+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2+ sources (25 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-25T00:30:19.484122+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
