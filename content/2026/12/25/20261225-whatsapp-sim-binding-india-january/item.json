@@ -20,9 +20,9 @@
       "date": "2026-12-24"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-25T00:30:19.484122+00:00",
-  "updated_at": "2026-12-25T01:26:56.972133+00:00",
+  "updated_at": "2026-12-25T19:25:04.438446+00:00",
   "history": [
     {
       "at": "2026-12-25T00:30:19.484122+00:00",
@@ -59,6 +59,191 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI build #148 success (final_video.mp4 on release reel-20261225-whatsapp-sim-binding-india-january) + audio check pass 2026-12-25 (31.4s, mean -17.0dB, no silence >0.8s, transcript order hook-items-CTA last, numbers as words, first/last frame not black)"
+    },
+    {
+      "at": "2026-12-25T19:25:04.438439+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
-  ]
+  ],
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "WhatsApp SIM Binding India January",
+      "related_keywords": [
+        "bina SIM WhatsApp band",
+        "Whatsapp Sim Check Karega",
+        "Niyam Whatsapp Sim Check",
+        "Check Karega Sim Permission",
+        "baar baar check karega",
+        "Account phir SIM permission",
+        "setting abhi check",
+        "SIM nikala ya badla",
+        "phir SIM permission de",
+        "SIM permission de dein",
+        "purane account ekdum band",
+        "Pehle Warning Milegi"
+      ],
+      "search_terms": [
+        "whatsapp sim binding india january",
+        "bina sim whatsapp band",
+        "whatsapp sim check karega",
+        "niyam whatsapp sim check",
+        "check karega sim permission",
+        "baar baar check karega",
+        "account phir sim permission",
+        "setting abhi check",
+        "sim nikala ya badla"
+      ],
+      "entities": [
+        "SIM binding ek January 2027",
+        "January 2027 se lagu"
+      ],
+      "key_points": [
+        "India me SIM binding ek January do hazaar sattais se lagu hoga",
+        "WhatsApp phone me wahi SIM hai ya nahi, baar baar check karega",
+        "SIM nikala ya badla, to WhatsApp me dikkat aa sakti hai",
+        "Settings me Account, phir SIM permission de do",
+        "Purane account ekdum band nahi honge, pehle warning milegi"
+      ],
+      "content_terms": [
+        "sim",
+        "whatsapp",
+        "january",
+        "binding",
+        "band",
+        "check",
+        "bina",
+        "setting",
+        "ya",
+        "baar",
+        "karega",
+        "account",
+        "permission",
+        "pehle",
+        "warning",
+        "sakta",
+        "abhi",
+        "milegi",
+        "lagu",
+        "phone",
+        "nikala",
+        "badla",
+        "dikkat",
+        "aa",
+        "sakti",
+        "phir",
+        "de",
+        "purane",
+        "ekdum",
+        "honge",
+        "niyam",
+        "2027",
+        "registered",
+        "dein",
+        "mauka",
+        "sattai",
+        "wahi"
+      ],
+      "sources": [
+        "Moneycontrol",
+        "Times of India",
+        "Digit"
+      ]
+    },
+    "main_keyword": "WhatsApp SIM Binding India January",
+    "related_keywords": [
+      "bina SIM WhatsApp band",
+      "Whatsapp Sim Check Karega",
+      "Niyam Whatsapp Sim Check",
+      "Check Karega Sim Permission",
+      "baar baar check karega",
+      "Account phir SIM permission",
+      "setting abhi check",
+      "SIM nikala ya badla",
+      "phir SIM permission de",
+      "SIM permission de dein",
+      "purane account ekdum band",
+      "Pehle Warning Milegi"
+    ],
+    "search_terms": [
+      "whatsapp sim binding india january",
+      "bina sim whatsapp band",
+      "whatsapp sim check karega",
+      "niyam whatsapp sim check",
+      "check karega sim permission",
+      "baar baar check karega",
+      "account phir sim permission",
+      "setting abhi check",
+      "sim nikala ya badla"
+    ],
+    "youtube": {
+      "title": "WhatsApp SIM Binding India January | SIM binding ek January 2027, January 2027 se lagu, bina SIM",
+      "description": "WhatsApp SIM Binding India January: India me SIM binding ek January 2027 se lagu hoga; WhatsApp phone me registered SIM hai ya nahi baar baar check karega, SIM nikala ya badla to dikkat aa sakti hai; Settings me Account phir SIM permission de dein; purane account ekdum band nahi honge, pehle warning aur mauka milega.\nIs video me bina SIM WhatsApp band, Whatsapp Sim Check Karega, Niyam Whatsapp Sim Check, Check Karega Sim Permission, baar baar check karega par detail hai.\nTopics: whatsapp sim binding india january, bina sim whatsapp band, whatsapp sim check karega, niyam whatsapp sim check, check karega sim permission, baar baar check karega.\nSources: Moneycontrol, Times of India, Digit.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#WhatsAppSimBindingIndiaJanuary #SimBindingJanuary2027 #BinaSimWhatsAppBand #NiyamWhatsappSimCheck",
+      "tags": [
+        "whatsapp sim binding india january",
+        "bina sim whatsapp band",
+        "whatsapp sim check karega",
+        "niyam whatsapp sim check",
+        "check karega sim permission",
+        "baar baar check karega",
+        "account phir sim permission",
+        "setting abhi check",
+        "sim nikala ya badla",
+        "phir sim permission de",
+        "sim permission de dein",
+        "purane account ekdum band",
+        "pehle warning milegi",
+        "sim binding ek january 2027",
+        "january 2027 se lagu"
+      ],
+      "hashtags": [
+        "#WhatsAppSimBindingIndiaJanuary",
+        "#SimBindingJanuary2027",
+        "#BinaSimWhatsAppBand",
+        "#NiyamWhatsappSimCheck"
+      ]
+    },
+    "instagram": {
+      "caption": "WhatsApp SIM Binding India January\n\nEk January se bina SIM WhatsApp band ho sakta hai, ye setting abhi check karo!\n\n• India me SIM binding ek January do hazaar sattais se lagu hoga\n\n• WhatsApp phone me wahi SIM hai ya nahi, baar baar check karega\n\n• SIM nikala ya badla, to WhatsApp me dikkat aa sakti hai\n\nAapka pick kaunsa hai? Comment me batao.\n\n#WhatsAppSimBindingIndiaJanuary #SimBindingJanuary2027 #January2027Lagu #BinaSimWhatsAppBand #WhatsappSimCheckKarega #NiyamWhatsappSimCheck #CheckKaregaSimPermission #BaarBaarCheckKarega #AccountPhirSimPermission #SettingAbhiCheck",
+      "hashtags": [
+        "#WhatsAppSimBindingIndiaJanuary",
+        "#SimBindingJanuary2027",
+        "#January2027Lagu",
+        "#BinaSimWhatsAppBand",
+        "#WhatsappSimCheckKarega",
+        "#NiyamWhatsappSimCheck",
+        "#CheckKaregaSimPermission",
+        "#BaarBaarCheckKarega",
+        "#AccountPhirSimPermission",
+        "#SettingAbhiCheck"
+      ]
+    },
+    "facebook": {
+      "description": "WhatsApp SIM Binding India January — India me SIM binding ek January 2027 se lagu hoga; WhatsApp phone me registered SIM hai ya nahi baar baar check karega, SIM nikala ya badla to dikkat aa sakti hai; Settings me Account phir SIM permission de dein; purane account ekdum band nahi honge, pehle warning aur mauka milega.\n\nWhatsApp phone me wahi SIM hai ya nahi, baar baar check karega SIM nikala ya badla, to WhatsApp me dikkat aa sakti hai\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#WhatsAppSimBindingIndiaJanuary #January2027Lagu #WhatsappSimCheckKarega #SimBindingJanuary2027 #BinaSimWhatsAppBand",
+      "hashtags": [
+        "#WhatsAppSimBindingIndiaJanuary",
+        "#January2027Lagu",
+        "#WhatsappSimCheckKarega",
+        "#SimBindingJanuary2027",
+        "#BinaSimWhatsAppBand"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-25T19:25:02.265044+00:00"
+  },
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AJocZBW4wZXdjnGdZ8fqRK3\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "rOVyfHsK2hI",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/rOVyfHsK2hI"
+    }
+  }
 }
