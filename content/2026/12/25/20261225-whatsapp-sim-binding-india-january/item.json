@@ -1,0 +1,46 @@
+{
+  "id": "20261225-whatsapp-sim-binding-india-january",
+  "title": "WhatsApp SIM Binding India January",
+  "summary": "India me SIM binding ek January 2027 se lagu hoga; WhatsApp phone me registered SIM hai ya nahi baar baar check karega, SIM nikala ya badla to dikkat aa sakti hai; Settings me Account phir SIM permission de dein; purane account ekdum band nahi honge, pehle warning aur mauka milega.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Moneycontrol — WhatsApp begins SIM binding rollout ahead of Jan 1 deadline",
+      "url": "https://www.moneycontrol.com/news/telecom/whatsapp-begins-sim-binding-rollout-ahead-of-jan-1-deadline-asks-users-to-verify-registered-sim-cards-14106768.html",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Times of India — WhatsApp starts SIM checks in India as SIM binding goes into effect from January 1",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/whatsapp-starts-sim-checks-in-india-as-sim-binding-goes-into-effect-from-january-1-users-get-sim-check-required-alert-saying-if-you-remove-or-replace-it-you-may-not-/articleshow/136976540.cms",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Digit — SIM binding rules from 2027 questions answered",
+      "url": "https://www.digit.in/features/general/sim-binding-rules-from-2027-all-your-questions-around-sim-removal-linked-devices-scam-protection-and-more-answered.html/amp/",
+      "date": "2026-12-24"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-25T00:30:19.484122+00:00",
+  "updated_at": "2026-12-25T00:30:19.484122+00:00",
+  "history": [
+    {
+      "at": "2026-12-25T00:30:19.484122+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by research/news (25 Dec morning prep; scan SCRIPT_READY absent on origin/main, Dec 24 drafts duplicate Google/Gemini)."
+    },
+    {
+      "at": "2026-12-25T00:30:19.484122+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2+ sources (25 Dec morning prep; variety pick)."
+    },
+    {
+      "at": "2026-12-25T00:30:19.484122+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
