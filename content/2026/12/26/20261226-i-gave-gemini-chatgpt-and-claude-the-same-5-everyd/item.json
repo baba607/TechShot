@@ -1,0 +1,31 @@
+{
+  "id": "20261226-i-gave-gemini-chatgpt-and-claude-the-same-5-everyd",
+  "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better - Android Police",
+  "summary": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better&nbsp;&nbsp;Android Police",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-25T13:45:10+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-26T02:28:25.779666+00:00",
+  "updated_at": "2026-12-26T02:28:25.780244+00:00",
+  "history": [
+    {
+      "at": "2026-12-26T02:28:25.779672+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

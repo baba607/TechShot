@@ -1,0 +1,31 @@
+{
+  "id": "20261226-exclusive-india-is-chatgpt-s-biggest-market-and-op",
+  "title": "[Exclusive] India Is ChatGPT’s Biggest Market, And OpenAI Says The Real Shift Is Yet To Come - Mashable India",
+  "summary": "[Exclusive] India Is ChatGPT’s Biggest Market, And OpenAI Says The Real Shift Is Yet To Come&nbsp;&nbsp;Mashable India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTldiaU83cXdnRzJoR2UtYmg5YWpISFFLNC1BMElVSTlxQnhBUjFfSGt4N1NzdGY4eTBTb1pkNGFndTEtb1hXdGxqajNWdC05TnV4R0NKS0tzM3RrMFA0VHduNHJPLVlHY2JiM3VIczdPRE1vR3MyQVJNdkZqSzFtMDFwSkwxZEgxdVdNX2sxMnYxSGRtUG5zcnMxdERfbWdWRy1nQmdCZnpzSV9XVzB3eFE1Z3hqMUpPREs0SlBadV82UQ?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-23T11:07:37+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-26T02:28:25.893869+00:00",
+  "updated_at": "2026-12-26T02:28:25.894258+00:00",
+  "history": [
+    {
+      "at": "2026-12-26T02:28:25.893873+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

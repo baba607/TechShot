@@ -1,0 +1,31 @@
+{
+  "id": "20261226-india-chatgpt-s-largest-market-by-weekly-users-ope",
+  "title": "India ChatGPT's Largest Market By Weekly Users: OpenAI - NDTV",
+  "summary": "India ChatGPT's Largest Market By Weekly Users: OpenAI&nbsp;&nbsp;NDTV",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR1c2bHU5cUdMc0hUdXJzelM3X0p5dEh2OUE2UFB0WWZmZ3F1ZnlVT0taU0FMd1ZEbzJRdG1uaWJMSzBUSWVKVDVNRk0xSTdXS2I0MDg3VEsycTNjRlYwbFRjQWpwMS05MEp6U0d0aUZwWHIwMWZqZGN2dVd5c1RzNFJJalBTTnVPb29CVzdSSFJHcTVoZjZZYdIBoAFBVV95cUxOMWlSb3VadGRIRjFtYkU1RnMtQi1EdjZ4bFhEUkp1NE8tNHVwSEpLcmFURXBjdW1kdWQ3N0hjVy1qU3ZWY012cHlVNDhVY1BWZjZKRXJRVDBscUNCREd1ajQ5NllpRnoxcG5xS2N5MDM5MjZXTVBsQy1ETnhIeHZka2JOZ213MlZOcWFuc0lPOE52OVo5NTZFSkZvcTY1U2h3?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-21T19:21:49+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-26T02:28:25.876974+00:00",
+  "updated_at": "2026-12-26T02:28:25.877404+00:00",
+  "history": [
+    {
+      "at": "2026-12-26T02:28:25.876979+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

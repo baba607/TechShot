@@ -1,0 +1,31 @@
+{
+  "id": "20261226-indian-users-chatgpt-voice-use-rises-nearly-7-time",
+  "title": "Indian users' ChatGPT Voice use rises nearly 7 times: OpenAI - Rediff.com",
+  "summary": "Indian users' ChatGPT Voice use rises nearly 7 times: OpenAI&nbsp;&nbsp;Rediff.com",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYV8xUDlqdUlLdUtZbFJmMnVFak5MbVM1Um0zd2dnUEpwd1NHUHptTGlVY0FLMU5sRkpOT2xwLXAwZmdWVkxnNThxVWlMQkZOcXNaVUtib194dC0yRVpMdHB0bEd0a1JtbnhMbFMwR3RVLTJsa3B5QjlSdjBwWVRZOHBOeGFKQmNQQUhSY1VFa3k4UmtqX09iYUdlSXV0WnRNYzlFcXNXMTg2eGVNMG9NOU1pQmZHQ0x4dGxUTlB4X3dXajBSZUJ3MnYyQzhMNTFoNjhlVE5aNkt3Zw?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-23T09:32:08+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-26T02:28:25.910343+00:00",
+  "updated_at": "2026-12-26T02:28:25.910690+00:00",
+  "history": [
+    {
+      "at": "2026-12-26T02:28:25.910347+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
