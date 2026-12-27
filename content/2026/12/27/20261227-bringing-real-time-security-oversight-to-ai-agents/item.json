@@ -1,0 +1,31 @@
+{
+  "id": "20261227-bringing-real-time-security-oversight-to-ai-agents",
+  "title": "Bringing real-time security oversight to AI agents",
+  "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+  "score": 9.5,
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "name": "Google Blog",
+      "date": "2026-12-22T14:30:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-27T01:44:52.212174+00:00",
+  "updated_at": "2026-12-27T01:44:52.212489+00:00",
+  "history": [
+    {
+      "at": "2026-12-27T01:44:52.212177+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 9.5) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

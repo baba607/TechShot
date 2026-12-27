@@ -1,0 +1,31 @@
+{
+  "id": "20261227-accelerating-scientific-discovery-with-chatgpt-for",
+  "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
+  "summary": "OpenAI is giving 100,000 academic researchers free access to ChatGPT's most advanced AI models to accelerate scientific research, collaboration, and discovery.",
+  "score": 9.5,
+  "sources": [
+    {
+      "url": "https://openai.com/index/chatgpt-for-academic-researchers",
+      "name": "OpenAI News",
+      "date": "2026-07-29T10:00:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-27T01:44:52.285190+00:00",
+  "updated_at": "2026-12-27T01:44:52.285470+00:00",
+  "history": [
+    {
+      "at": "2026-12-27T01:44:52.285193+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 9.5) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
