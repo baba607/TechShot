@@ -20,9 +20,9 @@
       "date": "2026-12-24"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-26T00:32:40.369233+00:00",
-  "updated_at": "2026-12-27T00:46:04.497009+00:00",
+  "updated_at": "2026-12-27T15:32:10.385734+00:00",
   "history": [
     {
       "at": "2026-12-26T00:32:40.369241+00:00",
@@ -59,7 +59,212 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Build reel run #151 success; audio check pass 27 Dec (34.9s, order/CTA/numbers ok, no long silence)."
+    },
+    {
+      "at": "2026-12-27T15:32:10.385728+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"APUg0V1A_Aa3Lbj7XGAvdbH\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "qGqZkjil85I",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/qGqZkjil85I"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Saat January Flagship Takkar India",
+      "related_keywords": [
+        "Xiaomi 18 Pro India",
+        "Xiaomi Eighteen Pro",
+        "January 2027 launch confirm",
+        "iQOO 16",
+        "Iqoo Battery Power Xiaomi",
+        "Battery Power Xiaomi Camera",
+        "sahi phone kaise chunein",
+        "Xiaomi Camera Focus Price",
+        "Power Xiaomi Camera Focus",
+        "Camera Focus Price Abhi",
+        "official India price abhi",
+        "India price abhi announce"
+      ],
+      "search_terms": [
+        "saat january flagship takkar india",
+        "saat january flagship takkar india price",
+        "xiaomi 18 pro india price",
+        "xiaomi eighteen pro price",
+        "pro india me 7 january price",
+        "iqoo 16s aur xiaomi 18 price",
+        "iqoo 16 me price",
+        "india me 7 january 2027 price",
+        "january flagship takkar india kaise karein",
+        "january flagship takkar india fix",
+        "xiaomi 18 pro india",
+        "xiaomi eighteen pro"
+      ],
+      "entities": [
+        "Xiaomi 18 Pro India",
+        "Xiaomi Eighteen Pro",
+        "Pro India me 7 January",
+        "iQOO 16s aur Xiaomi 18",
+        "iQOO 16 me",
+        "India me 7 January 2027",
+        "16s aur Xiaomi 18 Pro",
+        "battery aur badi 165Hz screen",
+        "January 2027 launch confirm",
+        "iQOO 16"
+      ],
+      "key_points": [
+        "iQOO Sixteen, Sixteen S aur Xiaomi Eighteen Pro, teeno saat January ko launch honge",
+        "iQOO me badi screen aur ikyaasi sau milliampere battery ki baat hai",
+        "Xiaomi me chhoti screen, chhah hazaar battery, camera par zyada dhyaan hoga",
+        "Dono ki official India price abhi announce nahi hui",
+        "Gaming chahiye to iQOO dekho, camera chahiye to Xiaomi wait karo"
+      ],
+      "content_terms": [
+        "january",
+        "flagship",
+        "iqoo",
+        "takkar",
+        "phone",
+        "xiaomi",
+        "battery",
+        "sahi",
+        "price",
+        "abhi",
+        "pro",
+        "camera",
+        "galti",
+        "kaise",
+        "chunein",
+        "16",
+        "18",
+        "screen",
+        "launch",
+        "badi",
+        "dono",
+        "announce",
+        "hui",
+        "power",
+        "focu",
+        "baaki",
+        "16s",
+        "2027",
+        "confirm",
+        "8100mah",
+        "165hz",
+        "6000mah",
+        "sixteen",
+        "eighteen",
+        "teeno",
+        "honge",
+        "ikyaasi",
+        "milliampere",
+        "baat",
+        "chhoti",
+        "chhah",
+        "dhyaan",
+        "gaming",
+        "wait"
+      ],
+      "sources": [
+        "Gizbot",
+        "Gadgets Now",
+        "Geekman"
+      ]
+    },
+    "main_keyword": "Saat January Flagship Takkar India",
+    "related_keywords": [
+      "Xiaomi 18 Pro India",
+      "Xiaomi Eighteen Pro",
+      "January 2027 launch confirm",
+      "iQOO 16",
+      "Iqoo Battery Power Xiaomi",
+      "Battery Power Xiaomi Camera",
+      "sahi phone kaise chunein",
+      "Xiaomi Camera Focus Price",
+      "Power Xiaomi Camera Focus",
+      "Camera Focus Price Abhi",
+      "official India price abhi",
+      "India price abhi announce"
+    ],
+    "search_terms": [
+      "saat january flagship takkar india",
+      "saat january flagship takkar india price",
+      "xiaomi 18 pro india price",
+      "xiaomi eighteen pro price",
+      "pro india me 7 january price",
+      "iqoo 16s aur xiaomi 18 price",
+      "iqoo 16 me price",
+      "india me 7 january 2027 price",
+      "january flagship takkar india kaise karein",
+      "january flagship takkar india fix",
+      "xiaomi 18 pro india",
+      "xiaomi eighteen pro"
+    ],
+    "youtube": {
+      "title": "Saat January Flagship Takkar India | Xiaomi 18 Pro India, Xiaomi Eighteen Pro, Pro India me 7",
+      "description": "Saat January Flagship Takkar India: iQOO 16, iQOO 16s aur Xiaomi 18 Pro India me 7 January 2027 launch confirm; iQOO 16 me 8100mAh battery aur badi 165Hz screen, Xiaomi 18 Pro me 6000mAh battery; dono ki official India price abhi announce nahi hui.\nIs video me Xiaomi 18 Pro India, Xiaomi Eighteen Pro, January 2027 launch confirm, iQOO 16, Iqoo Battery Power Xiaomi par detail hai.\nTopics: saat january flagship takkar india, saat january flagship takkar india price, xiaomi 18 pro india price, xiaomi eighteen pro price, pro india me 7 january price, iqoo 16s aur xiaomi 18 price.\nSources: Gizbot, Gadgets Now, Geekman.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#JanuaryFlagshipTakkarIndia #Xiaomi18ProIndia #ProIndia7January #IQoo16",
+      "tags": [
+        "saat january flagship takkar india",
+        "xiaomi 18 pro india",
+        "xiaomi eighteen pro",
+        "january 2027 launch confirm",
+        "iqoo 16",
+        "iqoo battery power xiaomi",
+        "battery power xiaomi camera",
+        "sahi phone kaise chunein",
+        "xiaomi camera focus price",
+        "power xiaomi camera focus",
+        "camera focus price abhi",
+        "official india price abhi",
+        "india price abhi announce",
+        "saat january flagship takkar india price",
+        "xiaomi 18 pro india price"
+      ],
+      "hashtags": [
+        "#JanuaryFlagshipTakkarIndia",
+        "#Xiaomi18ProIndia",
+        "#ProIndia7January",
+        "#IQoo16"
+      ]
+    },
+    "instagram": {
+      "caption": "Saat January Flagship Takkar India\n\nSaat January ko flagship galti mat karna, sahi phone kaise chunein?\n\n• iQOO Sixteen, Sixteen S aur Xiaomi Eighteen Pro, teeno saat January ko launch honge\n\n• iQOO me badi screen aur ikyaasi sau milliampere battery ki baat hai\n\n• Xiaomi me chhoti screen, chhah hazaar battery, camera par zyada dhyaan hoga\n\nAapka pick kaunsa hai? Comment me batao.\n\n#JanuaryFlagshipTakkarIndia #Xiaomi18ProIndia #XiaomiEighteenPro #ProIndia7January #IQoo16sXiaomi18 #IQoo16 #India7January2027 #16sXiaomi18Pro #BatteryBadi165hzScreen #January2027LaunchConfirm",
+      "hashtags": [
+        "#JanuaryFlagshipTakkarIndia",
+        "#Xiaomi18ProIndia",
+        "#XiaomiEighteenPro",
+        "#ProIndia7January",
+        "#IQoo16sXiaomi18",
+        "#IQoo16",
+        "#India7January2027",
+        "#16sXiaomi18Pro",
+        "#BatteryBadi165hzScreen",
+        "#January2027LaunchConfirm"
+      ]
+    },
+    "facebook": {
+      "description": "Saat January Flagship Takkar India — iQOO 16, iQOO 16s aur Xiaomi 18 Pro India me 7 January 2027 launch confirm; iQOO 16 me 8100mAh battery aur badi 165Hz screen, Xiaomi 18 Pro me 6000mAh battery; dono ki official India price abhi announce nahi hui.\n\niQOO me badi screen aur ikyaasi sau milliampere battery ki baat hai Xiaomi me chhoti screen, chhah hazaar battery, camera par zyada dhyaan hoga\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#JanuaryFlagshipTakkarIndia #XiaomiEighteenPro #IQoo16sXiaomi18 #Xiaomi18ProIndia #ProIndia7January",
+      "hashtags": [
+        "#JanuaryFlagshipTakkarIndia",
+        "#XiaomiEighteenPro",
+        "#IQoo16sXiaomi18",
+        "#Xiaomi18ProIndia",
+        "#ProIndia7January"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-27T15:32:08.165763+00:00"
+  }
 }
