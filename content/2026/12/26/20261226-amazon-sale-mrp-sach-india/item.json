@@ -20,9 +20,9 @@
       "date": "2026-12-25"
     }
   ],
-  "status": "APPROVED",
+  "status": "FAILED",
   "created_at": "2026-12-26T00:32:40.370607+00:00",
-  "updated_at": "2026-12-27T00:46:04.504290+00:00",
+  "updated_at": "2026-12-27T18:33:27.286252+00:00",
   "history": [
     {
       "at": "2026-12-26T00:32:40.370615+00:00",
@@ -59,7 +59,229 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "Build reel run #152 success; audio check pass 27 Dec (31.7s, order/CTA/numbers ok, no long silence)."
+    },
+    {
+      "at": "2026-12-27T18:33:27.286247+00:00",
+      "from": "APPROVED",
+      "to": "FAILED",
+      "note": "Publish failed on: facebook"
     }
   ],
-  "publish": {}
+  "publish": {
+    "facebook": {
+      "ok": false,
+      "platform": "facebook",
+      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A-mqClfOorQBohChlXc38UL\"}}"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "video_id": "_7Ic13bC168",
+      "detail": "Uploaded Short (public): https://www.youtube.com/shorts/_7Ic13bC168"
+    }
+  },
+  "seo_metadata": {
+    "analysis": {
+      "main_keyword": "Amazon Sale MRP Sach India",
+      "related_keywords": [
+        "Payday Sale India",
+        "Nothing Four",
+        "Bada MRP",
+        "OnePlus N6 lagbhag 21999",
+        "December 2026 live",
+        "iQOO Z11 30999",
+        "Bada Discount Sach Tees",
+        "Discount Sach Tees December",
+        "Amazon sale discount",
+        "Sach Tees December Tak",
+        "Tees December Tak Sale",
+        "Checkout Price Check Offer"
+      ],
+      "search_terms": [
+        "amazon sale mrp sach india",
+        "amazon sale mrp sach india price",
+        "amazon payday sale christmas edition price",
+        "payday sale india price",
+        "nothing four price",
+        "bada mrp price",
+        "payday sale christmas edition 24 price",
+        "nothing phone 4b 32799 listed price",
+        "payday sale india",
+        "nothing four",
+        "bada mrp",
+        "oneplus n6 lagbhag 21999"
+      ],
+      "entities": [
+        "Amazon Payday Sale Christmas Edition",
+        "Payday Sale India",
+        "Nothing Four",
+        "Bada MRP",
+        "Payday Sale Christmas Edition 24",
+        "Nothing Phone 4b 32799 listed",
+        "Edition 24 se 30 December",
+        "Christmas Edition 24 se 30",
+        "OnePlus N6 lagbhag 21999",
+        "December 2026 live",
+        "iQOO Z11 30999"
+      ],
+      "key_points": [
+        "Payday Sale India me chaubees se tees December tak live hai",
+        "OnePlus N Six baais hazaar, iQOO Z Eleven iktees hazaar, Nothing Four B taintees hazaar me listed hai",
+        "Bada MRP dekh kar turant kharid mat lo",
+        "Variant, seller aur final checkout price dhyaan se check karo",
+        "Bank aur exchange offer ki shartein bhi padh lo"
+      ],
+      "content_terms": [
+        "sale",
+        "sach",
+        "amazon",
+        "mrp",
+        "discount",
+        "december",
+        "bada",
+        "checkout",
+        "price",
+        "check",
+        "offer",
+        "phone",
+        "paisa",
+        "bachane",
+        "pehle",
+        "tees",
+        "tak",
+        "shartein",
+        "payday",
+        "live",
+        "oneplu",
+        "iqoo",
+        "nothing",
+        "listed",
+        "dekh",
+        "turant",
+        "variant",
+        "seller",
+        "bank",
+        "exchange",
+        "deal",
+        "padho",
+        "christma",
+        "edition",
+        "24",
+        "30",
+        "2026",
+        "n6",
+        "lagbhag",
+        "21999",
+        "z11",
+        "30999",
+        "4b",
+        "32799",
+        "kharido",
+        "alag",
+        "mil",
+        "sakta",
+        "lo",
+        "chaubee",
+        "six",
+        "baai",
+        "eleven",
+        "iktee",
+        "four",
+        "taintee",
+        "kharid",
+        "final",
+        "dhyaan",
+        "padh"
+      ],
+      "sources": [
+        "Gadgets 360",
+        "NDTV Profit",
+        "MyMobileIndia"
+      ]
+    },
+    "main_keyword": "Amazon Sale MRP Sach India",
+    "related_keywords": [
+      "Payday Sale India",
+      "Nothing Four",
+      "Bada MRP",
+      "OnePlus N6 lagbhag 21999",
+      "December 2026 live",
+      "iQOO Z11 30999",
+      "Bada Discount Sach Tees",
+      "Discount Sach Tees December",
+      "Amazon sale discount",
+      "Sach Tees December Tak",
+      "Tees December Tak Sale",
+      "Checkout Price Check Offer"
+    ],
+    "search_terms": [
+      "amazon sale mrp sach india",
+      "amazon sale mrp sach india price",
+      "amazon payday sale christmas edition price",
+      "payday sale india price",
+      "nothing four price",
+      "bada mrp price",
+      "payday sale christmas edition 24 price",
+      "nothing phone 4b 32799 listed price",
+      "payday sale india",
+      "nothing four",
+      "bada mrp",
+      "oneplus n6 lagbhag 21999"
+    ],
+    "youtube": {
+      "title": "Amazon Sale MRP Sach India | Amazon Payday Sale Christmas Edition, Payday Sale India, Nothing Four",
+      "description": "Amazon Sale MRP Sach India: Amazon Payday Sale Christmas Edition 24 se 30 December 2026 live hai; OnePlus N6 lagbhag 21999, iQOO Z11 30999, Nothing Phone 4b 32799 listed; bada MRP discount dekh kar turant mat kharido, variant, seller aur checkout price check karo, bank aur exchange offer alag se mil sakta hai.\nIs video me Payday Sale India, Nothing Four, Bada MRP, OnePlus N6 lagbhag 21999, December 2026 live par detail hai.\nTopics: amazon sale mrp sach india, amazon sale mrp sach india price, amazon payday sale christmas edition price, payday sale india price, nothing four price, bada mrp price.\nSources: Gadgets 360, NDTV Profit, MyMobileIndia.\nTech Shot ko subscribe karo — tech updates simple Hindi me.\n#AmazonSaleMrpSachIndia #AmazonPaydaySaleChristmasEdition #NothingFour #PaydaySaleChristmasEdition24",
+      "tags": [
+        "amazon sale mrp sach india",
+        "payday sale india",
+        "nothing four",
+        "bada mrp",
+        "oneplus n6 lagbhag 21999",
+        "december 2026 live",
+        "iqoo z11 30999",
+        "bada discount sach tees",
+        "discount sach tees december",
+        "amazon sale discount",
+        "sach tees december tak",
+        "tees december tak sale",
+        "checkout price check offer",
+        "amazon sale mrp sach india price",
+        "amazon payday sale christmas edition price"
+      ],
+      "hashtags": [
+        "#AmazonSaleMrpSachIndia",
+        "#AmazonPaydaySaleChristmasEdition",
+        "#NothingFour",
+        "#PaydaySaleChristmasEdition24"
+      ]
+    },
+    "instagram": {
+      "caption": "Amazon Sale MRP Sach India\n\nAmazon sale discount ka sach, paisa bachane se pehle ye dekho!\n\n• Payday Sale India me chaubees se tees December tak live hai\n\n• OnePlus N Six baais hazaar, iQOO Z Eleven iktees hazaar, Nothing Four B taintees hazaar me listed hai\n\n• Bada MRP dekh kar turant kharid mat lo\n\nAapka pick kaunsa hai? Comment me batao.\n\n#AmazonSaleMrpSachIndia #AmazonPaydaySaleChristmasEdition #PaydaySaleIndia #NothingFour #BadaMrp #PaydaySaleChristmasEdition24 #NothingPhone4b32799Listed #Edition2430December #ChristmasEdition2430 #December2026Live",
+      "hashtags": [
+        "#AmazonSaleMrpSachIndia",
+        "#AmazonPaydaySaleChristmasEdition",
+        "#PaydaySaleIndia",
+        "#NothingFour",
+        "#BadaMrp",
+        "#PaydaySaleChristmasEdition24",
+        "#NothingPhone4b32799Listed",
+        "#Edition2430December",
+        "#ChristmasEdition2430",
+        "#December2026Live"
+      ]
+    },
+    "facebook": {
+      "description": "Amazon Sale MRP Sach India — Amazon Payday Sale Christmas Edition 24 se 30 December 2026 live hai; OnePlus N6 lagbhag 21999, iQOO Z11 30999, Nothing Phone 4b 32799 listed; bada MRP discount dekh kar turant mat kharido, variant, seller aur checkout price check karo, bank aur exchange offer alag se mil sakta hai.\n\nOnePlus N Six baais hazaar, iQOO Z Eleven iktees hazaar, Nothing Four B taintees hazaar me listed hai Bada MRP dekh kar turant kharid mat lo\n\nAapke hisaab se sabse kaam ki baat kaunsi lagi? Comment me batao.\n\n#AmazonSaleMrpSachIndia #PaydaySaleIndia #BadaMrp #AmazonPaydaySaleChristmasEdition #NothingFour",
+      "hashtags": [
+        "#AmazonSaleMrpSachIndia",
+        "#PaydaySaleIndia",
+        "#BadaMrp",
+        "#AmazonPaydaySaleChristmasEdition",
+        "#NothingFour"
+      ]
+    },
+    "generation_source": "content_analysis",
+    "validation_problems": [],
+    "generated_at": "2026-12-27T18:33:24.835474+00:00"
+  }
 }
