@@ -20,9 +20,9 @@
       "date": "2026-12-24"
     }
   ],
-  "status": "SCRIPT_READY",
+  "status": "APPROVED",
   "created_at": "2026-12-26T00:32:40.367007+00:00",
-  "updated_at": "2026-12-26T00:32:40.368727+00:00",
+  "updated_at": "2026-12-27T00:46:04.493214+00:00",
   "history": [
     {
       "at": "2026-12-26T00:32:40.367022+00:00",
@@ -41,6 +41,24 @@
       "from": "VERIFIED",
       "to": "SCRIPT_READY",
       "note": "Script written — ready to build."
+    },
+    {
+      "at": "2026-12-27T00:46:04.491582+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Build reel run #150 success; audio check pass 27 Dec (35.3s, order/CTA/numbers ok, no long silence)."
+    },
+    {
+      "at": "2026-12-27T00:46:04.492556+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Build reel run #150 success; audio check pass 27 Dec (35.3s, order/CTA/numbers ok, no long silence)."
+    },
+    {
+      "at": "2026-12-27T00:46:04.493205+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "Build reel run #150 success; audio check pass 27 Dec (35.3s, order/CTA/numbers ok, no long silence)."
     }
   ],
   "publish": {}
