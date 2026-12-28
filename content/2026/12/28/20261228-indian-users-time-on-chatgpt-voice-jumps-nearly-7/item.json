@@ -1,0 +1,31 @@
+{
+  "id": "20261228-indian-users-time-on-chatgpt-voice-jumps-nearly-7",
+  "title": "Indian users’ time on ChatGPT Voice jumps nearly 7-fold: OpenAI - YourStory.com",
+  "summary": "Indian users’ time on ChatGPT Voice jumps nearly 7-fold: OpenAI&nbsp;&nbsp;YourStory.com",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWY2bEdxWnBoTHRyUEFOMXowc041UFJpZHdUVVl3SWFpNFlyVm5ZOTNaRlNXZWxVYThERG8taEFzUlZKVFFGS254dlk3T1l1My12ZEJ0aVB6NjFIRnpHOFpra1NUcDlDWjB0amZ2SF9xRVkwdmNzdFBidVlyQkdFMFNBR1RDZnJZWUxhUVRXZVNjV1huUXNN?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-23T11:09:13+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-28T02:15:39.121443+00:00",
+  "updated_at": "2026-12-28T02:15:39.121858+00:00",
+  "history": [
+    {
+      "at": "2026-12-28T02:15:39.121446+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

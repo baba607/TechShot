@@ -1,0 +1,31 @@
+{
+  "id": "20261228-openai-launches-chatgpt-marketing-plugin-to-connec",
+  "title": "OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data - Small Business Trends",
+  "summary": "OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data&nbsp;&nbsp;Small Business Trends",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkZRSG56TU1pRGx3TE5laFZGeWxOOV9weGg1WUUxLXJNbEpVUEUwamg0akxkRWpFdm9xenBiaVp2TktUTkYyS1Z5Wk1LUy05ZnJlM3hnczhLcE5IV2FGcGl2bXpsZG15UFFNdHhzTTlGVTFKcmZ6MFNHQzVwWjZXSUV3VUZ5eGdfTHlrb2h4UU00RlZXdHRCdm9XOHJ4NmN4VFpZdm1R?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-26T20:14:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-28T02:15:39.164396+00:00",
+  "updated_at": "2026-12-28T02:15:39.164786+00:00",
+  "history": [
+    {
+      "at": "2026-12-28T02:15:39.164401+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
