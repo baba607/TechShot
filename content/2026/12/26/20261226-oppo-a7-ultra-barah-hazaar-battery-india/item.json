@@ -20,9 +20,9 @@
       "date": "2026-12-24"
     }
   ],
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "created_at": "2026-12-26T00:32:40.367007+00:00",
-  "updated_at": "2026-12-27T10:55:07.497656+00:00",
+  "updated_at": "2026-12-28T01:39:48.579215+00:00",
   "history": [
     {
       "at": "2026-12-26T00:32:40.367022+00:00",
@@ -65,13 +65,20 @@
       "from": "APPROVED",
       "to": "FAILED",
       "note": "Publish failed on: facebook"
+    },
+    {
+      "at": "2026-12-28T01:39:48.579208+00:00",
+      "from": "SCHEDULED",
+      "to": "PUBLISHED",
+      "note": "Published to: facebook"
     }
   ],
   "publish": {
     "facebook": {
-      "ok": false,
+      "ok": true,
       "platform": "facebook",
-      "detail": "Start failed (401): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ANaweHbdLoBVaTv2DBsNbTU\"}}"
+      "media_id": "1183169690735794",
+      "detail": "Published Facebook Reel, video id 1183169690735794"
     },
     "youtube": {
       "ok": true,
@@ -277,6 +284,6 @@
     },
     "generation_source": "content_analysis",
     "validation_problems": [],
-    "generated_at": "2026-12-27T10:55:04.999599+00:00"
+    "generated_at": "2026-12-28T01:39:37.557204+00:00"
   }
 }
