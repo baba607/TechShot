@@ -41,6 +41,17 @@ def main():
         print("kokoro_tts: empty input text", file=sys.stderr)
         return 2
 
+    # This runner lives in src/, and Python puts the script directory
+    # first on sys.path. src/packaging.py then shadows the real
+    # 'packaging' library that kokoro/misaki import internally
+    # ("cannot import name 'version' from 'packaging' (src/packaging.py)"
+    # — every build chunk fell back to edge-tts/Piper, 2026-12-29
+    # run #159). Drop the script directory before importing, same as
+    # src/edge_tts.py does for its own name clash.
+    from pathlib import Path
+    _here = str(Path(__file__).resolve().parent)
+    sys.path = [q for q in sys.path
+                if q and str(Path(q).resolve()) != _here]
     try:
         from kokoro import KPipeline
     except ImportError as exc:
