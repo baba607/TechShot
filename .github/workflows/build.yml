@@ -99,6 +99,10 @@ jobs:
       - name: Build reel (voice -> video -> quality check)
         env:
           TECHSHOT_PIPER_MODEL: /tmp/hi_IN-pratham-medium.onnx
+          # Piper fallback speaks fast: UPI reel built 29.0s vs 30s
+          # quality floor on 2026-12-29 (run #156). 1.1 length scale
+          # slows Piper chunks ~10%.
+          TECHSHOT_PIPER_LENGTH_SCALE: "1.1"
         run: python pipeline.py build "${{ inputs.reel_id }}"
 
       - name: Upload finished video for human review
