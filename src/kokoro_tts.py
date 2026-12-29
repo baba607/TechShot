@@ -43,8 +43,11 @@ def main():
 
     try:
         from kokoro import KPipeline
-    except ImportError:
-        print("kokoro_tts: 'kokoro' package not installed. Install it with:\n"
+    except ImportError as exc:
+        # Print the REAL import error: 2026-12-29 the package was
+        # installed and importable, but KPipeline import failed inside
+        # it, and this message wrongly claimed "not installed".
+        print(f"kokoro_tts: KPipeline import failed: {exc!r}. Install with:\n"
               "  pip install torch --index-url https://download.pytorch.org/whl/cpu\n"
               "  pip install \"kokoro @ git+https://github.com/hexgrad/kokoro.git\" soundfile",
               file=sys.stderr)
