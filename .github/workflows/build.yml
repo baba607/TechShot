@@ -58,13 +58,29 @@ jobs:
         run: |
           REPO="${TECHSHOT_KOKORO_REPO:-https://github.com/baba607/kokoro}"
           UPSTREAM="https://github.com/hexgrad/kokoro"
-          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet "kokoro @ git+${REPO}.git" soundfile \
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          # 2026-12-29: git installs of fork AND upstream both failed
+          # silently under --quiet (runs #153-155, kokoro missing at build
+          # time). PyPI kokoro first, no --quiet so failures are visible
+          # in the log, git fork/upstream as fallbacks.
+          pip install "kokoro>=0.9.4" soundfile \
+            || pip install "kokoro @ git+${REPO}.git" soundfile \
             || { echo "Fork install failed, falling back to upstream $UPSTREAM"; \
-                 pip install --quiet "kokoro @ git+${UPSTREAM}.git" soundfile; }
+                 pip install "kokoro @ git+${UPSTREAM}.git" soundfile; } \
+            || echo "::warning::Kokoro install failed (PyPI, fork, upstream) - edge-tts/Piper fallback will be used"
+          python -c "import kokoro; print('kokoro import OK')" || echo "::warning::kokoro package not importable after install"
 
       - name: Install Piper (fallback voice only)
-        run: pip install --quiet piper-tts || echo "Piper install failed — Kokoro only"
+        run: |
+          pip install piper-tts || echo "Piper install failed — Kokoro only"
+          # The voice model is a separate download and was never fetched
+          # in CI, so Piper always failed with "Unable to find voice:
+          # /tmp/hi_IN-pratham-medium.onnx" (runs #153-155, 2026-12-29).
+          # Newer piper-tts exposes piper_tts.download_voices, older piper.
+          python -m piper_tts.download_voices hi_IN-pratham-medium --data-dir /tmp \
+            || python -m piper.download_voices hi_IN-pratham-medium --data-dir /tmp \
+            || echo "::warning::Piper voice download failed"
+          ls -la /tmp/hi_IN-pratham-medium.onnx || echo "::warning::Piper voice file missing after download"
 
       # edge-tts is the 2nd fallback voice (Kokoro -> edge-tts -> Piper).
       # Free, no key; needs network to Microsoft at build time (CI has it).
@@ -73,7 +89,12 @@ jobs:
       # digital silence (measured 2026-11-24, the v3/v4/v5 audio bug).
       - name: Install edge-tts (fallback voice)
         run: |
-          pip install --quiet edge-tts || echo "edge-tts install failed — Piper fallback only"
+          # 2026-12-29 runs #153-155: pip reported edge-tts satisfied yet
+          # "No module named 'edge_tts'" at build time (broken install
+          # left by the failed Kokoro pip resolution). Force-reinstall
+          # and verify the import instead of trusting pip metadata.
+          pip install --force-reinstall edge-tts || echo "edge-tts install failed — Piper fallback only"
+          python -c "import edge_tts; print('edge_tts import OK')" || echo "::warning::edge_tts not importable after install"
 
       - name: Build reel (voice -> video -> quality check)
         env:
