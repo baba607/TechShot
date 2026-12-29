@@ -20,9 +20,9 @@
       "date": "2026-12-21"
     }
   ],
-  "status": "SCRIPT_READY",
+  "status": "APPROVED",
   "created_at": "2026-12-28T00:30:46.149773+00:00",
-  "updated_at": "2026-12-29T01:34:58.954147+00:00",
+  "updated_at": "2026-12-29T02:19:22.372030+00:00",
   "history": [
     {
       "at": "2026-12-28T00:30:46.149773+00:00",
@@ -65,6 +65,24 @@
       "from": "APPROVED",
       "to": "SCRIPT_READY",
       "note": "Reset for Kokoro-voice rebuild 2026-12-29: approved build used mixed edge-tts/Piper fallback voices because src/packaging.py shadowed packaging lib (fixed 6dc9702). Will re-approve only after rebuild + audio check pass."
+    },
+    {
+      "at": "2026-12-29T02:19:22.365221+00:00",
+      "from": "SCRIPT_READY",
+      "to": "VIDEO_READY",
+      "note": "Kokoro rebuild success + audio check pass 2026-12-29"
+    },
+    {
+      "at": "2026-12-29T02:19:22.371482+00:00",
+      "from": "VIDEO_READY",
+      "to": "APPROVAL_PENDING",
+      "note": "Kokoro rebuild success + audio check pass 2026-12-29"
+    },
+    {
+      "at": "2026-12-29T02:19:22.372024+00:00",
+      "from": "APPROVAL_PENDING",
+      "to": "APPROVED",
+      "note": "CI Build reel run #163 success, Kokoro primary voice all chunks; audio check pass 2026-12-29: 36.36s, no long silence, mean -19.4dB, transcript hook-items-CTA, numbers as words, CTA last. Release final_video.mp4 verified."
     }
   ]
 }
