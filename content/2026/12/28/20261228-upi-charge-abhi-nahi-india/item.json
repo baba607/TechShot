@@ -1,0 +1,46 @@
+{
+  "id": "20261228-upi-charge-abhi-nahi-india",
+  "title": "UPI Charge Abhi Nahi India",
+  "summary": "Finance Ministry ne Rajya Sabha me bataya UPI MDR merchant charge framework implementation deferred hai, nayi date nahi; plan me 2000 se bade specified merchant payment par 0.4% cap 300 rupaye tha, P2P free; abhi zero-MDR chalega.",
+  "score": 9.0,
+  "sources": [
+    {
+      "name": "Moneycontrol — UPI MDR rollout deferred, Finance Ministry tells Rajya Sabha",
+      "url": "https://www.moneycontrol.com/news/business/upi-mdr-rollout-deferred-finance-ministry-tells-rajya-sabha-no-fresh-implementation-date-announced-14110375.html",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Business Standard — UPI payments above 2000: Govt gives no date for merchant fee rollout",
+      "url": "https://www.business-standard.com/finance/news/upi-payments-above-2-000-govt-gives-no-date-for-merchant-fee-rollout-126122400162_1.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "CNBC-TV18 — UPI MDR rollout put on hold",
+      "url": "https://www.cnbctv18.com/personal-finance/upi-mdr-rollout-put-on-hold-merchant-charges-20059796.htm",
+      "date": "2026-12-23"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-28T00:30:46.149773+00:00",
+  "updated_at": "2026-12-28T00:30:46.149773+00:00",
+  "history": [
+    {
+      "at": "2026-12-28T00:30:46.149773+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by 28 Dec morning prep research (scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-28T00:30:46.149773+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2+ sources (28 Dec morning prep, variety pick)."
+    },
+    {
+      "at": "2026-12-28T00:30:46.149773+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
