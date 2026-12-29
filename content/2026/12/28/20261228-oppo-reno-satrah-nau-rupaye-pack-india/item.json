@@ -20,9 +20,9 @@
       "date": "2026-12-21"
     }
   ],
-  "status": "APPROVED",
+  "status": "SCRIPT_READY",
   "created_at": "2026-12-28T00:30:46.149773+00:00",
-  "updated_at": "2026-12-29T01:11:11.581697+00:00",
+  "updated_at": "2026-12-29T01:34:58.954147+00:00",
   "history": [
     {
       "at": "2026-12-28T00:30:46.149773+00:00",
@@ -59,6 +59,12 @@
       "from": "APPROVAL_PENDING",
       "to": "APPROVED",
       "note": "CI Build reel run #157 success; audio check pass 2026-12-29: 35.0s, no long silence, mean -16.2dB, transcript hook-items-CTA order, numbers as words, CTA last. Release reel-20261228-oppo-reno-satrah-nau-rupaye-pack-india final_video.mp4 verified."
+    },
+    {
+      "at": "2026-12-29T01:34:58.954134+00:00",
+      "from": "APPROVED",
+      "to": "SCRIPT_READY",
+      "note": "Reset for Kokoro-voice rebuild 2026-12-29: approved build used mixed edge-tts/Piper fallback voices because src/packaging.py shadowed packaging lib (fixed 6dc9702). Will re-approve only after rebuild + audio check pass."
     }
   ]
 }
