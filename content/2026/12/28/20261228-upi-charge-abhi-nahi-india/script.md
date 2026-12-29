@@ -9,10 +9,10 @@
 UPI charge me aapka paisa bacha ya katega, sach kya hai?
 
 ## VOICEOVER SCRIPT (Roman Hindi)
-UPI charge me aapka paisa bacha ya katega, sach kya hai? Finance Ministry ne Rajya Sabha me bataya, merchant charge wala plan abhi taal diya gaya hai, nayi date nahi aayi. Plan me do hazaar se bade dukaan payment par zero point chaar percent charge tha, zyada se zyada teen sau rupaye. Aam aadmi ke person to person transfer free rehne the. Abhi purana zero charge wala system chalega, ghabrao mat. Aisi hi Tech Updates ke liye Tech Shot ko roz follow karo!
+UPI charge me aapka paisa bacha ya katega, sach kya hai? Finance Ministry ne Rajya Sabha me bataya, merchant charge wala plan abhi taal diya gaya hai, nayi date nahi aayi. Plan me do hazaar se bade dukaan payment par zero point chaar percent charge tha, zyada se zyada teen sau rupaye. Aam aadmi ke person to person transfer free rehne the. Abhi purana zero charge wala system chalega, ghabrao mat bilkul bhi. Aisi hi Tech Updates ke liye Tech Shot ko roz follow karo!
 
 ## VOICEOVER SCRIPT (Devanagari)
-यूपीआई चार्ज में आपका पैसा बचा या कटेगा, सच क्या है? फ़ाइनेंस मिनिस्ट्री ने राज्यसभा में बताया, मर्चेंट चार्ज वाला प्लान अभी टाल दिया गया है, नई डेट नहीं आई। प्लान में दो हज़ार से बड़े दुकान पेमेंट पर ज़ीरो पॉइंट चार प्रतिशत चार्ज था, ज़्यादा से ज़्यादा तीन सौ रुपये। आम आदमी के पर्सन टू पर्सन ट्रांसफ़र फ़्री रहने थे। अभी पुराना ज़ीरो चार्ज वाला सिस्टम चलेगा, घबराओ मत। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को रोज़ फ़ॉलो करो!
+यूपीआई चार्ज में आपका पैसा बचा या कटेगा, सच क्या है? फ़ाइनेंस मिनिस्ट्री ने राज्यसभा में बताया, मर्चेंट चार्ज वाला प्लान अभी टाल दिया गया है, नई डेट नहीं आई। प्लान में दो हज़ार से बड़े दुकान पेमेंट पर ज़ीरो पॉइंट चार प्रतिशत चार्ज था, ज़्यादा से ज़्यादा तीन सौ रुपये। आम आदमी के पर्सन टू पर्सन ट्रांसफ़र फ़्री रहने थे। अभी पुराना ज़ीरो चार्ज वाला सिस्टम चलेगा, घबराओ मत बिल्कुल भी। ऐसी ही टेक अपडेट्स के लिए टेक शॉट को रोज़ फ़ॉलो करो!
 
 ## SCENE BREAKDOWN
 | Scene | Time | Visual | On-screen text |
