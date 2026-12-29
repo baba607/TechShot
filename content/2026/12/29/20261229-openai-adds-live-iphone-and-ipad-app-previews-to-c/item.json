@@ -1,0 +1,31 @@
+{
+  "id": "20261229-openai-adds-live-iphone-and-ipad-app-previews-to-c",
+  "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud in ChatGPT - Arageek",
+  "summary": "OpenAI adds live iPhone and iPad app previews to Codex Cloud in ChatGPT&nbsp;&nbsp;Arageek",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVhRdjh2alhtYl9vOXRBMGduS3hLajhuc252Rkw4RGozQkZpbjRfVnlrV3pxVU5QVTNLVnZZNFYtSmxrZlVlV2F2dmVCQ3M4ZFlGM0dwdHVKcWlfWjJLNTJPcEVUeXk2YVFzWFJRRFpCc0Z2b0kzVjFBemVDbWFmbTNBbTZkYzBEa185VXpYVlZmTTU0ZGU1aGtpRVl0VGs?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-28T21:36:51+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-29T04:17:29.179111+00:00",
+  "updated_at": "2026-12-29T04:17:29.179480+00:00",
+  "history": [
+    {
+      "at": "2026-12-29T04:17:29.179116+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

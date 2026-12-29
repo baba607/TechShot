@@ -1,0 +1,31 @@
+{
+  "id": "20261229-openai-launches-codex-cloud-mobile-preview-build-a",
+  "title": "OpenAI Launches Codex Cloud Mobile Preview: Build and Test Apps on an iPhone While Chatting - BigGo Finance",
+  "summary": "OpenAI Launches Codex Cloud Mobile Preview: Build and Test Apps on an iPhone While Chatting&nbsp;&nbsp;BigGo Finance",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VdklTa19XZGtuSHVnTGYxaDd1YkxNVkF0aEpSbGpRNUxUZkNGeENHZ2pTSDZrT2RMOVVvb1c5c2s4V3NfV2Fac2tNUzVnbm5uS3hZczVUZEQyQl9LWVNUQmZWZ1R2OFRadnpBZER5NEoyS1lzOEE?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-28T23:39:25+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-29T04:17:29.288102+00:00",
+  "updated_at": "2026-12-29T04:17:29.288485+00:00",
+  "history": [
+    {
+      "at": "2026-12-29T04:17:29.288108+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

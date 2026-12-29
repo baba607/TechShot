@@ -1,0 +1,31 @@
+{
+  "id": "20261229-openai-could-be-working-on-another-spotify-tool-co",
+  "title": "OpenAI could be working on another Spotify tool — could this finally be the time for music playback in ChatGPT? - Android Central",
+  "summary": "OpenAI could be working on another Spotify tool — could this finally be the time for music playback in ChatGPT?&nbsp;&nbsp;Android Central",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWmVqVWh5dW5wTEtSdnphY3gxcnJmSTEyRGRBWmpRVnlBeHF6a0F2RU5UTFdSTm82a3k3Nno4aTRGQzlHbUhZci1FRXJ0NHFVVFhLMFBwdTRIdy1IUHkybk1jeUNtUmVPWWp2Z2Jna216RU5DTHJxdVRQTy1zLXlsNjc3N1MzanVuYXJTbEFQRk9ydDA2ci1ILTI2dDJyZG52RVBhX0UtcnA2WkxTSEJ1cE9vYlBMOV94QnNqcmVSRXVTeS1YUEdaclE0QUpMUGVBd3ZuY2VhMmdxaFJiTElSLXRuMWdFOTI1N3JRd3pjWUVRcWJVY2NINENMZmJMVjdzbG9BM0RwMkRMNVR2WmpxaEVtc2pDdw?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-28T12:30:31+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-29T04:17:29.151217+00:00",
+  "updated_at": "2026-12-29T04:17:29.151641+00:00",
+  "history": [
+    {
+      "at": "2026-12-29T04:17:29.151222+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
