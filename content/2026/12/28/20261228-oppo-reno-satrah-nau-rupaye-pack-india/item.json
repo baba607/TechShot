@@ -1,0 +1,46 @@
+{
+  "id": "20261228-oppo-reno-satrah-nau-rupaye-pack-india",
+  "title": "Oppo Reno Satrah Nau Rupaye Pack India",
+  "summary": "Oppo Reno17 series India: Oppo store par 9 rupaye Privilege Pack live; 2000 exchange coupon, 12 month extended warranty, 500 units tak free Bubble coupon; coupon 17 January 2027 tak, unused par 18 January 2027 auto refund; India price aur launch date abhi confirm nahi.",
+  "score": 8.5,
+  "sources": [
+    {
+      "name": "OPPO India — Terms for 9 Privilege Pack Reno17 Series",
+      "url": "https://www.oppo.com/in/store/events/terms-and-conditions-of-reno17-series-5g-privilege-pack",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "TechnoSports — Oppo Reno 17 Series India Launch Teased; Microsites Live",
+      "url": "https://technosports.co.in/oppo-reno-17-series-india-launch-teased/",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "PhoneGyaan — OPPO Reno 17 Price in India, Launch Date",
+      "url": "https://phonegyaan.com/oppo-reno-17-price-in-india-launch-date/",
+      "date": "2026-12-21"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-28T00:30:46.149773+00:00",
+  "updated_at": "2026-12-28T00:30:46.149773+00:00",
+  "history": [
+    {
+      "at": "2026-12-28T00:30:46.149773+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by 28 Dec morning prep research (scan SCRIPT_READY absent on origin/main)."
+    },
+    {
+      "at": "2026-12-28T00:30:46.149773+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2+ sources (28 Dec morning prep, variety pick)."
+    },
+    {
+      "at": "2026-12-28T00:30:46.149773+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written — ready to build."
+    }
+  ]
+}
