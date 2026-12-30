@@ -1,0 +1,31 @@
+{
+  "id": "20261230-google-says-a-hacker-stole-code-from-two-of-its-ge",
+  "title": "Google says a hacker stole code from two of its Gemini AI models over Christmas, says: On December 24 and - The Times of India",
+  "summary": "Google says a hacker stole code from two of its Gemini AI models over Christmas, says: On December 24 and&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQbXhsTW9Nd0hycjBOeEp4dmZRVGVBOUtpRFhNeGhGYWE2VXpHLTk4c05WeDhNbXluUGZZZnZ1NklaNlk1TjVUYUx6U2cyN2ZQVmJNT2pIbmNsWkc5VTNSeVdvZGxGWkJDRjNNQjQ4TE9ZX1FlMGZmaDFRSmNoN1dpMFUweFpFTHlraUo1OUVBSXhQMmxmSDNKcHhhTnV1LTVxMmwzbGZsRGNWenFSSkgtbzFYTl9yRHhXLThKQnJRRU5iT3hTNHBEU3hjTll1M2dNZldxZHhNTlNjUmlWN25HODZqOUszVGNMYXN3Y3ZYX0cwQ1BPRE9pWWw0QXBiODdWLWdEaGZuLW4tZzdpNk0wSXNHMm9QREtzZTVvQU5uZDdRNnRGSm53bC1KNFBjMFVscWdIUDc5ZWUtVWRaQ0VLaGF6X1Y3eE83UE40c0RtT1UxR3VyQmRvN2lBd19QT0cySm5PYWpIOWFDRVMyQzNXdE0xUFJ4cktEWk5ZRGFn0gGDA0FVX3lxTE01bzdZYUFIN1NzVW9SbzZYT3loREdQR3k0cEw2cVRTalhWXzV0aGVRTWREay1FcUNjTjBldktvWjNQY1pyR0ZRbGR3OU9Yd0VhRW5SbmhlYnpYWFlqV3ZMc2t2b0dKNzZpM1pCaHNhSjJna1BiNTVuQmNJN2FOMDcxOFJtZlFVWnlLNVRmdzlNOXg4aFJULVBSbVFwZUdwc3ZPejVhdEdvNjh3T3BVZUtITExlWFowQVdNM0ttY2xMbFZEOV8zQ19Zdl9qZWpvNFV0TkdYempndEhYZDJ1ODB0TEZKSDUtYjFzXzNoeGtTSWpPbldOUmZxbENlZzR3clZsYVRlQ05ScVFMZXpPNjltNjFJZ082Yzdmb3lpWGI1RWVkMEU1TWo1dG5nVXg3UmRHZXVOZ3NVX3NGRGNRZllvUTNqRmdBLW00dGxTSXJlSG5ueEh0ZktHTG5nbkg4cW9MMkwwbGFyUnlRSFNMX1hKSDFSbXI3dU5ia3pnX1FDLVNRVQ?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-29T15:45:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-30T02:51:33.149972+00:00",
+  "updated_at": "2026-12-30T02:51:33.150559+00:00",
+  "history": [
+    {
+      "at": "2026-12-30T02:51:33.149979+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

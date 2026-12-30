@@ -1,0 +1,31 @@
+{
+  "id": "20261230-you-can-now-build-iphone-apps-right-from-your-phon",
+  "title": "You can now build iPhone apps right from your phone using ChatGPT, but there is a catch - India Today",
+  "summary": "You can now build iPhone apps right from your phone using ChatGPT, but there is a catch&nbsp;&nbsp;India Today",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQazlRYkFPQUVyZXExWFlpektfWGpaSGgwa0RmVzl4d1M1WkpCNFgwN0JoTTQxcWNoby1zRzJOTGF6WlRBZF9JVG9BRjB4NnowdHRCM0EyaVZUbDE1Wi1TbDZ6WVowN2xTQlpxWnhaQm9OMTl1dG4yWnd4NGx3UXVrMldhSnh0U01aNGFoZnVIZ3lEUW1PaFpqcGxYRzhfWWtuZXVmNWRoQnR1OTF5d3ZzbWxva3ppb0RyeTc4Q3I0T1dvclVvblU4Tjc0MHVfTlN4c0RQOV9EbTRQYjZVa2pfT0FCVXlvSW1W0gHuAUFVX3lxTE9xaHVqWTJOdjhkQk9lSzVuZ0R6VERIWmVkRWRrUzg5SWdSOFJYaGR6V0d3YnRodTJnTGVzOVl0WGhxSHBVNTU0MVN3Z0NaeDVtbHVadmg2QkppREc4Q252MWtoNWVWOEprZU5KcWxwMVJHajBabmlIaGlKaDNPOWp0c0RwWmJSbXotOEFMX2hQQ3AxMGU2eXZ1cTEtQjJvQ3gyeGZCUmduNDlTZmFYREM4SXh4ZW9RY0xaU2Ezc3RuTGpmaG0ydWZMb0pMSmRobDJBNXlUR3dOUEF4cHd0cTBOaHNaT3ZGZmZmUjdjcXc?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-29T04:34:09+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-30T02:51:33.293311+00:00",
+  "updated_at": "2026-12-30T02:51:33.293753+00:00",
+  "history": [
+    {
+      "at": "2026-12-30T02:51:33.293316+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

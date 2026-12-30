@@ -1,0 +1,31 @@
+{
+  "id": "20261230-chatgpt-now-lets-you-build-iphone-apps-from-your-p",
+  "title": "ChatGPT Now Lets You Build iPhone Apps From Your Phone - The Hans India",
+  "summary": "ChatGPT Now Lets You Build iPhone Apps From Your Phone&nbsp;&nbsp;The Hans India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGJnOTB2UWU3aFYycERERkhzS2w0TEQtMHBmc05CNHJ1SW50ME1CRE15NnVpbTNoQmJZOURuTFI0Rk9PNExGN1p5cmlVLTFMa1BzZm9MZWhiWTUyWHNyN1FNNDFzYl9TaHNWOVd0S0VncmJEWVRQcWwteEwzaTBPVFpWSGhjVVNlc2t4LTdSX3NrM2E1ZUh4b0diTmfSAaIBQVVfeXFMTnptVmR1RnJZcGdvVWpSd2NadWFTT2hBOHdGdlNhaXowV2pvU01ZSWVLSTZXM0pOUDh1QkZXM2tkUU1pZm16Vm4wUHlMVHR2V3ZLRFlBR2lUS0dKSmJCRHJseDkycmJLZV9xNWRuX0UtWnJXUnBxLVE5d2lLN0RUVTZOeXpFZktVVU9DRy1SdXZCT1N4cVFFLWZpdUlDdGI4bW93?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-29T10:29:31+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-30T02:51:33.412190+00:00",
+  "updated_at": "2026-12-30T02:51:33.412616+00:00",
+  "history": [
+    {
+      "at": "2026-12-30T02:51:33.412211+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

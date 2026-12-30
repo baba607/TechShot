@@ -1,0 +1,31 @@
+{
+  "id": "20261230-chatgpt-can-now-build-iphone-apps-from-a-text-prom",
+  "title": "ChatGPT can now build iPhone apps from a text prompt and show you a live preview - The Times of India",
+  "summary": "ChatGPT can now build iPhone apps from a text prompt and show you a live preview&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWXgtLXBCdE1wX3FoT2RpU05OSlBWal9VaEtKNjd0TEpLRmRXZFRpb0hRWFVJaTdRNkdZcDNKX2ZCcU84TjdxU0R2N1NUdjRta1ppSVpfQUxmaVlhZ2M5UnZGVkNpMFk1b3RJZjRmTmRlMm5hbE52dGtXT2lPMHk1WE1MdW9WUzM1dGVEYUlSa0RrM29BdHJYWTZCOFJIWVpYaU9TeHI5SW94ZndZdkpSWk4xU2lXcnZmYzFqMzVtSEU3UThsNEdJVUVidWNfM2h1VlVYcFMwQ1c1ZlREQlhXUV8wYnJKRmtMZThCWmJlbHc3eWZIX1HSAfsBQVVfeXFMTVZ4b1hjaVRsR0hMY29zWkhkeHRNMTdyY2hhejlhRVg4ellMc2NST2E0QnRfNmNoQU1LWTJVQjBsQkRXczR5ZVEtaXBqaE9nR2RlcU9YS3A4aXNUZ0lVODRTOGV3b2Fzczl4ZjNHTlVQYi1oRG5tWng3c2hWZElfT0ViU1lRbEN2SkE2OV9mODE3ZlB0ZUtDeWZfSEI4SXpEaU5leUVleXFUUktYTE5QcjhST2YxUnlnMVZaa3VNVW8zZmRabjBleDd2MW5Tc2x0ZGdrYkhEc2dnOXhtSUtOemh3eEJMeUpXU1BIc01CRzcwdDhXaldxWDhiUkU?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-29T10:55:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-30T02:51:33.321731+00:00",
+  "updated_at": "2026-12-30T02:51:33.322138+00:00",
+  "history": [
+    {
+      "at": "2026-12-30T02:51:33.321736+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

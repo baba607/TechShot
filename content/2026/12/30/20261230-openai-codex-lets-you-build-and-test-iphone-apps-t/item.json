@@ -1,0 +1,31 @@
+{
+  "id": "20261230-openai-codex-lets-you-build-and-test-iphone-apps-t",
+  "title": "OpenAI Codex lets you build and test iPhone apps through ChatGPT without a Mac: Here’s how - Business Today",
+  "summary": "OpenAI Codex lets you build and test iPhone apps through ChatGPT without a Mac: Here’s how&nbsp;&nbsp;Business Today",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeWNsX1hGNDh0SFppRGkweVFVcXUxbEI5SUNzbXRSR3FVallvLWdEX0o2ZHN4bzNrTGlqTXVUN05IdHJpVWNJODZQQklQajF5Tzl1ZE14cmZLRFJTYVFMeFJ2ckFpSTBiRF9WUzB0WlpUcEdabWdMeExCVFlucGNkVFl2ZHBCR2d4UFdnTFdtSWdpOGt5N0pBOUY5OVlKeHZoT2Z2SU5fakhPVmpLcGNESGthZFh0aWFDQk1JRWdVS2EtNllrUWpzeUdnRWNfcnVmeHR1SmRnOUxkS3N1X1Fza2EtdmpFNlptUEJDS2x30gHzAUFVX3lxTFBQYWlGcW9OdHBFbGNydUE4cXF2OWJhN3hpaTJLRWVQZFZjMGlqMFN0ZlVjTzhLVHdnOGg2V0FmNG5iU2ZweUU3bzhfRnl5cEE4eDNTTVdKOFlUa1dEcjhsTDNleVp2VThHT3kyaUNqbFhBVG1vWlZVZEtqdDV5eHV1T2w3aHEwaWVpalZydm5FR2lOaEpYbUFwb0I2SmRIM01ZVzVUSkdGR2lzenhaRHJ6a1ZfZTM4SlFoMV9PTWJSdnNrcnIwOUVkdUFyMXFjTHZXdEh0cDUybTBnc2RnT2EwUTlBSUJ3Sk5BVU9xZ1M1OWpYQQ?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-29T05:22:56+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-30T02:51:33.234354+00:00",
+  "updated_at": "2026-12-30T02:51:33.234817+00:00",
+  "history": [
+    {
+      "at": "2026-12-30T02:51:33.234359+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

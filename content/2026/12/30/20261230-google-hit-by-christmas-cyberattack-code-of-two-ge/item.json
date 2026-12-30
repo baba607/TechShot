@@ -1,0 +1,31 @@
+{
+  "id": "20261230-google-hit-by-christmas-cyberattack-code-of-two-ge",
+  "title": "Google Hit By Christmas Cyberattack, Code Of Two Gemini AI Models Stolen - Outlook India",
+  "summary": "Google Hit By Christmas Cyberattack, Code Of Two Gemini AI Models Stolen&nbsp;&nbsp;Outlook India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0V4V0IzSkJfejlkZVh6SnB4Z2VQV1BlQzBxVWZONEVLZHdVU0FPNEdLUE40WkpPLWp1SWQ2dkRPZ2QwYjQ3UmthZmN1S19UZFplZ201TnpPcW9jQWxzLVBubUgzUmtrUWNSTzRWR3psZDE0UGJSVnJXbzZ3QjQzT0ZjMnd4andPNDlOQzRYSHlTd0JVX0FPcmQ4VXBhNU10RXF2ZnVMM0M1cmdXb04zT1pYb2TSAcIBQVVfeXFMTlRnTktJU2JwVW9zNUYzWmJtRzVqWmRqSlVCcU5VZmpkV1N1czdnT0NIX0pxZ05KQUN6SFJxTTM3U19WZTRseW5nNUtwRHpRMi1hUXA2WEpNOGd4amFjbFpWMnVRN3ZkSVN2WlhlS3pVMUpHTFBzR1VHb2w5cUtPTzBtWDR6ako5eWdZa2dIdWk0MVdweS1OM3ZhTXFUc1dhOXNVVVpvWnljVm5QRjlQNzBLUlBRSWE0Zndnc0JkZkVWVGc?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-29T19:16:55+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-30T02:51:33.205403+00:00",
+  "updated_at": "2026-12-30T02:51:33.205783+00:00",
+  "history": [
+    {
+      "at": "2026-12-30T02:51:33.205408+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
