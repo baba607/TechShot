@@ -1,0 +1,47 @@
+{
+  "id": "20261230-chatgpt-iphone-app-banaye-india",
+  "title": "ChatGPT iPhone App Banaye India",
+  "summary": "OpenAI Codex Cloud live iPhone/iPad app preview: ChatGPT me app describe karo, cloud code, chat ke paas live preview test/badlav; Plus Pro Business plan; Android preview nahi; install ke liye Mac Xcode ab bhi chahiye.",
+  "score": 8.5,
+  "sources": [
+    {
+      "name": "SiliconANGLE — OpenAI Codex Cloud live iPhone/iPad app previews",
+      "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Gadgets360 — OpenAI Codex Cloud build preview iPhone apps without Xcode",
+      "url": "https://www.gadgets360.com/ai/news/openai-codex-cloud-build-preview-ai-iphone-apps-without-xcode-setup-12525244?from=app",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Times of India — ChatGPT build iPhone apps text prompt live preview",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/chatgpt-can-now-build-iphone-apps-from-a-text-prompt-and-show-you-a-live-preview/articleshow/137137481.cms",
+      "date": "2026-12-29"
+    }
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-30T00:28:52.552768+00:00",
+  "updated_at": "2026-12-30T00:28:52.554514+00:00",
+  "history": [
+    {
+      "at": "2026-12-30T00:28:52.552787+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    },
+    {
+      "at": "2026-12-30T00:28:52.553965+00:00",
+      "from": "DISCOVERED",
+      "to": "VERIFIED",
+      "note": "Verified against 2+ sources (30 Dec morning prep, variety pick AI-tools; scan SCRIPT_READY absent, 2 APPROVED already queued)."
+    },
+    {
+      "at": "2026-12-30T00:28:52.554506+00:00",
+      "from": "VERIFIED",
+      "to": "SCRIPT_READY",
+      "note": "Script written 80 words, hook 58, title-lint ok — ready to build."
+    }
+  ],
+  "publish": {}
+}
