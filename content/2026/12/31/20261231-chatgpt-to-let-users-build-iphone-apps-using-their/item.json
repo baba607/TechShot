@@ -1,0 +1,31 @@
+{
+  "id": "20261231-chatgpt-to-let-users-build-iphone-apps-using-their",
+  "title": "ChatGPT to let users build iPhone apps using their phones - varindia",
+  "summary": "ChatGPT to let users build iPhone apps using their phones&nbsp;&nbsp;varindia",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0o1WGxHR21ZYm9NT2dpQlFGdk5ocTQ4Sm1PWmVDVTVXcGoxbmxqeVZRMnpGSjhTM1JxLXFndHBZb1h4UTVJN19EbVpERDdFb2FrUDlqcndwRmVnZzJpZDNvanBrdmpBV1VzNWMxRXh4LVRpVjQ5X0JsSnAzRTVoVWNMVzZkemJtMF9kUG1GUHQ?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-30T11:38:01+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-31T02:52:49.015117+00:00",
+  "updated_at": "2026-12-31T02:52:49.015415+00:00",
+  "history": [
+    {
+      "at": "2026-12-31T02:52:49.015120+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20261231-openai-lets-you-update-your-business-name-in-chatg",
+  "title": "OpenAI Lets You Update Your Business Name In ChatGPT Once Every 60 Days - Search Engine Roundtable",
+  "summary": "OpenAI Lets You Update Your Business Name In ChatGPT Once Every 60 Days&nbsp;&nbsp;Search Engine Roundtable",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PQllEX3M0Z0ctanJFN0s4SXU3NlZnLU1jSWxCV0xzLUtIUXdsUExQNmJXRXVQMXlPMEx0QnlKenVWQ09Ga3BWSHVONnFFRF9VRlRmX2ZpRXJCN1VEMFhCQ0VVR3VmUGowVURtMzU2YVVnc3Y4bFBXNg?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2026-12-30T12:21:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-31T02:52:49.000627+00:00",
+  "updated_at": "2026-12-31T02:52:49.000908+00:00",
+  "history": [
+    {
+      "at": "2026-12-31T02:52:49.000630+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

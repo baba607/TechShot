@@ -1,0 +1,31 @@
+{
+  "id": "20261231-google-s-gemini-4-breach-was-big-enough-for-alphab",
+  "title": "Google’s Gemini 4 Breach Was Big Enough for Alphabet’s First Investor Cyber Warning - Analytics India Magazine",
+  "summary": "Google’s Gemini 4 Breach Was Big Enough for Alphabet’s First Investor Cyber Warning&nbsp;&nbsp;Analytics India Magazine",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd3lSb2Q1a1d4N0FGOU45TU5peEVxa3FSQ2owekZBRXMzMHVFMExKUWxwQ1pnZkhlRnhxRUJnWGFxY094N1Zpb2JyZUw2bGxXYUNKN0ZsOExqWE1kN2xrYm5QTmhOMEdsVThuYzF2dHRZeldNNkZOZGs3ZTR2c3NRWTU3dVdiMFdVMmJpS2pLVmxYZXlZVnVfVGgtaUxkVGkyanljWWdB?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-30T08:02:18+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-31T02:52:48.971012+00:00",
+  "updated_at": "2026-12-31T02:52:48.971276+00:00",
+  "history": [
+    {
+      "at": "2026-12-31T02:52:48.971015+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

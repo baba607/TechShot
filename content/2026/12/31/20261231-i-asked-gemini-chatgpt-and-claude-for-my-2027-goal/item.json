@@ -1,0 +1,31 @@
+{
+  "id": "20261231-i-asked-gemini-chatgpt-and-claude-for-my-2027-goal",
+  "title": "I asked Gemini, ChatGPT, and Claude for my 2027 goals; one AI knew me best - Android Police",
+  "summary": "I asked Gemini, ChatGPT, and Claude for my 2027 goals; one AI knew me best&nbsp;&nbsp;Android Police",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTNDQ3NsTXkwWTJ5a3lxNjc3UkEtT0lpMi1uMkZEdnU2bjdDTmVmMW1SZW9xemZvRTVLTm5lN2twZlBBa190V0xMOF9OZDhjeTFFYWFheE52SFRjNGpHaUtJUzNyX3BxT2VRRFlySTIydnMzTGkwOS1hUUFCVWo1NHBwNDVRcW91YkEyZw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-30T18:45:17+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-31T02:52:48.942062+00:00",
+  "updated_at": "2026-12-31T02:52:48.942359+00:00",
+  "history": [
+    {
+      "at": "2026-12-31T02:52:48.942066+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

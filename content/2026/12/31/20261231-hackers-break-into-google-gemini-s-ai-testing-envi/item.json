@@ -1,0 +1,31 @@
+{
+  "id": "20261231-hackers-break-into-google-gemini-s-ai-testing-envi",
+  "title": "Hackers break into Google Gemini’s AI testing environment: Here’s what they stole - The Indian Express",
+  "summary": "Hackers break into Google Gemini’s AI testing environment: Here’s what they stole&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcnhrc21rT3pXWDdNalZxU0NsMVBrT05uOWVMQWJKdV9HbVA3NFRDek5BU0dDZnJOMUYxMkFLMGdZaV82eUNITnhGdGpPRE8wTEthY0Vpek1JbHB1UkdaYjdwRzZrVVBnSWFDTUFSazZKVldKYTB1WTZ4M0lfeW9lQ0JzaVNlUVFXY2NNRkJwejFyQTBoVDRTR1RqTzY4SDg3eWJqVG9OYnhxalgyZVpKdXMyT0E1ODZIWEdmb0dIOTEtNEXSAcoBQVVfeXFMTWJJVEJCQUZPNkRxR0VlNTV5Y2Z3QlBBUFVPT3hqeDN3cUxoNjRaZldSTW5HVWZ2Nml1c0tSODJtN3pVX2xpUjRXbFRxMXZ4SkFBTjdJa2N3NHRaRi12U2pQc2dCXzNzdGFseTZlRGtLbXlyeDVwdHVWc0I5ek1PV3R4ZDhta05UN01PT1l4X3pyNjEtMVVtcWVyMWpDOUZKam5wUUM0Tk03TVA4MmN4UFF5a3JvWXNYOUMzdGhLMi1CSnJmcE53d0RTZw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-30T05:52:04+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2026-12-31T02:52:48.956518+00:00",
+  "updated_at": "2026-12-31T02:52:48.956792+00:00",
+  "history": [
+    {
+      "at": "2026-12-31T02:52:48.956521+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
