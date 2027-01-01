@@ -1,0 +1,31 @@
+{
+  "id": "20270101-anthropic-thwarts-cyber-intrusions-as-google-s-gem",
+  "title": "Anthropic thwarts cyber intrusions as Google’s Gemini code breach puts AI security under scrutiny - Storyboard18",
+  "summary": "Anthropic thwarts cyber intrusions as Google’s Gemini code breach puts AI security under scrutiny&nbsp;&nbsp;Storyboard18",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNfdVlsR3BPSy1rNV96RkNLYVRlQzI0bjltelhpOGRoQUI2cnN2dTdfUVFKTVNEZGoza011UVpqREVVdGVWZnZrVVBlWkNzQTJ0ekJZVDNkWEx2ejV3VzR4S1FyY3NNc0VuQnNqY1FidDg3UE9rWU8tSzFmczFjNmRPT1JnWEV3SjgtYVlSRzNPNkJYSHVQYnRzYnBRXzdJaThabUxKSy02SjlEUE8yb24tN0lBRjh1YjNfa25PRHE5UdIBxwFBVV95cUxQdGFJVjhOVVFNVm03YUxIZG1WbmszeklmcWYwdmFyS1EzcXNHbGR0dDJXd2ZiOUl0TnNpTVMxT1lhZW9rb2lOY3NkcGZqMVY5WXRuSGdiWHAySk5ibmVXVUFkNDdRbW1TVktMQ0UzblhRREsyZnhIWnlJaDV4cEpUaTI5X0xFQzFreThDcmptX0lrbl9ZS1dZQTQ4Uml4XzNuU3A2YUtleTVtV3ZyZXVUTlAyOGdqWXZxcUQ2blp3M2tFNHhKeE1Z?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-31T07:01:02+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2027-01-01T02:57:15.005780+00:00",
+  "updated_at": "2027-01-01T02:57:15.006259+00:00",
+  "history": [
+    {
+      "at": "2027-01-01T02:57:15.005784+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

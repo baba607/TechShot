@@ -1,0 +1,31 @@
+{
+  "id": "20270101-chatgpt-beats-gemini-at-its-own-game-on-android-an",
+  "title": "ChatGPT beats Gemini at its own game on Android - Android Police",
+  "summary": "ChatGPT beats Gemini at its own game on Android&nbsp;&nbsp;Android Police",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUN1RUxlV2ZlOXdkZ1c5QmxNQzZaWWk0Mnd2TFVJRGd6anY5cS03Nkk5S0FTTjZjVDJkejUxVkMxZk16TEFheGdYV2szdU1Fak1ldEhkYThsZTZMcjNiU08zaXRqdjlfdnFhUmNMZHpQU2l5Vi1EYU51Njk4U0JBUmFURkg?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-31T10:00:17+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2027-01-01T02:57:14.902783+00:00",
+  "updated_at": "2027-01-01T02:57:14.903254+00:00",
+  "history": [
+    {
+      "at": "2027-01-01T02:57:14.902788+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

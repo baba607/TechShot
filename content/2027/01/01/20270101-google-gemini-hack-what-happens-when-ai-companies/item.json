@@ -1,0 +1,31 @@
+{
+  "id": "20270101-google-gemini-hack-what-happens-when-ai-companies",
+  "title": "Google Gemini hack: What happens when AI companies lose control of their most powerful models? - The Indian Express",
+  "summary": "Google Gemini hack: What happens when AI companies lose control of their most powerful models?&nbsp;&nbsp;The Indian Express",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWI2RGliR19vUFRpNVJwWE1NTEtUczZOZ1FLUDh1TTV5RFZUQ2JIeFdWZjFuajcxMVlFcE1BM291Vnd6c0NVWXZGeHR0Ni12RFdmZnN5S21uUlhva29pNVduV3FxanZHT1FoQmpJT2JJa1FhTENiX09HXzU4NlViX014LWJFTDdFM0dQUmd0cW5PT2lGaloyUTd6dVE0eGdwQW5qU0NvRWIzQ2RSNlVnVVVZWkVrd0NFeDJkcUxn0gHEAUFVX3lxTE13OFphTGV3WXF6WVpqWGtQXy03MnlPUUhaNzVKWU44Y0VhNnRRNmd1ZUlaMVFPS2tGN3piQWxWeDBRNmxTaGxfVzJseFVHQVo4VjhhNUZadkdFUG5tNDh4VXJzNk9kXzk5MVZHZW5CVUU5a3FKVEdONUkzOEVXWkpRZ0ZmY05mVUg2WTdHU2lyQlhOU0hfNUxncURsM2JURjZORE5ndFRkYXZMZ2tYazd4SDQ5R2dobktwcWN5azFfZ1gtelE?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2027-01-01T00:25:25+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2027-01-01T02:57:14.928642+00:00",
+  "updated_at": "2027-01-01T02:57:14.929061+00:00",
+  "history": [
+    {
+      "at": "2027-01-01T02:57:14.928646+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

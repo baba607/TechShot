@@ -1,0 +1,31 @@
+{
+  "id": "20270101-stock-market-retreats-to-end-2026-cybersecurity-su",
+  "title": "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review - Investor's Business Daily",
+  "summary": "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review&nbsp;&nbsp;Investor's Business Daily",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2026-12-31T16:21:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2027-01-01T02:57:14.954453+00:00",
+  "updated_at": "2027-01-01T02:57:14.954867+00:00",
+  "history": [
+    {
+      "at": "2027-01-01T02:57:14.954457+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
