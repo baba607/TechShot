@@ -1,0 +1,31 @@
+{
+  "id": "20270102-chatgpt-s-desktop-app-caught-sending-private-code",
+  "title": "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned - The Times of India",
+  "summary": "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned&nbsp;&nbsp;The Times of India",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNRkhwZFdfWDBJQ25tOVQyZkx5ckQxZVYtTXVfV0ZmMlNyT0NRc09IRmJQZXFmclRIRWU4TVR6bWdiR0lXR0x2VjhhS1ZiMDRNMmR5OENNM1h5bFJzaURrOEVqWWJXTkRvUDBKSlZtYjQwUmdLUXI4MlMyWHRHbVdiWjRoeWZlT1pBbW16MnBqZFBMMUE0c3FobXFOSkkzWExEZ1l2a2hXc1MzbDZzYWdEX1hMaV9QaXdYYl9CaFBFa0RkVzdyUGxhS3lYUzN5OUNuelZqUHlrb0VBLW44ZkVSNVBnRmpKSHg3X0dZTkF1cDJ0U0NzZ1IzclptajRxdThqLUZ2QjBkbjNkRFY4YnM0dms4V245aUJCQUQzTEItV1hMZjNva2hmSkdrMWFhRDRELWZuQzlfN3BjNW4yYzFMald3enNmRDRfNHRJSVFMV0taUjFnRDJGXzlCdTF1S21rd1loeUlyUnpmQ0lKQjI5c1VqVUkwbEVhVTRNRHdGc9IBhANBVV95cUxQT29rRTNRWHU2THc3Xzd1N0hVLU1NTVBnenFscHRqRDZ3enJKaWFRV2FFcG52M3JneEN6SEVYMGpEbWJSRzRjeEp2a2lwQUpsV3AzSWlBVWZKTjNtUWxDSnh2Wm5XNWNZRzBTa0VhWHR6SzZYWVhxQXNRbjJyZXktSTU4eUlpdVlpV3FJTjRNd3lNLWpQdlAwbkhmTmN3UWMyNWVtZEdpUGtKTDZxX1pXVzhnYXc5WFBfY3NkUXlYY0NscTA4RVR1NmxRNmg1VjZkZk5GandROTUwbC0wbDRZdFRQcnJ6czNxaEFBcWdEb1VZd1F1aFBXdjE3THdqakh1bVM0Vl9ZOVRFdHVKWV9valdRVlY1NXRnakd5aHdSUnFySXZQWTRYb0h3bDFSVFcyNDNMZ1dLVm9XZl9sUlo1b2EyS2dMQ09kZmFpYUM5cWhPNy1ydHU2WVJ0UWxKb1gwT2JnczJtdE9DS09QYnlhWE9MV0taM2p1bXpwVGNVbGJDV1U4?oc=5",
+      "name": "Google News — ChatGPT",
+      "date": "2027-01-01T07:56:00+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2027-01-02T02:46:38.184015+00:00",
+  "updated_at": "2027-01-02T02:46:38.184348+00:00",
+  "history": [
+    {
+      "at": "2027-01-02T02:46:38.184018+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}

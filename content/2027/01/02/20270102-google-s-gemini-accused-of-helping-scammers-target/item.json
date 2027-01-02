@@ -1,0 +1,31 @@
+{
+  "id": "20270102-google-s-gemini-accused-of-helping-scammers-target",
+  "title": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories - www.techtimes.co.uk",
+  "summary": "Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories&nbsp;&nbsp;www.techtimes.co.uk",
+  "score": 10.0,
+  "sources": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcE5sVzBWTVlHVnA3cU5HeXk5SjFOYjZGVjN6QjFpTEl6Zzd0UnpFSkNWSjg1ZXNKSGk3MTRDYXE0TnhxMzcxMHEyMFg4cHpaM2Z0SGNlN04wUGtOckJlMHdKMU5UWl94SnJ6Wmt4Ym03Vmd5YmQ3dmRfWEg1RjFSZUhvdThYWG44LXRpUWhBdkpYZw?oc=5",
+      "name": "Google News — Gemini",
+      "date": "2027-01-01T11:56:46+00:00"
+    }
+  ],
+  "status": "DISCOVERED",
+  "created_at": "2027-01-02T02:46:38.159720+00:00",
+  "updated_at": "2027-01-02T02:46:38.160130+00:00",
+  "history": [
+    {
+      "at": "2027-01-02T02:46:38.159724+00:00",
+      "from": null,
+      "to": "DISCOVERED",
+      "note": "Discovered by scan."
+    }
+  ],
+  "publish": {},
+  "verification": {
+    "verdict": "UNVERIFIED",
+    "reasons": [
+      "Big story (score 10.0) needs a 2nd independent source from a different domain — only 1 domain(s) found."
+    ]
+  }
+}
